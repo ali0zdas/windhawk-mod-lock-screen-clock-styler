@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Lock Screen Clock Styler — Windows 11 Windhawk Mod</title>
+  <meta name="description" content="Elevate your Windows 11 lock screen clock with 9 bespoke aesthetics, frosted acrylic cards, live power telemetry, and clean layout controls.">
+  <meta property="og:title" content="Lock Screen Clock Styler — Windows 11 Windhawk Mod">
+  <meta property="og:description" content="9 distinct clock aesthetics for Windows 11 LockApp.exe built with C++20 and C++/WinRT. No XAML Diagnostics TAP required.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="screenshots/retro%20pixel%20new.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Lock Screen Clock Styler home">
+        <span class="brand-mark" aria-hidden="true">◷</span>
+        <span class="brand-text">Lock Screen Clock Styler</span>
+        <span class="version-pill">v3.0.0</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#preview">Live Preview</a>
+        <a href="#themes">Themes</a>
+        <a href="#features">Architecture</a>
+        <a href="#config">Config</a>
+        <a href="#install">Install</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-primary" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Get on Windhawk</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="badge-row">
+            <span class="pill pill-accent">Windows 11 · 24H2 / 25H2 / 26H2</span>
+            <span class="pill">C++20 / WinRT</span>
+            <span class="pill">GPL-3.0</span>
+          </div>
+
+          <h1>Bespoke aesthetics for your Windows 11 lock screen.</h1>
+          <p class="hero-lead">
+            Replace the stock Windows 11 lock screen clock with 9 crafted styles — from Retro LED dot matrices and Solari split-flap cards to Vertical Stack typography and Cyberpunk HUD terminals. Native, thread-safe, and TAP-free.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
+              Install via Windhawk
+            </a>
+            <a class="btn btn-secondary btn-lg" href="#preview">
+              Try Live Simulator
+            </a>
+            <a class="btn btn-ghost btn-lg" href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
+              View Source
+            </a>
+          </div>
+
+          <ul class="hero-stats" aria-label="Key project highlights">
+            <li>
+              <strong>9 Styles</strong>
+              <span>Plus stock-clean mode</span>
+            </li>
+            <li>
+              <strong>14 Locales</strong>
+              <span>Full Windows UI terms</span>
+            </li>
+            <li>
+              <strong>Zero TAP</strong>
+              <span>Coexists with XAML mods</span>
+            </li>
+            <li>
+              <strong>User-Space</strong>
+              <span>LockApp.exe only</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="preview" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Interactive Simulator</span>
+          <h2>Preview all 9 clock aesthetics live</h2>
+          <p>Switch themes and toggle time format, live seconds, or the laptop battery telemetry capsule.</p>
+        </div>
+
+        <div class="simulator-shell">
+          <div class="simulator-controls" role="toolbar" aria-label="Simulator controls">
+            <div class="theme-pills" role="tablist" aria-label="Clock styles">
+              <button type="button" class="sim-tab is-active" role="tab" aria-selected="true" data-style="pixel">Retro Pixel</button>
+              <button type="button" class="sim-tab" role="tab" aria-selected="false" data-style="verticalBahnschrift">Vertical Pixel</button>
+              <button type="button" class="sim-tab" role="tab" aria-selected="false" data-style="verticalSegoe">Vertical Modern</button>
+              <button type="button" class="sim-tab" role="tab" aria-selected="false" data-style="verticalImpact">Vertical Poster</button>
+              <button type="button" class="sim-tab" role="tab" aria-selected="false" data-style="ansiShadow">ANSI Shadow</button>
+              <button type="button" class="sim-tab" role="tab" aria-selected="false" data-style="flip">Modern Flip</button>
+              <button type="button" class="sim-tab" role="tab" aria-selected="false" data-style="vintage">Classic Flip</button>
+              <button type="button" class="sim-tab" role="tab" aria-selected="false" data-style="macos">Minimalist Sonoma</button>
+              <button type="button" class="sim-tab" role="tab" aria-selected="false" data-style="cyberpunk">Cyberpunk HUD</button>
+            </div>
+
+            <div class="toggle-group">
+              <label class="toggle-chip">
+                <input type="checkbox" id="sim-12h">
+                <span>12-Hour (AM/PM)</span>
+              </label>
+              <label class="toggle-chip">
+                <input type="checkbox" id="sim-seconds" checked>
+                <span>Live Seconds</span>
+              </label>
+              <label class="toggle-chip">
+                <input type="checkbox" id="sim-battery" checked>
+                <span>Battery Capsule</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="lockscreen-stage" id="sim-stage" data-style="pixel">
+            <div class="lockscreen-wallpaper" aria-hidden="true"></div>
+            <div class="lockscreen-clock-wrap" id="sim-clock-wrap">
+              <div class="sim-hud-bar" id="sim-hud-bar" hidden>
+                <span>SYS://LOCKAPP.EXE</span>
+                <span>WIN11_COMPOSITOR</span>
+                <span>SYNC: OK</span>
+              </div>
+              <div class="sim-date" id="sim-date">Friday, December 4</div>
+              <div class="sim-time-row" id="sim-time-row">
+                <span class="sim-hours" id="sim-hours">20</span>
+                <span class="sim-sep" id="sim-sep">:</span>
+                <span class="sim-minutes" id="sim-minutes">04</span>
+                <span class="sim-seconds" id="sim-seconds-el">:36</span>
+                <span class="sim-ampm" id="sim-ampm" hidden>PM</span>
+              </div>
+              <div class="sim-battery" id="sim-battery-el">
+                <span aria-hidden="true">⚡</span>
+                <span>92% · Charging</span>
+              </div>
+            </div>
+            <div class="stage-caption">
+              <span id="sim-style-desc">Authentic 7x11 LED dot matrix aesthetic with frosted acrylic contrast backplate.</span>
+              <code id="sim-style-key">clockStyle: "pixel"</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="themes" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Gallery &amp; Styles</span>
+          <h2>Captured on Windows 11 (26H2)</h2>
+          <p>Click any screenshot to inspect it full-size. Every style supports per-theme color, font, shadow, or opacity tuning in v3.0.0.</p>
+        </div>
+
+        <div class="theme-grid">
+          <article class="theme-card">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/retro%20pixel%20new.png" data-lightbox-title="Retro Pixel / LED Matrix (pixel)">
+              <img src="screenshots/retro%20pixel%20new.png" alt="Retro Pixel LED Matrix lock screen clock" loading="lazy">
+            </button>
+            <div class="theme-card-head">
+              <h3>Retro Pixel / LED Matrix</h3>
+              <code>pixel</code>
+            </div>
+            <p>Authentic 7×11 double-pixel LED dot matrix display with customizable dot shape (Circle, Square, Rounded), ambient glow, and frosted acrylic backplate.</p>
+          </article>
+
+          <article class="theme-card">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/vertical%20pixel.png" data-lightbox-title="Vertical Pixel / Nothing OS (verticalBahnschrift)">
+              <img src="screenshots/vertical%20pixel.png" alt="Vertical Pixel Nothing OS Bahnschrift lock screen clock" loading="lazy">
+            </button>
+            <div class="theme-card-head">
+              <h3>Vertical Pixel / Nothing OS</h3>
+              <code>verticalBahnschrift</code>
+            </div>
+            <p>Nothing OS and DIN-standard geometric typography in a 2-row vertical stack with SemiBold Bahnschrift numerals and subtle minute contrast.</p>
+          </article>
+
+          <article class="theme-card">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/vertical%20modern.png" data-lightbox-title="Vertical Modern / Dual Weight (verticalSegoe)">
+              <img src="screenshots/vertical%20modern.png" alt="Vertical Modern Dual Weight Segoe UI lock screen clock" loading="lazy">
+            </button>
+            <div class="theme-card-head">
+              <h3>Vertical Modern / Dual Weight</h3>
+              <code>verticalSegoe</code>
+            </div>
+            <p>Dual-weight vertical presentation pairing bold hour digits with extra-light Segoe UI Variable Display minutes for crisp typographic hierarchy.</p>
+          </article>
+
+          <article class="theme-card">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/vertical%20poster.png" data-lightbox-title="Vertical Poster / Heavy Impact (verticalImpact)">
+              <img src="screenshots/vertical%20poster.png" alt="Vertical Poster Heavy Impact lock screen clock" loading="lazy">
+            </button>
+            <div class="theme-card-head">
+              <h3>Vertical Poster / Heavy Impact</h3>
+              <code>verticalImpact</code>
+            </div>
+            <p>Bold condensed Swiss poster aesthetic utilizing ultra-heavy Impact typography, tight vertical spacing, and brutalist editorial presence.</p>
+          </article>
+
+          <article class="theme-card">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/ansi%20shadow.png" data-lightbox-title="ANSI Shadow Terminal ASCII (ansiShadow)">
+              <img src="screenshots/ansi%20shadow.png" alt="ANSI Shadow Terminal ASCII lock screen clock" loading="lazy">
+            </button>
+            <div class="theme-card-head">
+              <h3>ANSI Shadow (Terminal ASCII)</h3>
+              <code>ansiShadow</code>
+            </div>
+            <p>Retro terminal ASCII block-art clock rendered with crisp monospace phosphor palettes: Matrix Green, Amber CRT, Cyber Cyan, and Classic Monochrome.</p>
+          </article>
+
+          <article class="theme-card">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/modern%20flipclock%20new.png" data-lightbox-title="Modern Flip Clock (flip)">
+              <img src="screenshots/modern%20flipclock%20new.png" alt="Modern Flip Clock lock screen clock" loading="lazy">
+            </button>
+            <div class="theme-card-head">
+              <h3>Modern Flip Clock</h3>
+              <code>flip</code>
+            </div>
+            <p>Split acrylic frosted glass cards with bold proportions, Fliqlo-inspired horizontal split seam, and customizable corner radius and opacity.</p>
+          </article>
+
+          <article class="theme-card">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/classical%20flipclock%20new.png" data-lightbox-title="Classic Flip Clock (vintage)">
+              <img src="screenshots/classical%20flipclock%20new.png" alt="Classic Flip Clock lock screen clock" loading="lazy">
+            </button>
+            <div class="theme-card-head">
+              <h3>Classic Flip Clock</h3>
+              <code>vintage</code>
+            </div>
+            <p>Solari-inspired mechanical train terminal clock with matte charcoal flap cards, aged ivory typography, split seam, and axle hinge clips.</p>
+          </article>
+
+          <article class="theme-card">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/sonoma%20new.png" data-lightbox-title="Minimalist Sonoma (macos)">
+              <img src="screenshots/sonoma%20new.png" alt="Minimalist Sonoma lock screen clock" loading="lazy">
+            </button>
+            <div class="theme-card-head">
+              <h3>Minimalist Sonoma</h3>
+              <code>macos</code>
+            </div>
+            <p>Apple lock screen aesthetic with date positioned above the time, ultra-slender display numerals, dual-layer atmospheric shadows, and clean alignment.</p>
+          </article>
+
+          <article class="theme-card">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/cyberpunk%20hud.png" data-lightbox-title="Cyberpunk Sci-Fi HUD (cyberpunk)">
+              <img src="screenshots/cyberpunk%20hud.png" alt="Cyberpunk Sci-Fi HUD lock screen clock" loading="lazy">
+            </button>
+            <div class="theme-card-head">
+              <h3>Cyberpunk Sci-Fi HUD</h3>
+              <code>cyberpunk</code>
+            </div>
+            <p>Tactical Netrunner HUD terminal with obsidian chassis, acid yellow &amp; hot magenta corner brackets, top telemetry diagnostic bar, and laser dividers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Engineering &amp; Safety</span>
+          <h2>Native C++/WinRT architecture built for stability</h2>
+          <p>Designed to respect the Windows lock screen lifecycle, UI thread boundaries, and your system security.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>LockApp.exe Only — No Secure Desktop</h3>
+            <p>Exclusively targets user-space <code>LockApp.exe</code>. Never hooks into or touches <code>LogonUI.exe</code> or <code>winlogon.exe</code>, keeping credential entry 100% isolated and safe.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>No XAML Diagnostics TAP</h3>
+            <p>Walks <code>Window::Current().Content()</code> via <code>VisualTreeHelper</code> instead of registering a XAML Diagnostics TAP, so it coexists cleanly with other XAML mods like Start Menu Styler.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Thread-Safe UI Dispatch</h3>
+            <p>Uses a <code>WH_GETMESSAGE</code> hook on the lock screen UI thread for updates and synchronous <code>WH_CALLWNDPROC</code> dispatch for settings reloads and clean DLL unload.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Live Smart Battery Telemetry</h3>
+            <p>Displays real-time laptop battery percentage and charging status (<code>⚡</code> / <code>🔋</code>), while automatically hiding on desktop PCs without cluttering the screen.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Single-Instance Reconnect Engine</h3>
+            <p>Detects when Windows rebuilds the lock screen visual tree, removes any prior instance before attaching, and prevents duplicate clock glitches.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Stock Widget &amp; Clutter Cleaner</h3>
+            <p>Hide MSN weather, sports scores, finance stocks, and news cards with a single toggle — even when using <code>defaultOnly</code> mode.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="config" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Configuration Reference</span>
+          <h2>Customize every detail in Windhawk Settings</h2>
+          <p>All changes apply live without recompiling. v3.0.0 introduces per-theme customization groups while preserving full backward compatibility.</p>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="config-table-caption" class="table-wrapper">
+          <table class="config-table">
+            <caption id="config-table-caption" class="sr-only">Mod configuration options, allowed values, defaults, and purpose</caption>
+            <thead>
+              <tr>
+                <th scope="col">Option</th>
+                <th scope="col">Setting Key</th>
+                <th scope="col">Allowed Values / Range</th>
+                <th scope="col">Default</th>
+                <th scope="col">Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Clock Style</th>
+                <td><code>clockStyle</code></td>
+                <td><code>pixel</code>, <code>verticalBahnschrift</code>, <code>verticalSegoe</code>, <code>verticalImpact</code>, <code>ansiShadow</code>, <code>flip</code>, <code>vintage</code>, <code>macos</code>, <code>cyberpunk</code>, <code>defaultOnly</code></td>
+                <td><code>pixel</code></td>
+                <td>Selects visual clock theme.</td>
+              </tr>
+              <tr>
+                <th scope="row">Time Format</th>
+                <td><code>timeFormat</code></td>
+                <td><code>24h</code>, <code>12h</code></td>
+                <td><code>24h</code></td>
+                <td>Toggle between 24-hour and 12-hour AM/PM display.</td>
+              </tr>
+              <tr>
+                <th scope="row">Show Seconds</th>
+                <td><code>showSeconds</code></td>
+                <td><code>auto</code>, <code>on</code>, <code>off</code></td>
+                <td><code>auto</code></td>
+                <td>Live seconds (<code>auto</code> hides on Sonoma, flip, vintage, and vertical stacks).</td>
+              </tr>
+              <tr>
+                <th scope="row">Digit Font Size</th>
+                <td><code>clockFontSize</code></td>
+                <td><code>20</code> to <code>300</code></td>
+                <td><code>165</code></td>
+                <td>Base font size for clock digits.</td>
+              </tr>
+              <tr>
+                <th scope="row">Vertical Offset</th>
+                <td><code>verticalOffset</code></td>
+                <td><code>-200</code> to <code>+400</code> px</td>
+                <td><code>0</code></td>
+                <td>Vertical screen shift adjustment.</td>
+              </tr>
+              <tr>
+                <th scope="row">Clock Alignment</th>
+                <td><code>clockAlignment</code></td>
+                <td><code>auto</code>, <code>center</code>, <code>bottomLeft</code>, <code>left</code>, <code>right</code></td>
+                <td><code>auto</code></td>
+                <td>Screen placement (<code>auto</code> uses theme default).</td>
+              </tr>
+              <tr>
+                <th scope="row">Show Date Display</th>
+                <td><code>showDateCapsule</code></td>
+                <td><code>true</code>, <code>false</code></td>
+                <td><code>true</code></td>
+                <td>Localized date and weekday display.</td>
+              </tr>
+              <tr>
+                <th scope="row">Hide Default Widgets</th>
+                <td><code>hideDefaultWidgets</code></td>
+                <td><code>true</code>, <code>false</code></td>
+                <td><code>false</code></td>
+                <td>Hides MSN weather, news, and sports widgets.</td>
+              </tr>
+              <tr>
+                <th scope="row">Battery Status</th>
+                <td><code>showBatteryStatus</code></td>
+                <td><code>true</code>, <code>false</code></td>
+                <td><code>false</code></td>
+                <td>Laptop battery percentage and charging capsule.</td>
+              </tr>
+              <tr>
+                <th scope="row">Per-Theme Groups</th>
+                <td><code>pixelSettings.*</code>, <code>verticalSettings.*</code>, <code>ansiSettings.*</code>, <code>flipSettings.*</code>, <code>minimalistSettings.*</code>, <code>cyberpunkSettings.*</code></td>
+                <td>Theme-specific controls</td>
+                <td>Theme defaults</td>
+                <td>14 curated colors, 8 built-in fonts, shadows, LED shape, backplate &amp; card opacity, corner radius, HUD presets.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Getting Started</span>
+          <h2>Install in under a minute</h2>
+          <p>Available directly from the official Windhawk repository or via manual compilation from source.</p>
+        </div>
+
+        <div class="install-grid">
+          <article class="install-card install-card-featured">
+            <span class="install-badge">Recommended</span>
+            <h3>Official Windhawk Repository</h3>
+            <ol>
+              <li>Download and install <a href="https://windhawk.net/" target="_blank" rel="noopener noreferrer">Windhawk</a>.</li>
+              <li>Open the <a href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Lock Screen Clock Styler</a> mod page (or search in the <strong>Explore</strong> tab).</li>
+              <li>Click <strong>Details → Install</strong>.</li>
+              <li>Press <kbd>Win</kbd> + <kbd>L</kbd> to lock your screen and see your new clock.</li>
+            </ol>
+            <a class="btn btn-primary" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Open on Windhawk</a>
+          </article>
+
+          <article class="install-card">
+            <span class="install-badge">Developers</span>
+            <h3>Manual Compilation</h3>
+            <ol>
+              <li>Open Windhawk, go to the <strong>Advanced</strong> tab, and click <strong>Create Mod</strong>.</li>
+              <li>Copy the source code from <a href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/blob/main/lock-screen-clock-styler.wh.cpp" target="_blank" rel="noopener noreferrer"><code>lock-screen-clock-styler.wh.cpp</code></a>.</li>
+              <li>Paste into the Windhawk editor and click <strong>Compile</strong> (<kbd>Ctrl</kbd> + <kbd>B</kbd>).</li>
+              <li>Save and enable the mod, then tweak styles in the <strong>Settings</strong> tab.</li>
+            </ol>
+            <a class="btn btn-secondary" href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/blob/main/lock-screen-clock-styler.wh.cpp" target="_blank" rel="noopener noreferrer">View C++ Source</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Lock Screen Clock Styler</strong> · Licensed under <a href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">GNU GPL v3.0</a> · © 2026 <a href="https://github.com/ali0zdas" target="_blank" rel="noopener noreferrer">ali0zdas</a>
+      </p>
+      <div class="footer-links">
+        <a href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Windhawk</a>
+        <a href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Repository</a>
+        <a href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/issues" target="_blank" rel="noopener noreferrer">Report Issue</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-surface">
+      <div class="lightbox-header">
+        <h2 id="lightbox-title">Screenshot Preview</h2>
+        <form method="dialog">
+          <button type="submit" class="lightbox-close" aria-label="Close preview">✕</button>
+        </form>
+      </div>
+      <img id="lightbox-img" src="" alt="">
+    </div>
+  </dialog>
+</body>
+</html>
