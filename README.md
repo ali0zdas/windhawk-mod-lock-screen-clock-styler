@@ -31,14 +31,14 @@ It replaces the default Windows lock screen clock with 9 distinct clock aestheti
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/retro%20pixel%20new.png" width="49%" alt="Retro Pixel / LED Matrix" />
+  <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/retro%20pixel%20v3.1.png" width="49%" alt="Retro Pixel / LED Matrix" />
   <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/apple%20styles.png" width="49%" alt="Apple Liquid Glass Styles (Stencil, Rails / Inline, Tall / Stretch)" />
   <br />
-  <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/vertical%20styles.png" width="49%" alt="Vertical Stack Styles (Pixel, Modern, Poster)" />
+  <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/vertical%20styles%20v3.1.png" width="49%" alt="Vertical Stack Styles (Pixel, Modern, Poster)" />
   <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/ansi%20shadow.png" width="49%" alt="ANSI Shadow (Terminal ASCII)" />
   <br />
   <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/flip%20clock%20styles.png" width="49%" alt="Flip Clock Styles (Classic, Modern)" />
-  <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/sonoma%20new.png" width="49%" alt="Minimalist Sonoma" />
+  <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/sonoma%20v3.1.png" width="49%" alt="Minimalist Sonoma" />
   <br />
   <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/cyberpunk%20hud.png" width="49%" alt="Cyberpunk Sci-Fi HUD" />
 </p>
