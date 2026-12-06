@@ -32,7 +32,7 @@ It replaces the default Windows lock screen clock with 9 distinct clock aestheti
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/retro%20pixel%20v3.1.png" width="49%" alt="Retro Pixel / LED Matrix" />
-  <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/apple%20styles.png" width="49%" alt="Apple Liquid Glass Styles (Stencil, Rails / Inline, Tall / Stretch)" />
+  <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/macos%20styles.png" width="49%" alt="macOS Liquid Glass Styles (Stencil, Rails, Tall / Stretch)" />
   <br />
   <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/vertical%20styles%20v3.1.png" width="49%" alt="Vertical Stack Styles (Pixel, Modern, Poster)" />
   <img src="https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/ansi%20shadow.png" width="49%" alt="ANSI Shadow (Terminal ASCII)" />
