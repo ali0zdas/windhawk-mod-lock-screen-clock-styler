@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
   <title>Lock Screen Clock Styler — Windows 11 Windhawk Mod</title>
-  <meta name="description" content="Elevate your Windows 11 lock screen clock with 9 bespoke aesthetics, frosted acrylic cards, live power telemetry, and clean layout controls.">
+  <meta name="description" content="Elevate your Windows 11 lock screen clock with 12 bespoke aesthetics, GPU-accelerated Liquid Glass, frosted acrylic cards, live seconds, and clean layout controls.">
   <meta property="og:title" content="Lock Screen Clock Styler — Windows 11 Windhawk Mod">
-  <meta property="og:description" content="9 distinct clock aesthetics for Windows 11 LockApp.exe built with C++20 and C++/WinRT. No XAML Diagnostics TAP required.">
+  <meta property="og:description" content="12 distinct clock aesthetics for Windows 11 LockApp.exe including macOS Liquid Glass vector styles, built with C++20 and C++/WinRT. No XAML Diagnostics TAP required.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="screenshots/retro%20pixel%20new.png">
+  <meta property="og:image" content="screenshots/macos%20styles.png">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -21,10 +21,11 @@
       <a class="brand" href="#top" aria-label="Lock Screen Clock Styler home">
         <span class="brand-mark" aria-hidden="true">◷</span>
         <span class="brand-text">Lock Screen Clock Styler</span>
-        <span class="version-pill">v3.0.0</span>
+        <span class="version-pill">v3.1.0</span>
       </a>
 
       <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#whats-new">What's New</a>
         <a href="#themes">Themes</a>
         <a href="#features">Architecture</a>
         <a href="#install">Install</a>
@@ -55,7 +56,7 @@
 
           <h1>Bespoke aesthetics for your Windows 11 lock screen.</h1>
           <p class="hero-lead">
-            Replace the stock Windows 11 lock screen clock with 9 crafted styles — from Retro LED dot matrices and Solari split-flap cards to Vertical Stack typography and Cyberpunk HUD terminals. Native, thread-safe, and TAP-free.
+            Replace the stock Windows 11 lock screen clock with 12 crafted styles — from macOS Liquid Glass vector typography and Solari split-flap cards with live seconds to Retro LED dot matrices, Vertical Stack layouts, and Cyberpunk HUD terminals. Native, thread-safe, and TAP-free.
           </p>
 
           <div class="cta-row">
@@ -81,7 +82,7 @@
 
           <ul class="hero-stats" aria-label="Key project highlights">
             <li>
-              <strong>9 Styles</strong>
+              <strong>12 Styles</strong>
               <span>Plus stock-clean mode</span>
             </li>
             <li>
@@ -101,18 +102,63 @@
       </div>
     </section>
 
+    <section id="whats-new" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Release v3.1.0</span>
+          <h2>What's new in v3.1.0</h2>
+          <p>Pure C++/WinRT vector typography, GPU-accelerated Liquid Glass composition effects, and live seconds on mechanical flip clocks.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>3 macOS Liquid Glass Styles</h3>
+            <p>Added <code>macosStencil</code>, <code>macosRails</code>, and <code>macosTall</code> built purely with C++/WinRT <code>PathGeometry</code> vectors — zero external font dependencies.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>GPU Liquid Glass Engine</h3>
+            <p>Shared <code>Windows.UI.Composition</code> backdrop blur, saturation, specular rim highlights, and drop shadows for all 3 macOS styles and Minimalist Sonoma.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Live Seconds on Flip Clocks</h3>
+            <p>Modern &amp; Classic Flip Clocks now render an equal-sized 3rd flap card (<code>HH | MM | SS</code>) when <code>showSeconds</code> is enabled, plus vertical stretch &amp; stroke weight controls for <code>macosTall</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="themes" class="section">
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">Gallery &amp; Styles</span>
           <h2>Captured on Windows 11 (26H2)</h2>
-          <p>Click any screenshot to inspect it full-size. Every style supports per-theme color, font, shadow, or opacity tuning in v3.0.0.</p>
+          <p>Click any screenshot to inspect it full-size. Every style supports per-theme color, font, shadow, or opacity tuning — plus Liquid Glass in v3.1.0.</p>
         </div>
 
         <div class="theme-grid">
+          <article class="theme-card theme-card-featured">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/macos%20styles.png" data-lightbox-title="macOS Liquid Glass Collection (macosStencil, macosRails, macosTall)">
+              <img src="screenshots/macos%20styles.png" alt="macOS Liquid Glass Stencil, Rails, and Tall Stretch lock screen clocks" loading="lazy">
+            </button>
+            <div class="theme-card-featured-body">
+              <span class="badge-new">New in v3.1.0</span>
+              <div class="theme-card-head">
+                <h3>macOS Liquid Glass (Stencil, Rails, Tall)</h3>
+              </div>
+              <div class="code-group">
+                <code>macosStencil</code>
+                <code>macosRails</code>
+                <code>macosTall</code>
+              </div>
+              <p>Three Apple-inspired vector clock styles built with C++/WinRT <code>PathGeometry</code>, GPU-accelerated Composition backdrop blur, specular rim lighting, and adjustable vertical stretch (<code>100%–240%</code>) and stroke weight on Tall.</p>
+            </div>
+          </article>
+
           <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/retro%20pixel%20new.png" data-lightbox-title="Retro Pixel / LED Matrix (pixel)">
-              <img src="screenshots/retro%20pixel%20new.png" alt="Retro Pixel LED Matrix lock screen clock" loading="lazy">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/retro%20pixel%20v3.1.png" data-lightbox-title="Retro Pixel / LED Matrix (pixel)">
+              <img src="screenshots/retro%20pixel%20v3.1.png" alt="Retro Pixel LED Matrix lock screen clock" loading="lazy">
             </button>
             <div class="theme-card-head">
               <h3>Retro Pixel / LED Matrix</h3>
@@ -173,7 +219,7 @@
               <h3>Modern Flip Clock</h3>
               <code>flip</code>
             </div>
-            <p>Split acrylic frosted glass cards with bold proportions, Fliqlo-inspired horizontal split seam, and customizable corner radius and opacity.</p>
+            <p>Split acrylic frosted glass cards with bold proportions, Fliqlo-inspired horizontal split seam, optional live seconds (<code>HH | MM | SS</code>) card, and customizable corner radius and opacity.</p>
           </article>
 
           <article class="theme-card">
@@ -184,18 +230,18 @@
               <h3>Classic Flip Clock</h3>
               <code>vintage</code>
             </div>
-            <p>Solari-inspired mechanical train terminal clock with matte charcoal flap cards, aged ivory typography, split seam, and axle hinge clips.</p>
+            <p>Solari-inspired mechanical train terminal clock with matte charcoal flap cards, aged ivory typography, split seam, axle hinge clips, and optional live seconds card.</p>
           </article>
 
           <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/sonoma%20new.png" data-lightbox-title="Minimalist Sonoma (macos)">
-              <img src="screenshots/sonoma%20new.png" alt="Minimalist Sonoma lock screen clock" loading="lazy">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/sonoma%20v3.1.png" data-lightbox-title="Minimalist Sonoma (macos)">
+              <img src="screenshots/sonoma%20v3.1.png" alt="Minimalist Sonoma lock screen clock" loading="lazy">
             </button>
             <div class="theme-card-head">
               <h3>Minimalist Sonoma</h3>
               <code>macos</code>
             </div>
-            <p>Apple lock screen aesthetic with date positioned above the time, ultra-slender display numerals, dual-layer atmospheric shadows, and clean alignment.</p>
+            <p>Apple lock screen aesthetic with date positioned above the time, ultra-slender display numerals, GPU-accelerated Liquid Glass backdrop blur, and clean alignment.</p>
           </article>
 
           <article class="theme-card">
