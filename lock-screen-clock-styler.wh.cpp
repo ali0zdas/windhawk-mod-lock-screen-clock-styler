@@ -356,6 +356,35 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - auto: "Автоматично (За замовчуванням Windows)"
     - 24h: "24-годинний (14:30)"
     - 12h: "12-годинний AM/PM (02:30 PM)"
+- showAmPm: true
+  $name: "☀️ Show AM/PM"
+  $name:tr-TR: "☀️ AM/PM Göstergesini Göster"
+  $name:zh-CN: "☀️ 显示 AM/PM"
+  $name:zh-TW: "☀️ 顯示 AM/PM"
+  $name:ru-RU: "☀️ Показывать AM/PM"
+  $name:de-DE: "☀️ AM/PM anzeigen"
+  $name:es-ES: "☀️ Mostrar AM/PM"
+  $name:pt-BR: "☀️ Mostrar AM/PM"
+  $name:fr-FR: "☀️ Afficher AM/PM"
+  $name:it-IT: "☀️ Mostra AM/PM"
+  $name:pl-PL: "☀️ Pokaż AM/PM"
+  $name:ja-JP: "☀️ AM/PM を表示"
+  $name:ko-KR: "☀️ AM/PM 표시"
+  $name:uk-UA: "☀️ Показувати AM/PM"
+  $description: "Shows or hides the AM/PM indicator when the 12-hour time format is selected. Has no effect in 24-hour format."
+  $description:tr-TR: "12 saat formatı seçiliyken AM/PM göstergesini gösterir veya gizler. 24 saat formatında etkisi yoktur."
+  $description:zh-CN: "选择 12 小时制时，显示或隐藏 AM/PM 指示器。在 24 小时制下无效。"
+  $description:zh-TW: "選擇 12 小時制時，顯示或隱藏 AM/PM 指示器。在 24 小時制下無效。"
+  $description:ru-RU: "Показывает или скрывает индикатор AM/PM при выборе 12-часового формата. В 24-часовом формате не действует."
+  $description:de-DE: "Zeigt die AM/PM-Anzeige an oder blendet sie aus, wenn das 12-Stunden-Format gewählt ist. Im 24-Stunden-Format ohne Wirkung."
+  $description:es-ES: "Muestra u oculta el indicador AM/PM cuando se selecciona el formato de 12 horas. No tiene efecto en el formato de 24 horas."
+  $description:pt-BR: "Mostra ou oculta o indicador AM/PM quando o formato de 12 horas está selecionado. Não tem efeito no formato de 24 horas."
+  $description:fr-FR: "Affiche ou masque l'indicateur AM/PM lorsque le format 12 heures est sélectionné. Sans effet en format 24 heures."
+  $description:it-IT: "Mostra o nasconde l'indicatore AM/PM quando è selezionato il formato a 12 ore. Nessun effetto nel formato a 24 ore."
+  $description:pl-PL: "Pokazuje lub ukrywa wskaźnik AM/PM, gdy wybrano format 12-godzinny. Nie ma wpływu w formacie 24-godzinnym."
+  $description:ja-JP: "12時間表示を選択している場合に、AM/PM の表示/非表示を切り替えます。24時間表示では無効です。"
+  $description:ko-KR: "12시간 형식을 선택한 경우 AM/PM 표시를 보이거나 숨깁니다. 24시간 형식에서는 영향이 없습니다."
+  $description:uk-UA: "Показує або приховує індикатор AM/PM, коли вибрано 12-годинний формат. У 24-годинному форматі не діє."
 - showSeconds: auto
   $name: "⏱️ Show Seconds"
   $name:tr-TR: "⏱️ Saniyeyi Göster"
@@ -504,6 +533,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Top Center (macOS Style)"
     - center: "Center of Screen"
     - bottomLeft: "Bottom-Left (Sonoma Style)"
+    - bottomCenter: "Bottom Center"
     - left: "Left Side"
     - right: "Right Side"
   $options:tr-TR:
@@ -511,6 +541,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Üst Orta (macOS Stili)"
     - center: "Ekranın Ortası"
     - bottomLeft: "Sol Alt (Sonoma Stili)"
+    - bottomCenter: "Alt Orta"
     - left: "Sol Taraf"
     - right: "Sağ Taraf"
   $options:zh-CN:
@@ -518,6 +549,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "顶部居中（macOS 样式）"
     - center: "屏幕居中"
     - bottomLeft: "左下角（Sonoma 样式）"
+    - bottomCenter: "底部居中"
     - left: "靠左"
     - right: "靠右"
   $options:zh-TW:
@@ -525,6 +557,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "頂部置中（macOS 樣式）"
     - center: "螢幕置中"
     - bottomLeft: "左下角（Sonoma 樣式）"
+    - bottomCenter: "底部置中"
     - left: "靠左"
     - right: "靠右"
   $options:ru-RU:
@@ -532,6 +565,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Сверху по центру (стиль macOS)"
     - center: "По центру экрана"
     - bottomLeft: "Слева внизу (стиль Sonoma)"
+    - bottomCenter: "Внизу по центру"
     - left: "Слева"
     - right: "Справа"
   $options:de-DE:
@@ -539,6 +573,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Oben mittig (macOS-Stil)"
     - center: "Bildschirmmitte"
     - bottomLeft: "Unten links (Sonoma-Stil)"
+    - bottomCenter: "Unten mittig"
     - left: "Links"
     - right: "Rechts"
   $options:es-ES:
@@ -546,6 +581,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Arriba al centro (estilo macOS)"
     - center: "Centro de la pantalla"
     - bottomLeft: "Abajo a la izquierda (estilo Sonoma)"
+    - bottomCenter: "Abajo al centro"
     - left: "Lado izquierdo"
     - right: "Lado derecho"
   $options:pt-BR:
@@ -553,6 +589,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Topo centralizado (estilo macOS)"
     - center: "Centro da tela"
     - bottomLeft: "Canto inferior esquerdo (estilo Sonoma)"
+    - bottomCenter: "Parte inferior centralizada"
     - left: "Lado esquerdo"
     - right: "Lado direito"
   $options:fr-FR:
@@ -560,6 +597,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "En haut au centre (style macOS)"
     - center: "Centre de l'écran"
     - bottomLeft: "En bas à gauche (style Sonoma)"
+    - bottomCenter: "En bas au centre"
     - left: "Côté gauche"
     - right: "Côté droit"
   $options:it-IT:
@@ -567,6 +605,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "In alto al centro (stile macOS)"
     - center: "Centro dello schermo"
     - bottomLeft: "In basso a sinistra (stile Sonoma)"
+    - bottomCenter: "In basso al centro"
     - left: "Lato sinistro"
     - right: "Lato destro"
   $options:pl-PL:
@@ -574,6 +613,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Góra środek (styl macOS)"
     - center: "Środek ekranu"
     - bottomLeft: "Lewy dolny róg (styl Sonoma)"
+    - bottomCenter: "Dół środek"
     - left: "Po lewej stronie"
     - right: "Po prawej stronie"
   $options:ja-JP:
@@ -581,6 +621,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "上部中央（macOS スタイル）"
     - center: "画面中央"
     - bottomLeft: "左下（Sonoma スタイル）"
+    - bottomCenter: "下部中央"
     - left: "左寄せ"
     - right: "右寄せ"
   $options:ko-KR:
@@ -588,6 +629,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "상단 중앙 (macOS 스타일)"
     - center: "화면 중앙"
     - bottomLeft: "왼쪽 하단 (Sonoma 스타일)"
+    - bottomCenter: "하단 중앙"
     - left: "왼쪽"
     - right: "오른쪽"
   $options:uk-UA:
@@ -595,6 +637,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Зверху по центру (стиль macOS)"
     - center: "По центру екрана"
     - bottomLeft: "Внизу ліворуч (стиль Sonoma)"
+    - bottomCenter: "Внизу по центру"
     - left: "Ліворуч"
     - right: "Праворуч"
 - verticalOffset: 0
@@ -3128,6 +3171,7 @@ struct AnsiThemeSettings {
 struct ModSettings {
     std::wstring clockStyle;
     std::wstring timeFormat;
+    bool showAmPm;
     bool showSeconds;
     int glassOpacity;
     int clockFontSize;
@@ -3283,6 +3327,10 @@ void LoadSettings() {
         g_settings.timeFormat = DetectSystemIs12Hour() ? L"12h" : L"24h";
     }
 
+    // AM/PM indicator only applies to the 12-hour format.
+    g_settings.showAmPm = (g_settings.timeFormat == L"12h") &&
+                          Wh_GetIntSetting(L"showAmPm") != 0;
+
     // 2-row vertical stack clocks have no seconds display.
     // "auto" follows the theme default (off for Minimalist Sonoma, macOS Liquid Glass styles, and flip clocks;
     // on for Retro Pixel, ANSI Shadow, and Cyberpunk HUD).
@@ -3331,7 +3379,8 @@ void LoadSettings() {
 
     std::wstring rawAlign = ReadStringSetting(L"clockAlignment", L"auto");
     if (rawAlign != L"auto" && rawAlign != L"topCenter" && rawAlign != L"center" &&
-        rawAlign != L"bottomLeft" && rawAlign != L"left" && rawAlign != L"right") {
+        rawAlign != L"bottomLeft" && rawAlign != L"bottomCenter" &&
+        rawAlign != L"left" && rawAlign != L"right") {
         rawAlign = L"auto";
     }
 
@@ -3832,6 +3881,10 @@ void ApplyAlignmentAndMargin(wuxc::Grid& rootContainer) {
         rootContainer.HorizontalAlignment(wux::HorizontalAlignment::Left);
         rootContainer.VerticalAlignment(wux::VerticalAlignment::Bottom);
         rootContainer.Margin(wux::Thickness{ 80.0, 0.0, 0.0, 80.0 + (double)g_settings.verticalOffset });
+    } else if (g_settings.clockAlignment == L"bottomCenter") {
+        rootContainer.HorizontalAlignment(wux::HorizontalAlignment::Center);
+        rootContainer.VerticalAlignment(wux::VerticalAlignment::Bottom);
+        rootContainer.Margin(wux::Thickness{ 0.0, 0.0, 0.0, 80.0 + (double)g_settings.verticalOffset });
     } else {
         rootContainer.HorizontalAlignment(wux::HorizontalAlignment::Center);
         rootContainer.VerticalAlignment(wux::VerticalAlignment::Center);
@@ -4349,7 +4402,7 @@ wuxc::Grid CreateFlipCard(double width, double height, double cornerRadius, doub
     topContainer.Children().Append(topText);
 
     // AM/PM badge on the clock card (12-hour format, top-left of the top flap).
-    if (isHourCard && g_settings.timeFormat == L"12h") {
+    if (isHourCard && g_settings.showAmPm) {
         wuxc::Border ampmBadge;
         ampmBadge.HorizontalAlignment(wux::HorizontalAlignment::Left);
         ampmBadge.VerticalAlignment(wux::VerticalAlignment::Top);
@@ -4575,7 +4628,7 @@ wuxc::Grid CreateVintageFlipCard(double width, double height, double cornerRadiu
     outText = cardText;
 
     // Vintage Mechanical AM/PM Tag on Hour Card (12h format)
-    if (isHourCard && g_settings.timeFormat == L"12h") {
+    if (isHourCard && g_settings.showAmPm) {
         wuxc::Border ampmBadge;
         ampmBadge.HorizontalAlignment(wux::HorizontalAlignment::Left);
         ampmBadge.VerticalAlignment(wux::VerticalAlignment::Top);
@@ -4898,7 +4951,7 @@ wux::UIElement BuildCyberpunkClockElement() {
     hudContent.Children().Append(scanline);
 
     // --- BOTTOM TELEMETRY DATE & AM/PM BAR ---
-    bool is12h = (g_settings.timeFormat == L"12h");
+    bool is12h = g_settings.showAmPm;
     if (g_settings.showDateCapsule || is12h) {
         wuxc::StackPanel bottomBar;
         bottomBar.Orientation(wuxc::Orientation::Horizontal);
@@ -5202,7 +5255,7 @@ wux::UIElement BuildPixelClockElement() {
     verticalLayout.Children().Append(matrixLayout);
 
     // Date & 12-Hour AM/PM Indicator Row (keeps LED dot matrix centered and symmetrical)
-    bool is12h = (g_settings.timeFormat == L"12h");
+    bool is12h = g_settings.showAmPm;
     if (g_settings.showDateCapsule || is12h) {
         wuxc::StackPanel bottomInfoRow;
         bottomInfoRow.Orientation(wuxc::Orientation::Horizontal);
@@ -6076,7 +6129,7 @@ wux::UIElement BuildMacOSClockElement() {
         : wu::ColorHelper::FromArgb(240, 255, 255, 255);
 
     // 1. macOS Date & 12-Hour AM/PM Header (Positioned elegantly ABOVE the time)
-    bool is12h = (g_settings.timeFormat == L"12h");
+    bool is12h = g_settings.showAmPm;
     if (g_settings.showDateCapsule || is12h) {
         wuxc::Grid dateLayerGrid;
         dateLayerGrid.HorizontalAlignment(hAlign);
@@ -6872,7 +6925,7 @@ wux::UIElement BuildMacosGlassClockElement(const std::wstring& style) {
     verticalLayout.HorizontalAlignment(hAlign);
 
     // 1. Lock Screen Date & Optional AM/PM Header ABOVE the clock
-    bool is12h = (g_settings.timeFormat == L"12h");
+    bool is12h = g_settings.showAmPm;
     if (g_settings.showDateCapsule || is12h) {
         wuxc::Grid dateLayerGrid;
         dateLayerGrid.HorizontalAlignment(hAlign);
@@ -7091,7 +7144,7 @@ wux::UIElement BuildVerticalClockHelper(
         panel.Children().Append(dateText);
         g_dateTextBlock = dateText;
 
-        if (g_settings.timeFormat == L"12h") {
+        if (g_settings.showAmPm) {
             wuxc::TextBlock sepText;
             sepText.FontSize(15.0);
             sepText.FontFamily(wuxm::FontFamily(L"Segoe UI Variable Text"));
@@ -7112,7 +7165,7 @@ wux::UIElement BuildVerticalClockHelper(
 
         capsule.Child(panel);
         verticalLayout.Children().Append(capsule);
-    } else if (g_settings.timeFormat == L"12h") {
+    } else if (g_settings.showAmPm) {
         // Dedicated AM/PM capsule if date capsule is disabled
         wuxc::Border ampmCapsule;
         ampmCapsule.Background(wuxm::SolidColorBrush(wu::ColorHelper::FromArgb(32, 255, 255, 255)));
@@ -7412,7 +7465,7 @@ wux::UIElement BuildAnsiShadowClockElement() {
     g_ansiShadowBrush = wuxm::SolidColorBrush(withAlpha(colPrimary, 145));
 
     // Top terminal prompt bar (plus right-side AM/PM & :SS indicators)
-    bool hasRightIndicators = (g_settings.timeFormat == L"12h") || g_settings.showSeconds;
+    bool hasRightIndicators = g_settings.showAmPm || g_settings.showSeconds;
     if (g_settings.ansi.showPromptBar || hasRightIndicators) {
         wuxc::Grid headerBar;
         headerBar.HorizontalAlignment(wux::HorizontalAlignment::Stretch);
@@ -7461,7 +7514,7 @@ wux::UIElement BuildAnsiShadowClockElement() {
             rightStatus.HorizontalAlignment(wux::HorizontalAlignment::Right);
             rightStatus.VerticalAlignment(wux::VerticalAlignment::Center);
 
-            if (g_settings.timeFormat == L"12h") {
+            if (g_settings.showAmPm) {
                 wuxc::Border ampmPill;
                 ampmPill.Background(wuxm::SolidColorBrush(withAlpha(colPrimary, 36)));
                 ampmPill.BorderBrush(wuxm::SolidColorBrush(withAlpha(colPrimary, 110)));
@@ -8249,6 +8302,7 @@ void WINAPI RebuildOnUiThread(PVOID) {
 
 ULONGLONG g_lastUiTick = 0;
 ULONGLONG g_lastFullScan = 0;
+WORD g_lastTickSecond = 61;
 
 void OnUiThreadTick() {
     if (!g_isSystemAwake.load() || !g_isDisplayOn.load()) {
@@ -8261,8 +8315,15 @@ void OnUiThreadTick() {
         return;
     }
 
+    // A tick is always let through when the wall-clock second changes, so the
+    // seconds advance exactly once per second instead of being sampled by the
+    // throttle at an unrelated phase.
+    SYSTEMTIME stNow;
+    GetLocalTime(&stNow);
+    bool secondChanged = (stNow.wSecond != g_lastTickSecond);
+
     int intervalMs = g_settings.showSeconds ? 500 : 1000;
-    if ((now - g_lastUiTick) < static_cast<ULONGLONG>(intervalMs)) {
+    if (!secondChanged && (now - g_lastUiTick) < static_cast<ULONGLONG>(intervalMs)) {
         return;
     }
 
@@ -8281,6 +8342,7 @@ void OnUiThreadTick() {
     }
 
     g_lastUiTick = now;
+    g_lastTickSecond = stNow.wSecond;
 
     if (g_settingsDirty.exchange(false)) {
         try {
@@ -8359,6 +8421,13 @@ HWND FindCoreWindow() {
     return found;
 }
 
+// Milliseconds until just after the next wall-clock second boundary.
+DWORD MsUntilNextSecond() {
+    SYSTEMTIME st;
+    GetLocalTime(&st);
+    return 1000 - st.wMilliseconds + 2;
+}
+
 DWORD WINAPI WorkerThreadProc(LPVOID) {
     // Wait for LockApp's CoreWindow, then install the message hook on its
     // thread. Retry until the window exists or the mod is unloaded.
@@ -8388,9 +8457,10 @@ DWORD WINAPI WorkerThreadProc(LPVOID) {
         Wh_Log(L"SetWindowsHookEx(WH_GETMESSAGE) failed: %u", GetLastError());
     }
 
-    // Wake the UI thread periodically. The hook itself throttles updates to
-    // 500 ms when seconds are shown and to 1000 ms otherwise.
-    while (WaitForSingleObject(g_stopEvent, 500) == WAIT_TIMEOUT) {
+    // Wake the UI thread right after every wall-clock second boundary so the
+    // seconds display ticks evenly. The wait is recomputed on every iteration,
+    // so an early or late wake-up corrects itself.
+    while (WaitForSingleObject(g_stopEvent, MsUntilNextSecond()) == WAIT_TIMEOUT) {
         if (!g_isSystemAwake.load() || !g_isDisplayOn.load()) {
             continue;
         }
