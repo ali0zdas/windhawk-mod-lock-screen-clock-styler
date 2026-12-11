@@ -7,6 +7,9 @@
 !/.gitignore
 !/LICENSE
 
-# Track screenshot assets used by the README files
+# Track screenshot and README SVG assets
 !/screenshots/
 !/screenshots/**
+!/assets/
+!/assets/readme/
+!/assets/readme/**
