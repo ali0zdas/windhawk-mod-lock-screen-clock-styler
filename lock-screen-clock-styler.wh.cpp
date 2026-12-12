@@ -55,9 +55,11 @@ Customize and enhance the Windows 11 lock screen clock with modern designs, fros
 | Flip Clock Styles (Classic, Modern) | ![Flip Clock Styles](https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/flip%20clock%20styles.png) |
 | Minimalist Sonoma | ![Minimalist Sonoma](https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/sonoma%20v3.1.png) |
 | Cyberpunk Sci-Fi HUD | ![Cyberpunk Sci-Fi HUD](https://raw.githubusercontent.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/main/screenshots/cyberpunk%20hud.png) |
+| Word Clock (Letter Grid) | ![Word Clock](https://raw.githubusercontent.com/sid-skippy/windhawk-mod-lock-screen-clock-styler/main/screenshots/word%20clock.png) |
+
 
 ## Features:
-- **Multiple Distinct Clock Styles:** 12 distinct styles including Retro Pixel, 3 Vertical Stack styles (Pixel, Dual Weight, Heavy Impact), ANSI Shadow (Terminal ASCII), Modern & Classic Flip Clocks, Minimalist Sonoma, 3 macOS Liquid Glass styles (Stencil, Rails, Tall / Stretch), and Cyberpunk Sci-Fi HUD.
+- **Multiple Distinct Clock Styles:** 13 distinct styles including Retro Pixel, 3 Vertical Stack styles (Pixel, Dual Weight, Heavy Impact), ANSI Shadow (Terminal ASCII), Modern & Classic Flip Clocks, Minimalist Sonoma, 3 macOS Liquid Glass styles (Stencil, Rails, Tall / Stretch), Cyberpunk Sci-Fi HUD, and a Word Clock letter grid.
 - **Adjustable Liquid Glass Engine:** GPU-accelerated Composition backdrop blur, color saturation, and specular rim highlights for Minimalist Sonoma and all 3 macOS Liquid Glass styles, plus adjustable vertical stretch and stroke weight.
 - **Per-Theme Customizations:** Dedicated settings groups for each theme family — curated color palettes (plus custom `#RGB` / `#RRGGBB` / `#AARRGGBB` hex values via Windhawk's Advanced raw settings), built-in Windows fonts, font weight, drop-shadow toggles, LED dot shapes, backplate/card opacity, and HUD/terminal header bars.
 - **Lightweight & Thread-Safe:** Native XAML injection without XAML Diagnostics TAP, ensuring minimal CPU overhead.
@@ -114,6 +116,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "Default Clock Only (No Custom Clock)"
   $options:tr-TR:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -126,6 +129,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "Yalnızca Varsayılan Saat (Özel Saat Yok)"
   $options:zh-CN:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -138,6 +142,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "仅默认时钟（无自定义时钟）"
   $options:zh-TW:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -150,6 +155,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "僅預設時鐘（無自訂時鐘）"
   $options:ru-RU:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -162,6 +168,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "Только стандартные часы (без кастомных)"
   $options:de-DE:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -174,6 +181,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "Nur Standard-Uhr (keine benutzerdefinierte Uhr)"
   $options:es-ES:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -186,6 +194,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "Solo reloj predeterminado (sin reloj personalizado)"
   $options:pt-BR:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -198,6 +207,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "Apenas relógio padrão (sem relógio personalizado)"
   $options:fr-FR:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -210,6 +220,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "Horloge par défaut uniquement (aucune personnalisation)"
   $options:it-IT:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -222,6 +233,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "Solo orologio predefinito (nessun orologio personalizzato)"
   $options:pl-PL:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -234,6 +246,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "Tylko domyślny zegar (brak własnego zegara)"
   $options:ja-JP:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -246,6 +259,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "デフォルトの時計のみ（カスタム時計なし）"
   $options:ko-KR:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -258,6 +272,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "기본 시계만 사용 (사용자 지정 시계 없음)"
   $options:uk-UA:
     - pixel: "Retro Pixel / LED Dot Matrix"
@@ -270,6 +285,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - vintage: "Classic Flip Clock"
     - macos: "Minimalist Sonoma (Clean Typography)"
     - cyberpunk: "Cyberpunk Sci-Fi HUD Terminal"
+    - wordClock: "Word Clock (Letter Grid)"
     - defaultOnly: "Лише стандартний годинник (без власного)"
 - timeFormat: auto
   $name: "🕒 Time Format"
@@ -356,6 +372,35 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - auto: "Автоматично (За замовчуванням Windows)"
     - 24h: "24-годинний (14:30)"
     - 12h: "12-годинний AM/PM (02:30 PM)"
+- showAmPm: true
+  $name: "☀️ Show AM/PM"
+  $name:tr-TR: "☀️ AM/PM Göstergesini Göster"
+  $name:zh-CN: "☀️ 显示 AM/PM"
+  $name:zh-TW: "☀️ 顯示 AM/PM"
+  $name:ru-RU: "☀️ Показывать AM/PM"
+  $name:de-DE: "☀️ AM/PM anzeigen"
+  $name:es-ES: "☀️ Mostrar AM/PM"
+  $name:pt-BR: "☀️ Mostrar AM/PM"
+  $name:fr-FR: "☀️ Afficher AM/PM"
+  $name:it-IT: "☀️ Mostra AM/PM"
+  $name:pl-PL: "☀️ Pokaż AM/PM"
+  $name:ja-JP: "☀️ AM/PM を表示"
+  $name:ko-KR: "☀️ AM/PM 표시"
+  $name:uk-UA: "☀️ Показувати AM/PM"
+  $description: "Shows or hides the AM/PM indicator when the 12-hour time format is selected. Has no effect in 24-hour format."
+  $description:tr-TR: "12 saat formatı seçiliyken AM/PM göstergesini gösterir veya gizler. 24 saat formatında etkisi yoktur."
+  $description:zh-CN: "选择 12 小时制时，显示或隐藏 AM/PM 指示器。在 24 小时制下无效。"
+  $description:zh-TW: "選擇 12 小時制時，顯示或隱藏 AM/PM 指示器。在 24 小時制下無效。"
+  $description:ru-RU: "Показывает или скрывает индикатор AM/PM при выборе 12-часового формата. В 24-часовом формате не действует."
+  $description:de-DE: "Zeigt die AM/PM-Anzeige an oder blendet sie aus, wenn das 12-Stunden-Format gewählt ist. Im 24-Stunden-Format ohne Wirkung."
+  $description:es-ES: "Muestra u oculta el indicador AM/PM cuando se selecciona el formato de 12 horas. No tiene efecto en el formato de 24 horas."
+  $description:pt-BR: "Mostra ou oculta o indicador AM/PM quando o formato de 12 horas está selecionado. Não tem efeito no formato de 24 horas."
+  $description:fr-FR: "Affiche ou masque l'indicateur AM/PM lorsque le format 12 heures est sélectionné. Sans effet en format 24 heures."
+  $description:it-IT: "Mostra o nasconde l'indicatore AM/PM quando è selezionato il formato a 12 ore. Nessun effetto nel formato a 24 ore."
+  $description:pl-PL: "Pokazuje lub ukrywa wskaźnik AM/PM, gdy wybrano format 12-godzinny. Nie ma wpływu w formacie 24-godzinnym."
+  $description:ja-JP: "12時間表示を選択している場合に、AM/PM の表示/非表示を切り替えます。24時間表示では無効です。"
+  $description:ko-KR: "12시간 형식을 선택한 경우 AM/PM 표시를 보이거나 숨깁니다. 24시간 형식에서는 영향이 없습니다."
+  $description:uk-UA: "Показує або приховує індикатор AM/PM, коли вибрано 12-годинний формат. У 24-годинному форматі не діє."
 - showSeconds: auto
   $name: "⏱️ Show Seconds"
   $name:tr-TR: "⏱️ Saniyeyi Göster"
@@ -504,6 +549,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Top Center (macOS Style)"
     - center: "Center of Screen"
     - bottomLeft: "Bottom-Left (Sonoma Style)"
+    - bottomCenter: "Bottom Center"
     - left: "Left Side"
     - right: "Right Side"
   $options:tr-TR:
@@ -511,6 +557,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Üst Orta (macOS Stili)"
     - center: "Ekranın Ortası"
     - bottomLeft: "Sol Alt (Sonoma Stili)"
+    - bottomCenter: "Alt Orta"
     - left: "Sol Taraf"
     - right: "Sağ Taraf"
   $options:zh-CN:
@@ -518,6 +565,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "顶部居中（macOS 样式）"
     - center: "屏幕居中"
     - bottomLeft: "左下角（Sonoma 样式）"
+    - bottomCenter: "底部居中"
     - left: "靠左"
     - right: "靠右"
   $options:zh-TW:
@@ -525,6 +573,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "頂部置中（macOS 樣式）"
     - center: "螢幕置中"
     - bottomLeft: "左下角（Sonoma 樣式）"
+    - bottomCenter: "底部置中"
     - left: "靠左"
     - right: "靠右"
   $options:ru-RU:
@@ -532,6 +581,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Сверху по центру (стиль macOS)"
     - center: "По центру экрана"
     - bottomLeft: "Слева внизу (стиль Sonoma)"
+    - bottomCenter: "Внизу по центру"
     - left: "Слева"
     - right: "Справа"
   $options:de-DE:
@@ -539,6 +589,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Oben mittig (macOS-Stil)"
     - center: "Bildschirmmitte"
     - bottomLeft: "Unten links (Sonoma-Stil)"
+    - bottomCenter: "Unten mittig"
     - left: "Links"
     - right: "Rechts"
   $options:es-ES:
@@ -546,6 +597,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Arriba al centro (estilo macOS)"
     - center: "Centro de la pantalla"
     - bottomLeft: "Abajo a la izquierda (estilo Sonoma)"
+    - bottomCenter: "Abajo al centro"
     - left: "Lado izquierdo"
     - right: "Lado derecho"
   $options:pt-BR:
@@ -553,6 +605,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Topo centralizado (estilo macOS)"
     - center: "Centro da tela"
     - bottomLeft: "Canto inferior esquerdo (estilo Sonoma)"
+    - bottomCenter: "Parte inferior centralizada"
     - left: "Lado esquerdo"
     - right: "Lado direito"
   $options:fr-FR:
@@ -560,6 +613,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "En haut au centre (style macOS)"
     - center: "Centre de l'écran"
     - bottomLeft: "En bas à gauche (style Sonoma)"
+    - bottomCenter: "En bas au centre"
     - left: "Côté gauche"
     - right: "Côté droit"
   $options:it-IT:
@@ -567,6 +621,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "In alto al centro (stile macOS)"
     - center: "Centro dello schermo"
     - bottomLeft: "In basso a sinistra (stile Sonoma)"
+    - bottomCenter: "In basso al centro"
     - left: "Lato sinistro"
     - right: "Lato destro"
   $options:pl-PL:
@@ -574,6 +629,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Góra środek (styl macOS)"
     - center: "Środek ekranu"
     - bottomLeft: "Lewy dolny róg (styl Sonoma)"
+    - bottomCenter: "Dół środek"
     - left: "Po lewej stronie"
     - right: "Po prawej stronie"
   $options:ja-JP:
@@ -581,6 +637,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "上部中央（macOS スタイル）"
     - center: "画面中央"
     - bottomLeft: "左下（Sonoma スタイル）"
+    - bottomCenter: "下部中央"
     - left: "左寄せ"
     - right: "右寄せ"
   $options:ko-KR:
@@ -588,6 +645,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "상단 중앙 (macOS 스타일)"
     - center: "화면 중앙"
     - bottomLeft: "왼쪽 하단 (Sonoma 스타일)"
+    - bottomCenter: "하단 중앙"
     - left: "왼쪽"
     - right: "오른쪽"
   $options:uk-UA:
@@ -595,6 +653,7 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
     - topCenter: "Зверху по центру (стиль macOS)"
     - center: "По центру екрана"
     - bottomLeft: "Внизу ліворуч (стиль Sonoma)"
+    - bottomCenter: "Внизу по центру"
     - left: "Ліворуч"
     - right: "Праворуч"
 - verticalOffset: 0
@@ -3033,6 +3092,996 @@ Feedback, bug reports, and theme suggestions are warmly welcomed! If you'd like 
   $name:ja-JP: "⚡ Cyberpunk Sci-Fi HUD"
   $name:ko-KR: "⚡ Cyberpunk Sci-Fi HUD"
   $name:uk-UA: "⚡ Cyberpunk Sci-Fi HUD"
+- wordClockSettings:
+  - fontFamily: default
+    $name: "🔤 Font Family"
+    $name:tr-TR: "🔤 Yazı Tipi"
+    $name:zh-CN: "🔤 字体"
+    $name:zh-TW: "🔤 字型"
+    $name:ru-RU: "🔤 Шрифт"
+    $name:de-DE: "🔤 Schriftart"
+    $name:es-ES: "🔤 Fuente"
+    $name:pt-BR: "🔤 Fonte"
+    $name:fr-FR: "🔤 Police"
+    $name:it-IT: "🔤 Carattere"
+    $name:pl-PL: "🔤 Czcionka"
+    $name:ja-JP: "🔤 フォント"
+    $name:ko-KR: "🔤 글꼴"
+    $name:uk-UA: "🔤 Шрифт"
+    $description: "Font used for the Word Clock letters."
+    $description:tr-TR: "Kelime Saati harfleri için kullanılan yazı tipi."
+    $description:zh-CN: "文字时钟字母所用的字体。"
+    $description:zh-TW: "文字時鐘字母使用的字型。"
+    $description:ru-RU: "Шрифт букв словесных часов."
+    $description:de-DE: "Schriftart für die Buchstaben der Wortuhr."
+    $description:es-ES: "Fuente usada para las letras del Reloj de palabras."
+    $description:pt-BR: "Fonte usada nas letras do Relógio de palavras."
+    $description:fr-FR: "Police utilisée pour les lettres de l'horloge littérale."
+    $description:it-IT: "Carattere usato per le lettere dell'Orologio a parole."
+    $description:pl-PL: "Czcionka liter zegara słownego."
+    $description:ja-JP: "文字時計の文字に使用するフォント。"
+    $description:ko-KR: "단어 시계 글자에 사용할 글꼴입니다."
+    $description:uk-UA: "Шрифт літер словесного годинника."
+    $options:
+      - default: "Theme Default"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:tr-TR:
+      - default: "Tema Varsayılanı"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:zh-CN:
+      - default: "主题默认"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:zh-TW:
+      - default: "佈景主題預設"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:ru-RU:
+      - default: "По умолчанию темы"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:de-DE:
+      - default: "Design-Standard"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:es-ES:
+      - default: "Predeterminado del tema"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:pt-BR:
+      - default: "Padrão do tema"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:fr-FR:
+      - default: "Par défaut du thème"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:it-IT:
+      - default: "Predefinito del tema"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:pl-PL:
+      - default: "Domyślna motywu"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:ja-JP:
+      - default: "テーマ既定値"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:ko-KR:
+      - default: "테마 기본값"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+    $options:uk-UA:
+      - default: "За замовчуванням теми"
+      - Segoe UI Variable Display: "Segoe UI Variable Display"
+      - Segoe UI Light: "Segoe UI Light"
+      - Bahnschrift: "Bahnschrift"
+      - Impact: "Impact"
+      - Consolas: "Consolas"
+      - Calibri Light: "Calibri Light"
+      - Georgia: "Georgia"
+      - Trebuchet MS: "Trebuchet MS"
+  - fontWeight: default
+    $name: "🏋️ Font Weight"
+    $name:tr-TR: "🏋️ Yazı Kalınlığı"
+    $name:zh-CN: "🏋️ 字重"
+    $name:zh-TW: "🏋️ 字重"
+    $name:ru-RU: "🏋️ Насыщенность шрифта"
+    $name:de-DE: "🏋️ Schriftstärke"
+    $name:es-ES: "🏋️ Grosor de fuente"
+    $name:pt-BR: "🏋️ Espessura da fonte"
+    $name:fr-FR: "🏋️ Épaisseur de police"
+    $name:it-IT: "🏋️ Spessore carattere"
+    $name:pl-PL: "🏋️ Grubość czcionki"
+    $name:ja-JP: "🏋️ フォントの太さ"
+    $name:ko-KR: "🏋️ 글꼴 두께"
+    $name:uk-UA: "🏋️ Товщина шрифту"
+    $description: "Letter weight for the Word Clock."
+    $description:tr-TR: "Kelime Saati harflerinin kalınlığı."
+    $description:zh-CN: "文字时钟字母的字重。"
+    $description:zh-TW: "文字時鐘字母的字重。"
+    $description:ru-RU: "Насыщенность букв словесных часов."
+    $description:de-DE: "Schriftstärke der Wortuhr-Buchstaben."
+    $description:es-ES: "Grosor de las letras del Reloj de palabras."
+    $description:pt-BR: "Espessura das letras do Relógio de palavras."
+    $description:fr-FR: "Épaisseur des lettres de l'horloge littérale."
+    $description:it-IT: "Spessore delle lettere dell'Orologio a parole."
+    $description:pl-PL: "Grubość liter zegara słownego."
+    $description:ja-JP: "文字時計の文字の太さ。"
+    $description:ko-KR: "단어 시계 글자의 두께입니다."
+    $description:uk-UA: "Товщина літер словесного годинника."
+    $options:
+      - default: "Theme Default"
+      - thin: "Thin"
+      - light: "Light"
+      - normal: "Regular"
+      - semibold: "SemiBold"
+      - bold: "Bold"
+    $options:tr-TR:
+      - default: "Tema Varsayılanı"
+      - thin: "İnce (Thin)"
+      - light: "Hafif (Light)"
+      - normal: "Normal (Regular)"
+      - semibold: "Yarı Kalın (SemiBold)"
+      - bold: "Kalın (Bold)"
+    $options:zh-CN:
+      - default: "主题默认"
+      - thin: "极细 (Thin)"
+      - light: "细体 (Light)"
+      - normal: "常规 (Regular)"
+      - semibold: "半粗体 (SemiBold)"
+      - bold: "粗体 (Bold)"
+    $options:zh-TW:
+      - default: "佈景主題預設"
+      - thin: "極細 (Thin)"
+      - light: "細體 (Light)"
+      - normal: "標準 (Regular)"
+      - semibold: "半粗體 (SemiBold)"
+      - bold: "粗體 (Bold)"
+    $options:ru-RU:
+      - default: "По умолчанию темы"
+      - thin: "Тонкий (Thin)"
+      - light: "Светлый (Light)"
+      - normal: "Обычный (Regular)"
+      - semibold: "Полужирный (SemiBold)"
+      - bold: "Жирный (Bold)"
+    $options:de-DE:
+      - default: "Design-Standard"
+      - thin: "Dünn (Thin)"
+      - light: "Leicht (Light)"
+      - normal: "Normal (Regular)"
+      - semibold: "Halbfett (SemiBold)"
+      - bold: "Fett (Bold)"
+    $options:es-ES:
+      - default: "Predeterminado del tema"
+      - thin: "Fina (Thin)"
+      - light: "Ligera (Light)"
+      - normal: "Normal (Regular)"
+      - semibold: "Seminegrita (SemiBold)"
+      - bold: "Negrita (Bold)"
+    $options:pt-BR:
+      - default: "Padrão do tema"
+      - thin: "Fina (Thin)"
+      - light: "Leve (Light)"
+      - normal: "Normal (Regular)"
+      - semibold: "Seminegrito (SemiBold)"
+      - bold: "Negrito (Bold)"
+    $options:fr-FR:
+      - default: "Par défaut du thème"
+      - thin: "Fin (Thin)"
+      - light: "Léger (Light)"
+      - normal: "Normal (Regular)"
+      - semibold: "Semi-gras (SemiBold)"
+      - bold: "Gras (Bold)"
+    $options:it-IT:
+      - default: "Predefinito del tema"
+      - thin: "Sottile (Thin)"
+      - light: "Leggero (Light)"
+      - normal: "Normale (Regular)"
+      - semibold: "Semigrassetto (SemiBold)"
+      - bold: "Grassetto (Bold)"
+    $options:pl-PL:
+      - default: "Domyślna motywu"
+      - thin: "Cienka (Thin)"
+      - light: "Lekka (Light)"
+      - normal: "Zwykła (Regular)"
+      - semibold: "Półgruba (SemiBold)"
+      - bold: "Pogrubiona (Bold)"
+    $options:ja-JP:
+      - default: "テーマ既定値"
+      - thin: "極細 (Thin)"
+      - light: "細字 (Light)"
+      - normal: "標準 (Regular)"
+      - semibold: "中太 (SemiBold)"
+      - bold: "太字 (Bold)"
+    $options:ko-KR:
+      - default: "테마 기본값"
+      - thin: "가는체 (Thin)"
+      - light: "가벼운체 (Light)"
+      - normal: "보통 (Regular)"
+      - semibold: "중간 굵기 (SemiBold)"
+      - bold: "굵게 (Bold)"
+    $options:uk-UA:
+      - default: "За замовчуванням теми"
+      - thin: "Тонкий (Thin)"
+      - light: "Світлий (Light)"
+      - normal: "Звичайний (Regular)"
+      - semibold: "Напівжирний (SemiBold)"
+      - bold: "Жирний (Bold)"
+  - litColor: default
+    $name: "🌟 Lit Letter Color"
+    $name:tr-TR: "🌟 Yanan Harf Rengi"
+    $name:zh-CN: "🌟 点亮字母颜色"
+    $name:zh-TW: "🌟 點亮字母顏色"
+    $name:ru-RU: "🌟 Цвет активных букв"
+    $name:de-DE: "🌟 Farbe leuchtender Buchstaben"
+    $name:es-ES: "🌟 Color de letras encendidas"
+    $name:pt-BR: "🌟 Cor das letras acesas"
+    $name:fr-FR: "🌟 Couleur des lettres allumées"
+    $name:it-IT: "🌟 Colore lettere accese"
+    $name:pl-PL: "🌟 Kolor podświetlonych liter"
+    $name:ja-JP: "🌟 点灯文字の色"
+    $name:ko-KR: "🌟 켜진 글자 색상"
+    $name:uk-UA: "🌟 Колір активних літер"
+    $description: "Color of the letters that spell the current time."
+    $description:tr-TR: "Geçerli saati oluşturan harflerin rengi."
+    $description:zh-CN: "拼出当前时间的字母颜色。"
+    $description:zh-TW: "拼出目前時間的字母顏色。"
+    $description:ru-RU: "Цвет букв, составляющих текущее время."
+    $description:de-DE: "Farbe der Buchstaben, die die aktuelle Uhrzeit bilden."
+    $description:es-ES: "Color de las letras que forman la hora actual."
+    $description:pt-BR: "Cor das letras que formam a hora atual."
+    $description:fr-FR: "Couleur des lettres qui forment l'heure actuelle."
+    $description:it-IT: "Colore delle lettere che compongono l'ora attuale."
+    $description:pl-PL: "Kolor liter tworzących aktualną godzinę."
+    $description:ja-JP: "現在の時刻を表す文字の色。"
+    $description:ko-KR: "현재 시각을 나타내는 글자의 색상입니다."
+    $description:uk-UA: "Колір літер, що складають поточний час."
+    $options:
+      - default: "🎨 Theme Default (White)"
+      - white: "⚪ Pure White"
+      - black: "⚫ Black"
+      - red: "🔴 Red"
+      - orange: "🟠 Orange"
+      - yellow: "🟡 Yellow"
+      - silver: "🩶 Soft Silver"
+      - cyan: "🩵 Electric Cyan"
+      - blue: "🔵 Sky Blue"
+      - green: "🟢 Matrix Green"
+      - amber: "🔶 Warm Amber"
+      - coral: "🪸 Coral Red"
+      - magenta: "🩷 Neon Magenta"
+      - violet: "🟣 Soft Violet"
+    $options:tr-TR:
+      - default: "🎨 Tema Varsayılanı (Beyaz)"
+      - white: "⚪ Saf Beyaz"
+      - black: "⚫ Siyah"
+      - red: "🔴 Kırmızı"
+      - orange: "🟠 Turuncu"
+      - yellow: "🟡 Sarı"
+      - silver: "🩶 Yumuşak Gümüş"
+      - cyan: "🩵 Elektrik Camgöbeği (Cyan)"
+      - blue: "🔵 Gök Mavisi"
+      - green: "🟢 Matrix Yeşili"
+      - amber: "🔶 Sıcak Kehribar"
+      - coral: "🪸 Mercan Kırmızısı"
+      - magenta: "🩷 Neon Eflatun (Magenta)"
+      - violet: "🟣 Yumuşak Mor"
+    $options:zh-CN:
+      - default: "🎨 主题默认（白色）"
+      - white: "⚪ 纯白"
+      - black: "⚫ 黑色"
+      - red: "🔴 红色"
+      - orange: "🟠 橙色"
+      - yellow: "🟡 黄色"
+      - silver: "🩶 柔和银"
+      - cyan: "🩵 电光青"
+      - blue: "🔵 天蓝"
+      - green: "🟢 矩阵绿"
+      - amber: "🔶 暖琥珀"
+      - coral: "🪸 珊瑚红"
+      - magenta: "🩷 霓虹品红"
+      - violet: "🟣 柔紫"
+    $options:zh-TW:
+      - default: "🎨 佈景主題預設（白色）"
+      - white: "⚪ 純白"
+      - black: "⚫ 黑色"
+      - red: "🔴 紅色"
+      - orange: "🟠 橙色"
+      - yellow: "🟡 黃色"
+      - silver: "🩶 柔和銀"
+      - cyan: "🩵 電光青"
+      - blue: "🔵 天藍"
+      - green: "🟢 矩陣綠"
+      - amber: "🔶 暖琥珀"
+      - coral: "🪸 珊瑚紅"
+      - magenta: "🩷 霓虹洋紅"
+      - violet: "🟣 柔紫"
+    $options:ru-RU:
+      - default: "🎨 По умолчанию темы (белый)"
+      - white: "⚪ Чистый белый"
+      - black: "⚫ Чёрный"
+      - red: "🔴 Красный"
+      - orange: "🟠 Оранжевый"
+      - yellow: "🟡 Жёлтый"
+      - silver: "🩶 Мягкое серебро"
+      - cyan: "🩵 Электрический циан"
+      - blue: "🔵 Небесно-голубой"
+      - green: "🟢 Матричный зелёный"
+      - amber: "🔶 Тёплый янтарный"
+      - coral: "🪸 Кораллово-красный"
+      - magenta: "🩷 Неоновая маджента"
+      - violet: "🟣 Мягкий фиолетовый"
+    $options:de-DE:
+      - default: "🎨 Design-Standard (Weiß)"
+      - white: "⚪ Reinweiß"
+      - black: "⚫ Schwarz"
+      - red: "🔴 Rot"
+      - orange: "🟠 Orange"
+      - yellow: "🟡 Gelb"
+      - silver: "🩶 Sanftes Silber"
+      - cyan: "🩵 Elektrisches Cyan"
+      - blue: "🔵 Himmelblau"
+      - green: "🟢 Matrix-Grün"
+      - amber: "🔶 Warmes Bernstein"
+      - coral: "🪸 Korallenrot"
+      - magenta: "🩷 Neon-Magenta"
+      - violet: "🟣 Sanftes Violett"
+    $options:es-ES:
+      - default: "🎨 Predeterminado del tema (Blanco)"
+      - white: "⚪ Blanco puro"
+      - black: "⚫ Negro"
+      - red: "🔴 Rojo"
+      - orange: "🟠 Naranja"
+      - yellow: "🟡 Amarillo"
+      - silver: "🩶 Plata suave"
+      - cyan: "🩵 Cian eléctrico"
+      - blue: "🔵 Azul cielo"
+      - green: "🟢 Verde Matrix"
+      - amber: "🔶 Ámbar cálido"
+      - coral: "🪸 Rojo coral"
+      - magenta: "🩷 Magenta neón"
+      - violet: "🟣 Violeta suave"
+    $options:pt-BR:
+      - default: "🎨 Padrão do tema (Branco)"
+      - white: "⚪ Branco puro"
+      - black: "⚫ Preto"
+      - red: "🔴 Vermelho"
+      - orange: "🟠 Laranja"
+      - yellow: "🟡 Amarelo"
+      - silver: "🩶 Prata suave"
+      - cyan: "🩵 Ciano elétrico"
+      - blue: "🔵 Azul celeste"
+      - green: "🟢 Verde Matrix"
+      - amber: "🔶 Âmbar quente"
+      - coral: "🪸 Vermelho coral"
+      - magenta: "🩷 Magenta neon"
+      - violet: "🟣 Violeta suave"
+    $options:fr-FR:
+      - default: "🎨 Par défaut du thème (Blanc)"
+      - white: "⚪ Blanc pur"
+      - black: "⚫ Noir"
+      - red: "🔴 Rouge"
+      - orange: "🟠 Orange"
+      - yellow: "🟡 Jaune"
+      - silver: "🩶 Argent doux"
+      - cyan: "🩵 Cyan électrique"
+      - blue: "🔵 Bleu ciel"
+      - green: "🟢 Vert Matrix"
+      - amber: "🔶 Ambre chaud"
+      - coral: "🪸 Rouge corail"
+      - magenta: "🩷 Magenta néon"
+      - violet: "🟣 Violet doux"
+    $options:it-IT:
+      - default: "🎨 Predefinito del tema (Bianco)"
+      - white: "⚪ Bianco puro"
+      - black: "⚫ Nero"
+      - red: "🔴 Rosso"
+      - orange: "🟠 Arancione"
+      - yellow: "🟡 Giallo"
+      - silver: "🩶 Argento tenue"
+      - cyan: "🩵 Ciano elettrico"
+      - blue: "🔵 Blu cielo"
+      - green: "🟢 Verde Matrix"
+      - amber: "🔶 Ambra caldo"
+      - coral: "🪸 Rosso corallo"
+      - magenta: "🩷 Magenta neon"
+      - violet: "🟣 Viola tenue"
+    $options:pl-PL:
+      - default: "🎨 Domyślny motywu (Biel)"
+      - white: "⚪ Czysta biel"
+      - black: "⚫ Czarny"
+      - red: "🔴 Czerwony"
+      - orange: "🟠 Pomarańczowy"
+      - yellow: "🟡 Żółty"
+      - silver: "🩶 Miękkie srebro"
+      - cyan: "🩵 Elektryczny cyjan"
+      - blue: "🔵 Błękit nieba"
+      - green: "🟢 Zieleń Matrix"
+      - amber: "🔶 Ciepły bursztyn"
+      - coral: "🪸 Koralowa czerwień"
+      - magenta: "🩷 Neonowa magenta"
+      - violet: "🟣 Delikatny fiolet"
+    $options:ja-JP:
+      - default: "🎨 テーマ既定値（白）"
+      - white: "⚪ ピュアホワイト"
+      - black: "⚫ ブラック"
+      - red: "🔴 レッド"
+      - orange: "🟠 オレンジ"
+      - yellow: "🟡 イエロー"
+      - silver: "🩶 ソフトシルバー"
+      - cyan: "🩵 エレクトリックシアン"
+      - blue: "🔵 スカイブルー"
+      - green: "🟢 マトリックスグリーン"
+      - amber: "🔶 ウォームアンバー"
+      - coral: "🪸 コーラルレッド"
+      - magenta: "🩷 ネオンマゼンタ"
+      - violet: "🟣 ソフトバイオレット"
+    $options:ko-KR:
+      - default: "🎨 테마 기본값 (흰색)"
+      - white: "⚪ 순수 흰색"
+      - black: "⚫ 블랙"
+      - red: "🔴 레드"
+      - orange: "🟠 오렌지"
+      - yellow: "🟡 옐로우"
+      - silver: "🩶 부드러운 실버"
+      - cyan: "🩵 일렉트릭 시안"
+      - blue: "🔵 스카이 블루"
+      - green: "🟢 매트릭스 그린"
+      - amber: "🔶 따뜻한 앰버"
+      - coral: "🪸 코랄 레드"
+      - magenta: "🩷 네온 마젠타"
+      - violet: "🟣 부드러운 바이올렛"
+    $options:uk-UA:
+      - default: "🎨 За замовчуванням теми (Білий)"
+      - white: "⚪ Чистий білий"
+      - black: "⚫ Чорний"
+      - red: "🔴 Червоний"
+      - orange: "🟠 Помаранчевий"
+      - yellow: "🟡 Жовтий"
+      - silver: "🩶 М'яке срібло"
+      - cyan: "🩵 Електричний ціан"
+      - blue: "🔵 Небесно-блакитний"
+      - green: "🟢 Матричний зелений"
+      - amber: "🔶 Теплий бурштиновий"
+      - coral: "🪸 Коралово-червоний"
+      - magenta: "🩷 Неонова маджента"
+      - violet: "🟣 М'який фіолетовий"
+  - dimOpacity: 22
+    $name: "🌫️ Unlit Letter Opacity (%)"
+    $name:tr-TR: "🌫️ Sönük Harf Opaklığı (%)"
+    $name:zh-CN: "🌫️ 未点亮字母不透明度 (%)"
+    $name:zh-TW: "🌫️ 未點亮字母不透明度 (%)"
+    $name:ru-RU: "🌫️ Непрозрачность неактивных букв (%)"
+    $name:de-DE: "🌫️ Deckkraft unbeleuchteter Buchstaben (%)"
+    $name:es-ES: "🌫️ Opacidad de letras apagadas (%)"
+    $name:pt-BR: "🌫️ Opacidade das letras apagadas (%)"
+    $name:fr-FR: "🌫️ Opacité des lettres éteintes (%)"
+    $name:it-IT: "🌫️ Opacità lettere spente (%)"
+    $name:pl-PL: "🌫️ Krycie wygaszonych liter (%)"
+    $name:ja-JP: "🌫️ 消灯文字の不透明度 (%)"
+    $name:ko-KR: "🌫️ 꺼진 글자 불투명도 (%)"
+    $name:uk-UA: "🌫️ Непрозорість неактивних літер (%)"
+    $description: "How visible the unlit filler letters are (0 to 100; default 22). 0 hides them completely."
+    $description:tr-TR: "Sönük dolgu harflerinin görünürlüğü (0 ile 100 arası; varsayılan 22). 0 bunları tamamen gizler."
+    $description:zh-CN: "未点亮填充字母的可见程度（0 到 100；默认 22）。0 表示完全隐藏。"
+    $description:zh-TW: "未點亮填充字母的可見程度（0 到 100；預設 22）。0 表示完全隱藏。"
+    $description:ru-RU: "Заметность неактивных букв-заполнителей (от 0 до 100; по умолчанию 22). 0 полностью скрывает их."
+    $description:de-DE: "Sichtbarkeit der nicht leuchtenden Füllbuchstaben (0 bis 100; Standard 22). 0 blendet sie vollständig aus."
+    $description:es-ES: "Visibilidad de las letras de relleno apagadas (0 a 100; predeterminado 22). 0 las oculta por completo."
+    $description:pt-BR: "Visibilidade das letras de preenchimento apagadas (0 a 100; padrão 22). 0 as oculta por completo."
+    $description:fr-FR: "Visibilité des lettres de remplissage éteintes (0 à 100 ; par défaut 22). 0 les masque complètement."
+    $description:it-IT: "Visibilità delle lettere di riempimento spente (da 0 a 100; predefinito 22). 0 le nasconde del tutto."
+    $description:pl-PL: "Widoczność wygaszonych liter wypełniających (od 0 do 100; domyślnie 22). 0 całkowicie je ukrywa."
+    $description:ja-JP: "消灯している埋め文字の見やすさ（0〜100、既定 22）。0 で完全に非表示。"
+    $description:ko-KR: "꺼진 채움 글자의 선명도입니다(0~100, 기본값 22). 0이면 완전히 숨깁니다."
+    $description:uk-UA: "Помітність неактивних літер-заповнювачів (від 0 до 100; за замовчуванням 22). 0 повністю ховає їх."
+  - backgroundStyle: glass
+    $name: "🪟 Panel Background"
+    $name:tr-TR: "🪟 Panel Arka Planı"
+    $name:zh-CN: "🪟 面板背景"
+    $name:zh-TW: "🪟 面板背景"
+    $name:ru-RU: "🪟 Фон панели"
+    $name:de-DE: "🪟 Panel-Hintergrund"
+    $name:es-ES: "🪟 Fondo del panel"
+    $name:pt-BR: "🪟 Fundo do painel"
+    $name:fr-FR: "🪟 Arrière-plan du panneau"
+    $name:it-IT: "🪟 Sfondo pannello"
+    $name:pl-PL: "🪟 Tło panelu"
+    $name:ja-JP: "🪟 パネルの背景"
+    $name:ko-KR: "🪟 패널 배경"
+    $name:uk-UA: "🪟 Тло панелі"
+    $description: "Background behind the letter grid: none, blurred Liquid Glass, or a solid color panel."
+    $description:tr-TR: "Harf ızgarasının arkasındaki zemin: yok, bulanık Liquid Glass veya düz renk paneli."
+    $description:zh-CN: "字母网格后的背景：无、模糊的 Liquid Glass 或纯色面板。"
+    $description:zh-TW: "字母網格後方的背景：無、模糊的 Liquid Glass 或純色面板。"
+    $description:ru-RU: "Фон за сеткой букв: без фона, размытый Liquid Glass или сплошная панель."
+    $description:de-DE: "Hintergrund hinter dem Buchstabenraster: keiner, unscharfes Liquid Glass oder einfarbiges Panel."
+    $description:es-ES: "Fondo detrás de la cuadrícula de letras: ninguno, Liquid Glass desenfocado o un panel de color sólido."
+    $description:pt-BR: "Fundo atrás da grade de letras: nenhum, Liquid Glass desfocado ou um painel de cor sólida."
+    $description:fr-FR: "Arrière-plan derrière la grille de lettres : aucun, Liquid Glass flouté ou panneau de couleur unie."
+    $description:it-IT: "Sfondo dietro la griglia di lettere: nessuno, Liquid Glass sfocato o pannello a tinta unita."
+    $description:pl-PL: "Tło za siatką liter: brak, rozmyte Liquid Glass lub jednolity panel."
+    $description:ja-JP: "文字グリッドの背後の背景：なし、ぼかしの Liquid Glass、または単色パネル。"
+    $description:ko-KR: "글자 격자 뒤의 배경: 없음, 흐림 Liquid Glass 또는 단색 패널."
+    $description:uk-UA: "Тло за сіткою літер: без тла, розмитий Liquid Glass або суцільна панель."
+    $options:
+      - none: "None"
+      - glass: "Liquid Glass (Blurred)"
+      - solid: "Solid Color"
+    $options:tr-TR:
+      - none: "Yok"
+      - glass: "Liquid Glass (Bulanık)"
+      - solid: "Düz Renk"
+    $options:zh-CN:
+      - none: "无"
+      - glass: "Liquid Glass（模糊）"
+      - solid: "纯色"
+    $options:zh-TW:
+      - none: "無"
+      - glass: "Liquid Glass（模糊）"
+      - solid: "純色"
+    $options:ru-RU:
+      - none: "Нет"
+      - glass: "Liquid Glass (размытие)"
+      - solid: "Сплошной цвет"
+    $options:de-DE:
+      - none: "Kein"
+      - glass: "Liquid Glass (unscharf)"
+      - solid: "Einfarbig"
+    $options:es-ES:
+      - none: "Ninguno"
+      - glass: "Liquid Glass (desenfocado)"
+      - solid: "Color sólido"
+    $options:pt-BR:
+      - none: "Nenhum"
+      - glass: "Liquid Glass (desfocado)"
+      - solid: "Cor sólida"
+    $options:fr-FR:
+      - none: "Aucun"
+      - glass: "Liquid Glass (flou)"
+      - solid: "Couleur unie"
+    $options:it-IT:
+      - none: "Nessuno"
+      - glass: "Liquid Glass (sfocato)"
+      - solid: "Tinta unita"
+    $options:pl-PL:
+      - none: "Brak"
+      - glass: "Liquid Glass (rozmyte)"
+      - solid: "Jednolity kolor"
+    $options:ja-JP:
+      - none: "なし"
+      - glass: "Liquid Glass（ぼかし）"
+      - solid: "単色"
+    $options:ko-KR:
+      - none: "없음"
+      - glass: "Liquid Glass (흐림)"
+      - solid: "단색"
+    $options:uk-UA:
+      - none: "Немає"
+      - glass: "Liquid Glass (розмиття)"
+      - solid: "Суцільний колір"
+  - backgroundColor: default
+    $name: "🎨 Background Color"
+    $name:tr-TR: "🎨 Arka Plan Rengi"
+    $name:zh-CN: "🎨 背景颜色"
+    $name:zh-TW: "🎨 背景顏色"
+    $name:ru-RU: "🎨 Цвет фона"
+    $name:de-DE: "🎨 Hintergrundfarbe"
+    $name:es-ES: "🎨 Color de fondo"
+    $name:pt-BR: "🎨 Cor de fundo"
+    $name:fr-FR: "🎨 Couleur d'arrière-plan"
+    $name:it-IT: "🎨 Colore sfondo"
+    $name:pl-PL: "🎨 Kolor tła"
+    $name:ja-JP: "🎨 背景色"
+    $name:ko-KR: "🎨 배경 색상"
+    $name:uk-UA: "🎨 Колір тла"
+    $description: "Tint color of the panel background. Has no effect when the background is None."
+    $description:tr-TR: "Panel arka planının renk tonu. Arka plan Yok olduğunda etkisi yoktur."
+    $description:zh-CN: "面板背景的着色。背景为“无”时无效。"
+    $description:zh-TW: "面板背景的色調。背景為「無」時無效。"
+    $description:ru-RU: "Оттенок фона панели. Не действует, если фон отключён."
+    $description:de-DE: "Farbton des Panel-Hintergrunds. Ohne Hintergrund ohne Wirkung."
+    $description:es-ES: "Color del fondo del panel. No tiene efecto si el fondo es Ninguno."
+    $description:pt-BR: "Cor do fundo do painel. Sem efeito quando o fundo é Nenhum."
+    $description:fr-FR: "Teinte de l'arrière-plan du panneau. Sans effet si l'arrière-plan est Aucun."
+    $description:it-IT: "Tinta dello sfondo del pannello. Nessun effetto se lo sfondo è Nessuno."
+    $description:pl-PL: "Odcień tła panelu. Brak efektu, gdy tło jest wyłączone."
+    $description:ja-JP: "パネル背景の色合い。背景が「なし」の場合は無効です。"
+    $description:ko-KR: "패널 배경의 색조입니다. 배경이 없음이면 적용되지 않습니다."
+    $description:uk-UA: "Відтінок тла панелі. Не діє, якщо тло вимкнено."
+    $options:
+      - default: "🎨 Theme Default (Dark)"
+      - white: "⚪ Pure White"
+      - black: "⚫ Black"
+      - red: "🔴 Red"
+      - orange: "🟠 Orange"
+      - yellow: "🟡 Yellow"
+      - silver: "🩶 Soft Silver"
+      - cyan: "🩵 Electric Cyan"
+      - blue: "🔵 Sky Blue"
+      - green: "🟢 Matrix Green"
+      - amber: "🔶 Warm Amber"
+      - coral: "🪸 Coral Red"
+      - magenta: "🩷 Neon Magenta"
+      - violet: "🟣 Soft Violet"
+    $options:tr-TR:
+      - default: "🎨 Tema Varsayılanı (Koyu)"
+      - white: "⚪ Saf Beyaz"
+      - black: "⚫ Siyah"
+      - red: "🔴 Kırmızı"
+      - orange: "🟠 Turuncu"
+      - yellow: "🟡 Sarı"
+      - silver: "🩶 Yumuşak Gümüş"
+      - cyan: "🩵 Elektrik Camgöbeği (Cyan)"
+      - blue: "🔵 Gök Mavisi"
+      - green: "🟢 Matrix Yeşili"
+      - amber: "🔶 Sıcak Kehribar"
+      - coral: "🪸 Mercan Kırmızısı"
+      - magenta: "🩷 Neon Eflatun (Magenta)"
+      - violet: "🟣 Yumuşak Mor"
+    $options:zh-CN:
+      - default: "🎨 主题默认（深色）"
+      - white: "⚪ 纯白"
+      - black: "⚫ 黑色"
+      - red: "🔴 红色"
+      - orange: "🟠 橙色"
+      - yellow: "🟡 黄色"
+      - silver: "🩶 柔和银"
+      - cyan: "🩵 电光青"
+      - blue: "🔵 天蓝"
+      - green: "🟢 矩阵绿"
+      - amber: "🔶 暖琥珀"
+      - coral: "🪸 珊瑚红"
+      - magenta: "🩷 霓虹品红"
+      - violet: "🟣 柔紫"
+    $options:zh-TW:
+      - default: "🎨 主題預設（深色）"
+      - white: "⚪ 純白"
+      - black: "⚫ 黑色"
+      - red: "🔴 紅色"
+      - orange: "🟠 橙色"
+      - yellow: "🟡 黃色"
+      - silver: "🩶 柔和銀"
+      - cyan: "🩵 電光青"
+      - blue: "🔵 天藍"
+      - green: "🟢 矩陣綠"
+      - amber: "🔶 暖琥珀"
+      - coral: "🪸 珊瑚紅"
+      - magenta: "🩷 霓虹洋紅"
+      - violet: "🟣 柔紫"
+    $options:ru-RU:
+      - default: "🎨 По умолчанию (тёмный)"
+      - white: "⚪ Чистый белый"
+      - black: "⚫ Чёрный"
+      - red: "🔴 Красный"
+      - orange: "🟠 Оранжевый"
+      - yellow: "🟡 Жёлтый"
+      - silver: "🩶 Мягкое серебро"
+      - cyan: "🩵 Электрический циан"
+      - blue: "🔵 Небесно-голубой"
+      - green: "🟢 Матричный зелёный"
+      - amber: "🔶 Тёплый янтарный"
+      - coral: "🪸 Кораллово-красный"
+      - magenta: "🩷 Неоновая маджента"
+      - violet: "🟣 Мягкий фиолетовый"
+    $options:de-DE:
+      - default: "🎨 Themenstandard (Dunkel)"
+      - white: "⚪ Reinweiß"
+      - black: "⚫ Schwarz"
+      - red: "🔴 Rot"
+      - orange: "🟠 Orange"
+      - yellow: "🟡 Gelb"
+      - silver: "🩶 Sanftes Silber"
+      - cyan: "🩵 Elektrisches Cyan"
+      - blue: "🔵 Himmelblau"
+      - green: "🟢 Matrix-Grün"
+      - amber: "🔶 Warmes Bernstein"
+      - coral: "🪸 Korallenrot"
+      - magenta: "🩷 Neon-Magenta"
+      - violet: "🟣 Sanftes Violett"
+    $options:es-ES:
+      - default: "🎨 Predeterminado del tema (oscuro)"
+      - white: "⚪ Blanco puro"
+      - black: "⚫ Negro"
+      - red: "🔴 Rojo"
+      - orange: "🟠 Naranja"
+      - yellow: "🟡 Amarillo"
+      - silver: "🩶 Plata suave"
+      - cyan: "🩵 Cian eléctrico"
+      - blue: "🔵 Azul cielo"
+      - green: "🟢 Verde Matrix"
+      - amber: "🔶 Ámbar cálido"
+      - coral: "🪸 Rojo coral"
+      - magenta: "🩷 Magenta neón"
+      - violet: "🟣 Violeta suave"
+    $options:pt-BR:
+      - default: "🎨 Padrão do tema (escuro)"
+      - white: "⚪ Branco puro"
+      - black: "⚫ Preto"
+      - red: "🔴 Vermelho"
+      - orange: "🟠 Laranja"
+      - yellow: "🟡 Amarelo"
+      - silver: "🩶 Prata suave"
+      - cyan: "🩵 Ciano elétrico"
+      - blue: "🔵 Azul celeste"
+      - green: "🟢 Verde Matrix"
+      - amber: "🔶 Âmbar quente"
+      - coral: "🪸 Vermelho coral"
+      - magenta: "🩷 Magenta neon"
+      - violet: "🟣 Violeta suave"
+    $options:fr-FR:
+      - default: "🎨 Thème par défaut (sombre)"
+      - white: "⚪ Blanc pur"
+      - black: "⚫ Noir"
+      - red: "🔴 Rouge"
+      - orange: "🟠 Orange"
+      - yellow: "🟡 Jaune"
+      - silver: "🩶 Argent doux"
+      - cyan: "🩵 Cyan électrique"
+      - blue: "🔵 Bleu ciel"
+      - green: "🟢 Vert Matrix"
+      - amber: "🔶 Ambre chaud"
+      - coral: "🪸 Rouge corail"
+      - magenta: "🩷 Magenta néon"
+      - violet: "🟣 Violet doux"
+    $options:it-IT:
+      - default: "🎨 Predefinito del tema (scuro)"
+      - white: "⚪ Bianco puro"
+      - black: "⚫ Nero"
+      - red: "🔴 Rosso"
+      - orange: "🟠 Arancione"
+      - yellow: "🟡 Giallo"
+      - silver: "🩶 Argento tenue"
+      - cyan: "🩵 Ciano elettrico"
+      - blue: "🔵 Blu cielo"
+      - green: "🟢 Verde Matrix"
+      - amber: "🔶 Ambra caldo"
+      - coral: "🪸 Rosso corallo"
+      - magenta: "🩷 Magenta neon"
+      - violet: "🟣 Viola tenue"
+    $options:pl-PL:
+      - default: "🎨 Domyślny motyw (ciemny)"
+      - white: "⚪ Czysta biel"
+      - black: "⚫ Czarny"
+      - red: "🔴 Czerwony"
+      - orange: "🟠 Pomarańczowy"
+      - yellow: "🟡 Żółty"
+      - silver: "🩶 Miękkie srebro"
+      - cyan: "🩵 Elektryczny cyjan"
+      - blue: "🔵 Błękit nieba"
+      - green: "🟢 Zieleń Matrix"
+      - amber: "🔶 Ciepły bursztyn"
+      - coral: "🪸 Koralowa czerwień"
+      - magenta: "🩷 Neonowa magenta"
+      - violet: "🟣 Delikatny fiolet"
+    $options:ja-JP:
+      - default: "🎨 テーマの既定（ダーク）"
+      - white: "⚪ ピュアホワイト"
+      - black: "⚫ ブラック"
+      - red: "🔴 レッド"
+      - orange: "🟠 オレンジ"
+      - yellow: "🟡 イエロー"
+      - silver: "🩶 ソフトシルバー"
+      - cyan: "🩵 エレクトリックシアン"
+      - blue: "🔵 スカイブルー"
+      - green: "🟢 マトリックスグリーン"
+      - amber: "🔶 ウォームアンバー"
+      - coral: "🪸 コーラルレッド"
+      - magenta: "🩷 ネオンマゼンタ"
+      - violet: "🟣 ソフトバイオレット"
+    $options:ko-KR:
+      - default: "🎨 테마 기본값 (어두움)"
+      - white: "⚪ 순수 흰색"
+      - black: "⚫ 블랙"
+      - red: "🔴 레드"
+      - orange: "🟠 오렌지"
+      - yellow: "🟡 옐로우"
+      - silver: "🩶 부드러운 실버"
+      - cyan: "🩵 일렉트릭 시안"
+      - blue: "🔵 스카이 블루"
+      - green: "🟢 매트릭스 그린"
+      - amber: "🔶 따뜻한 앰버"
+      - coral: "🪸 코랄 레드"
+      - magenta: "🩷 네온 마젠타"
+      - violet: "🟣 부드러운 바이올렛"
+    $options:uk-UA:
+      - default: "🎨 За замовчуванням (темний)"
+      - white: "⚪ Чистий білий"
+      - black: "⚫ Чорний"
+      - red: "🔴 Червоний"
+      - orange: "🟠 Помаранчевий"
+      - yellow: "🟡 Жовтий"
+      - silver: "🩶 М'яке срібло"
+      - cyan: "🩵 Електричний ціан"
+      - blue: "🔵 Небесно-блакитний"
+      - green: "🟢 Матричний зелений"
+      - amber: "🔶 Теплий бурштиновий"
+      - coral: "🪸 Коралово-червоний"
+      - magenta: "🩷 Неонова маджента"
+      - violet: "🟣 М'який фіолетовий"
+  - backgroundOpacity: 120
+    $name: "💧 Background Opacity"
+    $name:tr-TR: "💧 Arka Plan Opaklığı"
+    $name:zh-CN: "💧 背景不透明度"
+    $name:zh-TW: "💧 背景不透明度"
+    $name:ru-RU: "💧 Непрозрачность фона"
+    $name:de-DE: "💧 Hintergrund-Deckkraft"
+    $name:es-ES: "💧 Opacidad del fondo"
+    $name:pt-BR: "💧 Opacidade do fundo"
+    $name:fr-FR: "💧 Opacité de l'arrière-plan"
+    $name:it-IT: "💧 Opacità sfondo"
+    $name:pl-PL: "💧 Krycie tła"
+    $name:ja-JP: "💧 背景の不透明度"
+    $name:ko-KR: "💧 배경 불투명도"
+    $name:uk-UA: "💧 Непрозорість тла"
+    $description: "Opacity of the panel tint (0 to 255; default 120)."
+    $description:tr-TR: "Panel renk tonunun opaklığı (0 ile 255 arası; varsayılan 120)."
+    $description:zh-CN: "面板着色的不透明度（0 到 255；默认 120）。"
+    $description:zh-TW: "面板色調的不透明度（0 到 255；預設 120）。"
+    $description:ru-RU: "Непрозрачность оттенка панели (от 0 до 255; по умолчанию 120)."
+    $description:de-DE: "Deckkraft des Panel-Farbtons (0 bis 255; Standard 120)."
+    $description:es-ES: "Opacidad del tinte del panel (0 a 255; predeterminado 120)."
+    $description:pt-BR: "Opacidade do tom do painel (0 a 255; padrão 120)."
+    $description:fr-FR: "Opacité de la teinte du panneau (0 à 255 ; par défaut 120)."
+    $description:it-IT: "Opacità della tinta del pannello (da 0 a 255; predefinito 120)."
+    $description:pl-PL: "Krycie odcienia panelu (od 0 do 255; domyślnie 120)."
+    $description:ja-JP: "パネル色合いの不透明度（0〜255、既定 120）。"
+    $description:ko-KR: "패널 색조의 불투명도입니다(0~255, 기본값 120)."
+    $description:uk-UA: "Непрозорість відтінку панелі (від 0 до 255; за замовчуванням 120)."
+  - cornerRadius: 28
+    $name: "🔲 Panel Corner Radius (px)"
+    $name:tr-TR: "🔲 Panel Köşe Yuvarlaklığı (px)"
+    $name:zh-CN: "🔲 面板圆角 (px)"
+    $name:zh-TW: "🔲 面板圓角 (px)"
+    $name:ru-RU: "🔲 Скругление углов панели (px)"
+    $name:de-DE: "🔲 Eckenradius des Panels (px)"
+    $name:es-ES: "🔲 Radio de esquinas del panel (px)"
+    $name:pt-BR: "🔲 Raio dos cantos do painel (px)"
+    $name:fr-FR: "🔲 Rayon des coins du panneau (px)"
+    $name:it-IT: "🔲 Raggio angoli pannello (px)"
+    $name:pl-PL: "🔲 Promień rogów panelu (px)"
+    $name:ja-JP: "🔲 パネルの角丸 (px)"
+    $name:ko-KR: "🔲 패널 모서리 반경 (px)"
+    $name:uk-UA: "🔲 Радіус кутів панелі (px)"
+    $description: "Corner radius of the panel background in pixels (0 to 80; default 28)."
+    $description:tr-TR: "Panel arka planının köşe yarıçapı, piksel olarak (0 ile 80 arası; varsayılan 28)."
+    $description:zh-CN: "面板背景的圆角半径，单位为像素（0 到 80；默认 28）。"
+    $description:zh-TW: "面板背景的圓角半徑，單位為像素（0 到 80；預設 28）。"
+    $description:ru-RU: "Радиус скругления углов фона панели в пикселях (от 0 до 80; по умолчанию 28)."
+    $description:de-DE: "Eckenradius des Panel-Hintergrunds in Pixeln (0 bis 80; Standard 28)."
+    $description:es-ES: "Radio de las esquinas del fondo del panel en píxeles (0 a 80; predeterminado 28)."
+    $description:pt-BR: "Raio dos cantos do fundo do painel em pixels (0 a 80; padrão 28)."
+    $description:fr-FR: "Rayon des coins de l'arrière-plan du panneau en pixels (0 à 80 ; par défaut 28)."
+    $description:it-IT: "Raggio degli angoli dello sfondo del pannello in pixel (da 0 a 80; predefinito 28)."
+    $description:pl-PL: "Promień rogów tła panelu w pikselach (od 0 do 80; domyślnie 28)."
+    $description:ja-JP: "パネル背景の角丸の半径（ピクセル、0〜80、既定 28）。"
+    $description:ko-KR: "패널 배경의 모서리 반경(픽셀)입니다(0~80, 기본값 28)."
+    $description:uk-UA: "Радіус кутів тла панелі в пікселях (від 0 до 80; за замовчуванням 28)."
+  - showCornerDots: true
+    $name: "⏺️ Show Minute Dots"
+    $name:tr-TR: "⏺️ Dakika Noktalarını Göster"
+    $name:zh-CN: "⏺️ 显示分钟圆点"
+    $name:zh-TW: "⏺️ 顯示分鐘圓點"
+    $name:ru-RU: "⏺️ Показывать точки минут"
+    $name:de-DE: "⏺️ Minutenpunkte anzeigen"
+    $name:es-ES: "⏺️ Mostrar puntos de minutos"
+    $name:pt-BR: "⏺️ Mostrar pontos de minutos"
+    $name:fr-FR: "⏺️ Afficher les points des minutes"
+    $name:it-IT: "⏺️ Mostra punti minuti"
+    $name:pl-PL: "⏺️ Pokaż kropki minut"
+    $name:ja-JP: "⏺️ 分ドットを表示"
+    $name:ko-KR: "⏺️ 분 점 표시"
+    $name:uk-UA: "⏺️ Показувати крапки хвилин"
+    $description: "Shows the four corner dots that count the minutes between five-minute steps."
+    $description:tr-TR: "Beş dakikalık adımlar arasındaki dakikaları sayan dört köşe noktasını gösterir."
+    $description:zh-CN: "显示四个角上的圆点，用于计数五分钟间隔之间的分钟。"
+    $description:zh-TW: "顯示四個角落的圓點，用於計算五分鐘間隔之間的分鐘。"
+    $description:ru-RU: "Показывает четыре угловые точки, отсчитывающие минуты между пятиминутными шагами."
+    $description:de-DE: "Zeigt die vier Eckpunkte, die die Minuten zwischen den Fünf-Minuten-Schritten zählen."
+    $description:es-ES: "Muestra los cuatro puntos de las esquinas que cuentan los minutos entre pasos de cinco minutos."
+    $description:pt-BR: "Mostra os quatro pontos dos cantos que contam os minutos entre os passos de cinco minutos."
+    $description:fr-FR: "Affiche les quatre points d'angle qui comptent les minutes entre les paliers de cinq minutes."
+    $description:it-IT: "Mostra i quattro punti agli angoli che contano i minuti tra i passi di cinque minuti."
+    $description:pl-PL: "Pokazuje cztery kropki w rogach liczące minuty między pięciominutowymi krokami."
+    $description:ja-JP: "5 分刻みの間の分数を数える四隅のドットを表示します。"
+    $description:ko-KR: "5분 단위 사이의 분을 세는 네 모서리 점을 표시합니다."
+    $description:uk-UA: "Показує чотири кутові крапки, що відліковують хвилини між п'ятихвилинними кроками."
+  $name: "🔡 Word Clock"
+  $name:tr-TR: "🔡 Kelime Saati"
+  $name:zh-CN: "🔡 文字时钟"
+  $name:zh-TW: "🔡 文字時鐘"
+  $name:ru-RU: "🔡 Словесные часы"
+  $name:de-DE: "🔡 Wortuhr"
+  $name:es-ES: "🔡 Reloj de palabras"
+  $name:pt-BR: "🔡 Relógio de palavras"
+  $name:fr-FR: "🔡 Horloge littérale"
+  $name:it-IT: "🔡 Orologio a parole"
+  $name:pl-PL: "🔡 Zegar słowny"
+  $name:ja-JP: "🔡 文字時計"
+  $name:ko-KR: "🔡 단어 시계"
+  $name:uk-UA: "🔡 Словесний годинник"
 */
 // ==/WindhawkModSettings==
 
@@ -3117,6 +4166,20 @@ struct CyberpunkThemeSettings {
     int chassisOpacity;
 };
 
+struct WordClockThemeSettings {
+    std::wstring fontFamily;
+    std::wstring fontWeight;
+    bool hasCustomLitColor;
+    wu::Color litColor;
+    int dimOpacity;
+    std::wstring backgroundStyle;
+    bool hasCustomBackgroundColor;
+    wu::Color backgroundColor;
+    int backgroundOpacity;
+    int cornerRadius;
+    bool showCornerDots;
+};
+
 struct AnsiThemeSettings {
     std::wstring colorPreset;
     bool showPromptBar;
@@ -3128,6 +4191,7 @@ struct AnsiThemeSettings {
 struct ModSettings {
     std::wstring clockStyle;
     std::wstring timeFormat;
+    bool showAmPm;
     bool showSeconds;
     int glassOpacity;
     int clockFontSize;
@@ -3142,6 +4206,7 @@ struct ModSettings {
     MinimalistThemeSettings minimalist;
     CyberpunkThemeSettings cyberpunk;
     AnsiThemeSettings ansi;
+    WordClockThemeSettings word;
 } g_settings;
 
 inline bool IsVerticalStyle(const std::wstring& style) {
@@ -3271,7 +4336,7 @@ void LoadSettings() {
         g_settings.clockStyle != L"macosStencil" && g_settings.clockStyle != L"macosTall" &&
         g_settings.clockStyle != L"macosRails" &&
         g_settings.clockStyle != L"cyberpunk" && g_settings.clockStyle != L"ansiShadow" &&
-        g_settings.clockStyle != L"vertical" &&
+        g_settings.clockStyle != L"vertical" && g_settings.clockStyle != L"wordClock" &&
         g_settings.clockStyle != L"defaultOnly") {
         g_settings.clockStyle = L"pixel";
     }
@@ -3283,11 +4348,15 @@ void LoadSettings() {
         g_settings.timeFormat = DetectSystemIs12Hour() ? L"12h" : L"24h";
     }
 
+    // AM/PM indicator only applies to the 12-hour format.
+    g_settings.showAmPm = (g_settings.timeFormat == L"12h") &&
+                          Wh_GetIntSetting(L"showAmPm") != 0;
+
     // 2-row vertical stack clocks have no seconds display.
     // "auto" follows the theme default (off for Minimalist Sonoma, macOS Liquid Glass styles, and flip clocks;
     // on for Retro Pixel, ANSI Shadow, and Cyberpunk HUD).
     bool isVertical = IsVerticalStyle(g_settings.clockStyle);
-    bool supportsSeconds = !isVertical;
+    bool supportsSeconds = !isVertical && g_settings.clockStyle != L"wordClock";
     std::wstring rawShowSeconds = ReadStringSetting(L"showSeconds", L"auto");
     if (rawShowSeconds == L"on" || rawShowSeconds == L"1") {
         g_settings.showSeconds = supportsSeconds;
@@ -3313,6 +4382,8 @@ void LoadSettings() {
             fontSetting = 100;
         } else if (IsMacosGlassStyle(g_settings.clockStyle)) {
             fontSetting = 90;
+        } else if (g_settings.clockStyle == L"wordClock") {
+            fontSetting = 100;
         } else if (g_settings.clockStyle == L"flip" || g_settings.clockStyle == L"vintage") {
             fontSetting = 140;
         } else if (g_settings.clockStyle == L"pixel" || g_settings.clockStyle == L"ansiShadow" || isVertical) {
@@ -3331,7 +4402,8 @@ void LoadSettings() {
 
     std::wstring rawAlign = ReadStringSetting(L"clockAlignment", L"auto");
     if (rawAlign != L"auto" && rawAlign != L"topCenter" && rawAlign != L"center" &&
-        rawAlign != L"bottomLeft" && rawAlign != L"left" && rawAlign != L"right") {
+        rawAlign != L"bottomLeft" && rawAlign != L"bottomCenter" &&
+        rawAlign != L"left" && rawAlign != L"right") {
         rawAlign = L"auto";
     }
 
@@ -3420,6 +4492,39 @@ void LoadSettings() {
     if (g_settings.minimalist.verticalStretch == 0) g_settings.minimalist.verticalStretch = 175;
     if (g_settings.minimalist.verticalStretch < 100) g_settings.minimalist.verticalStretch = 100;
     if (g_settings.minimalist.verticalStretch > 240) g_settings.minimalist.verticalStretch = 240;
+
+    // 7. Word Clock settings group
+    g_settings.word.fontFamily = ReadStringSetting(L"wordClockSettings.fontFamily", L"default");
+    if (g_settings.word.fontFamily == L"default") g_settings.word.fontFamily.clear();
+    g_settings.word.fontWeight = ReadStringSetting(L"wordClockSettings.fontWeight", L"default");
+    if (g_settings.word.fontWeight != L"default" &&
+        g_settings.word.fontWeight != L"thin" &&
+        g_settings.word.fontWeight != L"light" &&
+        g_settings.word.fontWeight != L"normal" &&
+        g_settings.word.fontWeight != L"semibold" &&
+        g_settings.word.fontWeight != L"bold") {
+        g_settings.word.fontWeight = L"default";
+    }
+    g_settings.word.hasCustomLitColor =
+        ResolveColorSetting(ReadStringSetting(L"wordClockSettings.litColor", L"default"), g_settings.word.litColor);
+    g_settings.word.dimOpacity = Wh_GetIntSetting(L"wordClockSettings.dimOpacity");
+    if (g_settings.word.dimOpacity < 0) g_settings.word.dimOpacity = 0;
+    if (g_settings.word.dimOpacity > 100) g_settings.word.dimOpacity = 100;
+    g_settings.word.backgroundStyle = ReadStringSetting(L"wordClockSettings.backgroundStyle", L"glass");
+    if (g_settings.word.backgroundStyle != L"none" &&
+        g_settings.word.backgroundStyle != L"glass" &&
+        g_settings.word.backgroundStyle != L"solid") {
+        g_settings.word.backgroundStyle = L"glass";
+    }
+    g_settings.word.hasCustomBackgroundColor =
+        ResolveColorSetting(ReadStringSetting(L"wordClockSettings.backgroundColor", L"default"), g_settings.word.backgroundColor);
+    g_settings.word.backgroundOpacity = Wh_GetIntSetting(L"wordClockSettings.backgroundOpacity");
+    if (g_settings.word.backgroundOpacity < 0) g_settings.word.backgroundOpacity = 0;
+    if (g_settings.word.backgroundOpacity > 255) g_settings.word.backgroundOpacity = 255;
+    g_settings.word.cornerRadius = Wh_GetIntSetting(L"wordClockSettings.cornerRadius");
+    if (g_settings.word.cornerRadius < 0) g_settings.word.cornerRadius = 0;
+    if (g_settings.word.cornerRadius > 80) g_settings.word.cornerRadius = 80;
+    g_settings.word.showCornerDots = Wh_GetIntSetting(L"wordClockSettings.showCornerDots") != 0;
 
     // 5. Cyberpunk HUD settings group
     g_settings.cyberpunk.colorPreset = ReadStringSetting(L"cyberpunkSettings.colorPreset", L"default");
@@ -3514,6 +4619,10 @@ struct DWriteFontContext {
 [[clang::no_destroy]] wuxc::TextBlock g_macosVectorDateTextBlock{ nullptr };
 [[clang::no_destroy]] wuxc::TextBlock g_macosVectorDateShadowBlock{ nullptr };
 [[clang::no_destroy]] wuxc::TextBlock g_macosVectorAmPmShadowBlock{ nullptr };
+[[clang::no_destroy]] wuxs::Path g_macosVectorAmPmPath{ nullptr };
+[[clang::no_destroy]] std::optional<GlassEffectHost> g_macosVectorAmPmGlassHost;
+[[clang::no_destroy]] std::optional<DWriteFontContext> g_macosVectorAmPmDWriteCtx;
+double g_macosVectorAmPmRowW = 0.0;
 
 // Vertical Stack Clock Themes State
 [[clang::no_destroy]] wuxc::TextBlock g_verticalHourText{ nullptr };
@@ -3832,6 +4941,10 @@ void ApplyAlignmentAndMargin(wuxc::Grid& rootContainer) {
         rootContainer.HorizontalAlignment(wux::HorizontalAlignment::Left);
         rootContainer.VerticalAlignment(wux::VerticalAlignment::Bottom);
         rootContainer.Margin(wux::Thickness{ 80.0, 0.0, 0.0, 80.0 + (double)g_settings.verticalOffset });
+    } else if (g_settings.clockAlignment == L"bottomCenter") {
+        rootContainer.HorizontalAlignment(wux::HorizontalAlignment::Center);
+        rootContainer.VerticalAlignment(wux::VerticalAlignment::Bottom);
+        rootContainer.Margin(wux::Thickness{ 0.0, 0.0, 0.0, 80.0 + (double)g_settings.verticalOffset });
     } else {
         rootContainer.HorizontalAlignment(wux::HorizontalAlignment::Center);
         rootContainer.VerticalAlignment(wux::VerticalAlignment::Center);
@@ -3993,8 +5106,118 @@ void SetPixelDigitValue(PixelDigitGrid& digitRef, int val) {
     }
 }
 
+// ---------------------------------------------------------------------------
+// Word Clock (English letter grid, 11 columns x 10 rows)
+// The words spelling the current time (to the nearest 5 minutes) are lit; every other
+// letter stays dim. Four corner dots count the minutes in between.
+// ---------------------------------------------------------------------------
+static const wchar_t* const kWordGrid[10] = {
+    L"ITLISASAMPM",
+    L"ACQUARTERDC",
+    L"TWENTYFIVEX",
+    L"HALFSTENFTO",
+    L"PASTERUNINE",
+    L"ONESIXTHREE",
+    L"FOURFIVETWO",
+    L"EIGHTELEVEN",
+    L"SEVENTWELVE",
+    L"TENSEOCLOCK"
+};
+
+struct WordSpan {
+    uint8_t row;
+    uint8_t col;
+    uint8_t len;
+};
+
+static const WordSpan kWordIt      = { 0, 0, 2 };
+static const WordSpan kWordIs      = { 0, 3, 2 };
+static const WordSpan kWordAm      = { 0, 7, 2 };
+static const WordSpan kWordPm      = { 0, 9, 2 };
+static const WordSpan kWordA       = { 1, 0, 1 };
+static const WordSpan kWordQuarter = { 1, 2, 7 };
+static const WordSpan kWordTwenty  = { 2, 0, 6 };
+static const WordSpan kWordMinFive = { 2, 6, 4 };
+static const WordSpan kWordHalf    = { 3, 0, 4 };
+static const WordSpan kWordMinTen  = { 3, 5, 3 };
+static const WordSpan kWordTo      = { 3, 9, 2 };
+static const WordSpan kWordPast    = { 4, 0, 4 };
+static const WordSpan kWordOClock  = { 9, 5, 6 };
+// Hour words indexed by hour % 12 (0 = TWELVE)
+static const WordSpan kWordHours[12] = {
+    { 8, 5, 6 }, { 5, 0, 3 }, { 6, 8, 3 }, { 5, 6, 5 }, { 6, 0, 4 }, { 6, 4, 4 },
+    { 5, 3, 3 }, { 8, 0, 5 }, { 7, 0, 5 }, { 4, 7, 4 }, { 9, 0, 3 }, { 7, 5, 6 }
+};
+
+void ComputeWordClockMask(const SYSTEMTIME& st, std::array<bool, 110>& mask, int& dots) {
+    mask.fill(false);
+    auto light = [&](const WordSpan& w) {
+        for (int i = 0; i < (int)w.len; ++i) {
+            mask[(size_t)w.row * 11 + w.col + i] = true;
+        }
+    };
+
+    int step = st.wMinute / 5;
+    dots = st.wMinute % 5;
+    int hour12 = st.wHour % 12;
+    if (step >= 7) hour12 = (hour12 + 1) % 12;
+
+    light(kWordIt);
+    light(kWordIs);
+    switch (step) {
+        case 0:  light(kWordOClock); break;
+        case 1:  light(kWordMinFive); light(kWordPast); break;
+        case 2:  light(kWordMinTen); light(kWordPast); break;
+        case 3:  light(kWordA); light(kWordQuarter); light(kWordPast); break;
+        case 4:  light(kWordTwenty); light(kWordPast); break;
+        case 5:  light(kWordTwenty); light(kWordMinFive); light(kWordPast); break;
+        case 6:  light(kWordHalf); light(kWordPast); break;
+        case 7:  light(kWordTwenty); light(kWordMinFive); light(kWordTo); break;
+        case 8:  light(kWordTwenty); light(kWordTo); break;
+        case 9:  light(kWordA); light(kWordQuarter); light(kWordTo); break;
+        case 10: light(kWordMinTen); light(kWordTo); break;
+        default: light(kWordMinFive); light(kWordTo); break;
+    }
+    light(kWordHours[hour12]);
+    if (g_settings.showAmPm) {
+        light(st.wHour >= 12 ? kWordPm : kWordAm);
+    }
+}
+
+// Word Clock state (XAML references are reset in ResetClockElementReferences())
+[[clang::no_destroy]] std::optional<std::vector<wuxc::TextBlock>> g_wordCells;
+[[clang::no_destroy]] std::optional<std::vector<wuxs::Ellipse>> g_wordDots;
+[[clang::no_destroy]] wuxm::SolidColorBrush g_wordLitBrush{ nullptr };
+[[clang::no_destroy]] wuxm::SolidColorBrush g_wordDimBrush{ nullptr };
+std::array<bool, 110> g_wordLastMask{};
+int g_wordLastDots = -1;
+bool g_wordHasMask = false;
+
+void UpdateWordClock(const SYSTEMTIME& st) {
+    if (!g_wordCells || g_wordCells->size() != 110 || !g_wordLitBrush || !g_wordDimBrush) return;
+
+    std::array<bool, 110> mask{};
+    int dots = 0;
+    ComputeWordClockMask(st, mask, dots);
+
+    for (size_t i = 0; i < 110; ++i) {
+        if (!g_wordHasMask || mask[i] != g_wordLastMask[i]) {
+            (*g_wordCells)[i].Foreground(mask[i] ? g_wordLitBrush : g_wordDimBrush);
+        }
+    }
+    if (g_wordDots && (!g_wordHasMask || dots != g_wordLastDots)) {
+        for (size_t d = 0; d < g_wordDots->size(); ++d) {
+            (*g_wordDots)[d].Fill((int)d < dots ? g_wordLitBrush : g_wordDimBrush);
+        }
+    }
+    g_wordLastMask = mask;
+    g_wordLastDots = dots;
+    g_wordHasMask = true;
+}
+
 void UpdateMacOSVectorClock(int displayHour, int minute, int second, bool is12h);
 void UpdateMacosGlassClock(int displayHour, int minute, int second, bool is12h);
+void UpdateMacosGlassAmPm(const wchar_t* ampmStr);
 void UpdateVerticalVectorClock(int displayHour, int minute, bool hourChanged, bool minuteChanged);
 
 // Update Time and Date with dirty-checking cache (eliminates 95%+ redundant DirectWrite passes)
@@ -4026,6 +5249,9 @@ void UpdateTimeAndDate() {
         if (g_macosVectorAmPmShadowBlock) {
             g_macosVectorAmPmShadowBlock.Text(ampmStr);
         }
+    }
+    if (g_macosVectorAmPmPath && ampmChanged) {
+        UpdateMacosGlassAmPm(ampmStr);
     }
     // Update the cache even when the current style renders AM/PM inside its
     // main text. Otherwise "ampmChanged" stays true and defeats dirty checking.
@@ -4153,6 +5379,8 @@ void UpdateTimeAndDate() {
         if (g_ansiCursorTextBlock && secondChanged) {
             g_ansiCursorTextBlock.Opacity((st.wSecond % 2 == 0) ? 0.95 : 0.15);
         }
+    } else if (g_settings.clockStyle == L"wordClock") {
+        UpdateWordClock(st);
     } else {
         // Flip Clock, Retro Vintage, Cyberpunk HUD
         if (g_hourTextBlock && hourChanged) {
@@ -4349,7 +5577,7 @@ wuxc::Grid CreateFlipCard(double width, double height, double cornerRadius, doub
     topContainer.Children().Append(topText);
 
     // AM/PM badge on the clock card (12-hour format, top-left of the top flap).
-    if (isHourCard && g_settings.timeFormat == L"12h") {
+    if (isHourCard && g_settings.showAmPm) {
         wuxc::Border ampmBadge;
         ampmBadge.HorizontalAlignment(wux::HorizontalAlignment::Left);
         ampmBadge.VerticalAlignment(wux::VerticalAlignment::Top);
@@ -4575,7 +5803,7 @@ wuxc::Grid CreateVintageFlipCard(double width, double height, double cornerRadiu
     outText = cardText;
 
     // Vintage Mechanical AM/PM Tag on Hour Card (12h format)
-    if (isHourCard && g_settings.timeFormat == L"12h") {
+    if (isHourCard && g_settings.showAmPm) {
         wuxc::Border ampmBadge;
         ampmBadge.HorizontalAlignment(wux::HorizontalAlignment::Left);
         ampmBadge.VerticalAlignment(wux::VerticalAlignment::Top);
@@ -4898,7 +6126,7 @@ wux::UIElement BuildCyberpunkClockElement() {
     hudContent.Children().Append(scanline);
 
     // --- BOTTOM TELEMETRY DATE & AM/PM BAR ---
-    bool is12h = (g_settings.timeFormat == L"12h");
+    bool is12h = g_settings.showAmPm;
     if (g_settings.showDateCapsule || is12h) {
         wuxc::StackPanel bottomBar;
         bottomBar.Orientation(wuxc::Orientation::Horizontal);
@@ -5202,7 +6430,7 @@ wux::UIElement BuildPixelClockElement() {
     verticalLayout.Children().Append(matrixLayout);
 
     // Date & 12-Hour AM/PM Indicator Row (keeps LED dot matrix centered and symmetrical)
-    bool is12h = (g_settings.timeFormat == L"12h");
+    bool is12h = g_settings.showAmPm;
     if (g_settings.showDateCapsule || is12h) {
         wuxc::StackPanel bottomInfoRow;
         bottomInfoRow.Orientation(wuxc::Orientation::Horizontal);
@@ -6076,7 +7304,7 @@ wux::UIElement BuildMacOSClockElement() {
         : wu::ColorHelper::FromArgb(240, 255, 255, 255);
 
     // 1. macOS Date & 12-Hour AM/PM Header (Positioned elegantly ABOVE the time)
-    bool is12h = (g_settings.timeFormat == L"12h");
+    bool is12h = g_settings.showAmPm;
     if (g_settings.showDateCapsule || is12h) {
         wuxc::Grid dateLayerGrid;
         dateLayerGrid.HorizontalAlignment(hAlign);
@@ -6788,6 +8016,84 @@ VectorLayoutMetrics ComputeVectorLayoutMetrics(const std::wstring& style, bool s
     return m;
 }
 
+// Total natural advance width of a short string (used to size the Liquid Glass AM/PM slot)
+double MeasureDWriteTextWidth(const DWriteFontContext& ctx, const std::wstring& text) {
+    if (!ctx.valid || !ctx.fontFace || text.empty()) return 0.0;
+
+    UINT32 count = (UINT32)text.size();
+    std::vector<UINT32> codepoints(count);
+    std::vector<UINT16> glyphs(count, 0);
+    std::vector<DWRITE_GLYPH_METRICS> metrics(count);
+    for (UINT32 i = 0; i < count; ++i) codepoints[i] = (UINT32)text[i];
+
+    if (FAILED(ctx.fontFace->GetGlyphIndices(codepoints.data(), count, glyphs.data()))) return 0.0;
+    if (FAILED(ctx.fontFace->GetDesignGlyphMetrics(glyphs.data(), count, metrics.data(), FALSE))) return 0.0;
+
+    double scale = ctx.emSize / ctx.designUnitsPerEm;
+    double total = 0.0;
+    for (UINT32 i = 0; i < count; ++i) total += (double)metrics[i].advanceWidth * scale;
+    return total;
+}
+
+// Like BuildDWriteStringGeometry, but uses each glyph's own advance width (letters such as
+// 'M' are wider than a digit cell) and always centers the text inside rowW.
+wuxm::PathGeometry BuildDWriteNaturalTextGeometry(
+    const DWriteFontContext& ctx,
+    const std::wstring& text,
+    double rowW)
+{
+    wuxm::PathGeometry geom;
+    if (!ctx.valid || !ctx.fontFace || text.empty()) return geom;
+
+    UINT32 count = (UINT32)text.size();
+    std::vector<UINT32> codepoints(count);
+    std::vector<UINT16> glyphs(count, 0);
+    std::vector<DWRITE_GLYPH_METRICS> metrics(count);
+    for (UINT32 i = 0; i < count; ++i) codepoints[i] = (UINT32)text[i];
+
+    if (FAILED(ctx.fontFace->GetGlyphIndices(codepoints.data(), count, glyphs.data()))) return geom;
+    if (FAILED(ctx.fontFace->GetDesignGlyphMetrics(glyphs.data(), count, metrics.data(), FALSE))) return geom;
+
+    double scale = ctx.emSize / ctx.designUnitsPerEm;
+    std::vector<FLOAT> advances(count);
+    std::vector<DWRITE_GLYPH_OFFSET> offsets(count, DWRITE_GLYPH_OFFSET{ 0.0f, 0.0f });
+    double totalW = 0.0;
+    for (UINT32 i = 0; i < count; ++i) {
+        double adv = (double)metrics[i].advanceWidth * scale;
+        advances[i] = (FLOAT)adv;
+        totalW += adv;
+    }
+
+    double startX = (rowW - totalW) * 0.5;
+    ExtractCleanGlyphRunToXaml(
+        ctx.fontFace.get(),
+        ctx.d2dFactory.get(),
+        (FLOAT)ctx.emSize,
+        glyphs.data(),
+        advances.data(),
+        offsets.data(),
+        count,
+        geom,
+        (float)startX,
+        (float)ctx.baselineY);
+    return geom;
+}
+
+void UpdateMacosGlassAmPm(const wchar_t* ampmStr) {
+    if (!g_macosVectorAmPmPath || !g_macosVectorAmPmDWriteCtx || !g_macosVectorAmPmDWriteCtx->valid) return;
+
+    g_macosVectorAmPmPath.Data(BuildDWriteNaturalTextGeometry(
+        *g_macosVectorAmPmDWriteCtx, ampmStr, g_macosVectorAmPmRowW));
+
+    if (g_macosVectorAmPmGlassHost) {
+        try {
+            auto mask = g_macosVectorAmPmPath.GetAlphaMask();
+            if (g_macosVectorAmPmGlassHost->maskBrush) g_macosVectorAmPmGlassHost->maskBrush.Mask(mask);
+            if (g_macosVectorAmPmGlassHost->dropShadow) g_macosVectorAmPmGlassHost->dropShadow.Mask(mask);
+        } catch (...) {}
+    }
+}
+
 void UpdateMacosGlassClock(int displayHour, int minute, int second, bool is12h) {
     if (!g_macosVectorSlots) return;
 
@@ -6872,7 +8178,7 @@ wux::UIElement BuildMacosGlassClockElement(const std::wstring& style) {
     verticalLayout.HorizontalAlignment(hAlign);
 
     // 1. Lock Screen Date & Optional AM/PM Header ABOVE the clock
-    bool is12h = (g_settings.timeFormat == L"12h");
+    bool is12h = g_settings.showAmPm;
     if (g_settings.showDateCapsule || is12h) {
         wuxc::Grid dateLayerGrid;
         dateLayerGrid.HorizontalAlignment(hAlign);
@@ -6884,6 +8190,34 @@ wux::UIElement BuildMacosGlassClockElement(const std::wstring& style) {
         wu::Color dateColor = g_settings.minimalist.hasCustomTextColor
             ? wu::ColorHelper::FromArgb(245, baseColor.R, baseColor.G, baseColor.B)
             : wu::ColorHelper::FromArgb(245, 255, 255, 255);
+
+        // AM/PM rendered as a Liquid Glass vector path (DirectWrite outline -> XAML Path),
+        // using the same glass pipeline as the clock digits. Falls back to a TextBlock.
+        const wchar_t* amPmFontFam = g_settings.minimalist.fontFamily.empty()
+            ? L"Segoe UI Variable Display"
+            : g_settings.minimalist.fontFamily.c_str();
+        DWriteFontContext amPmCtx;
+        double amPmSlotW = 0.0;
+        double amPmSlotH = 0.0;
+        double amPmTopMargin = dateFontSize * 0.12; // optically align AM/PM caps with the date text
+        bool useGlassAmPm = false;
+        if (is12h) {
+            amPmCtx = CreateDWriteFontContext(
+                amPmFontFam,
+                winrt::Windows::UI::Text::FontWeights::SemiBold().Weight,
+                dateFontSize * 0.90,
+                0);
+            if (amPmCtx.valid) {
+                amPmCtx.padX = 3.0;
+                amPmCtx.padY = 3.0;
+                amPmCtx.slotH = amPmCtx.capHeightDip + 2.0 * amPmCtx.padY;
+                amPmCtx.baselineY = amPmCtx.padY + amPmCtx.capHeightDip;
+                amPmSlotW = std::max(MeasureDWriteTextWidth(amPmCtx, L"AM"),
+                                     MeasureDWriteTextWidth(amPmCtx, L"PM")) + 2.0 * amPmCtx.padX;
+                amPmSlotH = amPmCtx.slotH;
+                useGlassAmPm = (amPmSlotW > 8.0);
+            }
+        }
 
         auto buildHeaderRow = [&](bool isShadow) {
             wuxc::StackPanel row;
@@ -6922,7 +8256,52 @@ wux::UIElement BuildMacosGlassClockElement(const std::wstring& style) {
                 row.Children().Append(sepText);
             }
 
-            if (is12h) {
+            if (is12h && useGlassAmPm) {
+                // Same-size slot in both rows keeps the date centered; the glass path draws its own drop shadow.
+                wuxc::Grid amPmSlot;
+                amPmSlot.Width(amPmSlotW);
+                amPmSlot.Height(amPmSlotH);
+                amPmSlot.Margin(wux::Thickness{ 0.0, amPmTopMargin, 0.0, 0.0 });
+                amPmSlot.VerticalAlignment(wux::VerticalAlignment::Center);
+
+                if (!isShadow) {
+                    wuxc::Grid amPmGlassHost;
+                    amPmGlassHost.Width(amPmSlotW);
+                    amPmGlassHost.Height(amPmSlotH);
+                    amPmSlot.Children().Append(amPmGlassHost);
+
+                    SYSTEMTIME stNow;
+                    GetLocalTime(&stNow);
+                    const wchar_t* seedText = (stNow.wHour >= 12) ? L"PM" : L"AM";
+
+                    wuxs::Path amPmPath;
+                    amPmPath.Name(L"WindhawkMacosAmPmText");
+                    amPmPath.Width(amPmSlotW);
+                    amPmPath.Height(amPmSlotH);
+                    amPmPath.Stretch(wuxm::Stretch::None);
+                    amPmPath.Fill(CreateLiquidGlassFillBrush(baseColor, glassLevel));
+                    if (glassLevel > 0) {
+                        amPmPath.Stroke(CreateLiquidGlassRimBrush(baseColor, glassLevel));
+                        amPmPath.StrokeThickness(style == L"macosRails" ? 0.5 : 0.7);
+                        amPmPath.StrokeLineJoin(wuxm::PenLineJoin::Round);
+                    }
+                    // Seed initial geometry before GetAlphaMask()
+                    amPmPath.Data(BuildDWriteNaturalTextGeometry(amPmCtx, seedText, amPmSlotW));
+                    amPmSlot.Children().Append(amPmPath);
+
+                    g_macosVectorAmPmDWriteCtx = amPmCtx;
+                    g_macosVectorAmPmRowW = amPmSlotW;
+                    g_macosVectorAmPmPath = amPmPath;
+                    g_macosVectorAmPmGlassHost = AttachLiquidGlassBackdrop(
+                        amPmGlassHost,
+                        amPmPath.GetAlphaMask(),
+                        glassLevel,
+                        g_settings.minimalist.showShadow,
+                        6.0f,
+                        1.5f);
+                }
+                row.Children().Append(amPmSlot);
+            } else if (is12h) {
                 wuxc::TextBlock ampmText;
                 if (!isShadow) ampmText.Name(L"WindhawkMacosAmPmText");
                 ampmText.FontSize(dateFontSize * 0.90);
@@ -7091,7 +8470,7 @@ wux::UIElement BuildVerticalClockHelper(
         panel.Children().Append(dateText);
         g_dateTextBlock = dateText;
 
-        if (g_settings.timeFormat == L"12h") {
+        if (g_settings.showAmPm) {
             wuxc::TextBlock sepText;
             sepText.FontSize(15.0);
             sepText.FontFamily(wuxm::FontFamily(L"Segoe UI Variable Text"));
@@ -7112,7 +8491,7 @@ wux::UIElement BuildVerticalClockHelper(
 
         capsule.Child(panel);
         verticalLayout.Children().Append(capsule);
-    } else if (g_settings.timeFormat == L"12h") {
+    } else if (g_settings.showAmPm) {
         // Dedicated AM/PM capsule if date capsule is disabled
         wuxc::Border ampmCapsule;
         ampmCapsule.Background(wuxm::SolidColorBrush(wu::ColorHelper::FromArgb(32, 255, 255, 255)));
@@ -7412,7 +8791,7 @@ wux::UIElement BuildAnsiShadowClockElement() {
     g_ansiShadowBrush = wuxm::SolidColorBrush(withAlpha(colPrimary, 145));
 
     // Top terminal prompt bar (plus right-side AM/PM & :SS indicators)
-    bool hasRightIndicators = (g_settings.timeFormat == L"12h") || g_settings.showSeconds;
+    bool hasRightIndicators = g_settings.showAmPm || g_settings.showSeconds;
     if (g_settings.ansi.showPromptBar || hasRightIndicators) {
         wuxc::Grid headerBar;
         headerBar.HorizontalAlignment(wux::HorizontalAlignment::Stretch);
@@ -7461,7 +8840,7 @@ wux::UIElement BuildAnsiShadowClockElement() {
             rightStatus.HorizontalAlignment(wux::HorizontalAlignment::Right);
             rightStatus.VerticalAlignment(wux::VerticalAlignment::Center);
 
-            if (g_settings.timeFormat == L"12h") {
+            if (g_settings.showAmPm) {
                 wuxc::Border ampmPill;
                 ampmPill.Background(wuxm::SolidColorBrush(withAlpha(colPrimary, 36)));
                 ampmPill.BorderBrush(wuxm::SolidColorBrush(withAlpha(colPrimary, 110)));
@@ -7638,6 +9017,155 @@ wux::UIElement BuildAnsiShadowClockElement() {
     return rootContainer;
 }
 
+// Word Clock: letter grid with the current time lit up, optional glass / solid panel,
+// minute dots in the corners, plus the usual date line and battery capsule.
+wux::UIElement BuildWordClockElement() {
+    wuxc::Grid rootContainer;
+    rootContainer.Name(L"WindhawkWordClockContainer");
+    ApplyAlignmentAndMargin(rootContainer);
+
+    const auto& ws = g_settings.word;
+    double letterSize = (double)g_settings.clockFontSize * 0.30;
+    double cellW = letterSize * 1.40;
+    double cellH = letterSize * 1.50;
+    double pad = letterSize * 1.30;
+    double frameW = cellW * 11.0 + 2.0 * pad;
+    double frameH = cellH * 10.0 + 2.0 * pad;
+
+    wu::Color litColor = ws.hasCustomLitColor ? ws.litColor : wu::Colors::White();
+    wu::Color dimColor = wu::ColorHelper::FromArgb(
+        (uint8_t)std::clamp(ws.dimOpacity * 255 / 100, 0, 255), litColor.R, litColor.G, litColor.B);
+    g_wordLitBrush = wuxm::SolidColorBrush(litColor);
+    g_wordDimBrush = wuxm::SolidColorBrush(dimColor);
+    g_wordHasMask = false;
+    g_wordLastDots = -1;
+
+    const wchar_t* fontFam = ws.fontFamily.empty() ? L"Segoe UI Variable Display" : ws.fontFamily.c_str();
+    auto fontWeight = ResolveFontWeight(ws.fontWeight, winrt::Windows::UI::Text::FontWeights::SemiBold());
+
+    wuxc::Grid frame;
+    frame.Width(frameW);
+    frame.Height(frameH);
+    frame.HorizontalAlignment(wux::HorizontalAlignment::Center);
+
+    // 1. Panel background (none / Liquid Glass blur / solid tint)
+    if (ws.backgroundStyle != L"none") {
+        wu::Color bgBase = ws.hasCustomBackgroundColor
+            ? ws.backgroundColor
+            : wu::ColorHelper::FromArgb(255, 14, 18, 26);
+        bool useGlass = (ws.backgroundStyle == L"glass");
+
+        wuxc::Grid glassHost;
+        glassHost.Width(frameW);
+        glassHost.Height(frameH);
+        if (useGlass) {
+            frame.Children().Append(glassHost);
+        }
+
+        wuxs::Rectangle panelRect;
+        panelRect.Width(frameW);
+        panelRect.Height(frameH);
+        panelRect.RadiusX((double)ws.cornerRadius);
+        panelRect.RadiusY((double)ws.cornerRadius);
+        panelRect.Fill(wuxm::SolidColorBrush(
+            wu::ColorHelper::FromArgb((uint8_t)ws.backgroundOpacity, bgBase.R, bgBase.G, bgBase.B)));
+        panelRect.Stroke(wuxm::SolidColorBrush(wu::ColorHelper::FromArgb(36, 255, 255, 255)));
+        panelRect.StrokeThickness(1.0);
+        frame.Children().Append(panelRect);
+
+        if (useGlass) {
+            AttachLiquidGlassBackdrop(glassHost, panelRect.GetAlphaMask(), 60, false);
+        }
+    }
+
+    // 2. Letter grid (11 x 10), every letter centered in a fixed-size cell
+    wuxc::StackPanel letterGrid;
+    letterGrid.Orientation(wuxc::Orientation::Vertical);
+    letterGrid.HorizontalAlignment(wux::HorizontalAlignment::Center);
+    letterGrid.VerticalAlignment(wux::VerticalAlignment::Center);
+
+    auto& cells = g_wordCells.emplace();
+    cells.reserve(110);
+    for (int row = 0; row < 10; ++row) {
+        wuxc::StackPanel rowPanel;
+        rowPanel.Orientation(wuxc::Orientation::Horizontal);
+        for (int col = 0; col < 11; ++col) {
+            wuxc::Grid cell;
+            cell.Width(cellW);
+            cell.Height(cellH);
+
+            wchar_t letter[2] = { kWordGrid[row][col], 0 };
+            wuxc::TextBlock tb;
+            tb.Text(letter);
+            tb.FontSize(letterSize);
+            tb.FontFamily(wuxm::FontFamily(fontFam));
+            tb.FontWeight(fontWeight);
+            tb.Foreground(g_wordDimBrush);
+            tb.HorizontalAlignment(wux::HorizontalAlignment::Center);
+            tb.VerticalAlignment(wux::VerticalAlignment::Center);
+            cell.Children().Append(tb);
+
+            rowPanel.Children().Append(cell);
+            cells.push_back(tb);
+        }
+        letterGrid.Children().Append(rowPanel);
+    }
+    frame.Children().Append(letterGrid);
+
+    // 3. Minute dots in the four corners (top-left, top-right, bottom-right, bottom-left)
+    if (ws.showCornerDots) {
+        auto& dots = g_wordDots.emplace();
+        double dotSize = letterSize * 0.30;
+        double dm = std::max(2.0, (pad - dotSize) * 0.5);
+        for (int d = 0; d < 4; ++d) {
+            bool left = (d == 0 || d == 3);
+            bool top = (d < 2);
+            wuxs::Ellipse dot;
+            dot.Width(dotSize);
+            dot.Height(dotSize);
+            dot.Fill(g_wordDimBrush);
+            dot.HorizontalAlignment(left ? wux::HorizontalAlignment::Left : wux::HorizontalAlignment::Right);
+            dot.VerticalAlignment(top ? wux::VerticalAlignment::Top : wux::VerticalAlignment::Bottom);
+            dot.Margin(wux::Thickness{ left ? dm : 0.0, top ? dm : 0.0, left ? 0.0 : dm, top ? 0.0 : dm });
+            frame.Children().Append(dot);
+            dots.push_back(dot);
+        }
+    }
+
+    wuxc::StackPanel layout;
+    layout.Orientation(wuxc::Orientation::Vertical);
+    layout.HorizontalAlignment(wux::HorizontalAlignment::Center);
+    layout.Children().Append(frame);
+
+    // 4. Date line below the grid (follows the Show Date Capsule setting)
+    if (g_settings.showDateCapsule) {
+        wuxc::TextBlock dateText;
+        dateText.Name(L"WindhawkWordDateText");
+        dateText.FontSize(std::max(16.0, letterSize * 0.80));
+        dateText.FontFamily(wuxm::FontFamily(fontFam));
+        dateText.FontWeight(fontWeight);
+        dateText.Foreground(wuxm::SolidColorBrush(
+            wu::ColorHelper::FromArgb(235, litColor.R, litColor.G, litColor.B)));
+        dateText.HorizontalAlignment(wux::HorizontalAlignment::Center);
+        dateText.Margin(wux::Thickness{ 0.0, letterSize * 0.9, 0.0, 0.0 });
+        layout.Children().Append(dateText);
+        g_dateTextBlock = dateText;
+    }
+
+    // 5. Battery Capsule (if enabled and laptop battery present)
+    if (g_settings.showBatteryStatus) {
+        auto batteryCapsule = CreateBatteryCapsule(false);
+        if (batteryCapsule) {
+            layout.Children().Append(batteryCapsule);
+        }
+    }
+
+    rootContainer.Children().Append(layout);
+    UpdateTimeAndDate();
+
+    return rootContainer;
+}
+
 // Factory function for selected clock style
 wux::UIElement BuildClockElement() {
     if (g_settings.clockStyle == L"macos") {
@@ -7654,6 +9182,8 @@ wux::UIElement BuildClockElement() {
         return BuildCyberpunkClockElement();
     } else if (g_settings.clockStyle == L"ansiShadow") {
         return BuildAnsiShadowClockElement();
+    } else if (g_settings.clockStyle == L"wordClock") {
+        return BuildWordClockElement();
     } else if (IsVerticalStyle(g_settings.clockStyle)) {
         if (g_settings.vertical.variant == L"segoe") {
             return BuildVerticalSegoeClockElement();
@@ -7994,6 +9524,14 @@ void ResetClockElementReferences() {
     g_macosVectorDateTextBlock = nullptr;
     g_macosVectorDateShadowBlock = nullptr;
     g_macosVectorAmPmShadowBlock = nullptr;
+    g_macosVectorAmPmPath = nullptr;
+    g_macosVectorAmPmGlassHost.reset();
+    g_macosVectorAmPmDWriteCtx.reset();
+    g_wordCells.reset();
+    g_wordDots.reset();
+    g_wordLitBrush = nullptr;
+    g_wordDimBrush = nullptr;
+    g_wordHasMask = false;
     if (g_glassEffectHosts) {
         for (auto& entry : *g_glassEffectHosts) {
             if (entry.host) {
@@ -8249,6 +9787,7 @@ void WINAPI RebuildOnUiThread(PVOID) {
 
 ULONGLONG g_lastUiTick = 0;
 ULONGLONG g_lastFullScan = 0;
+WORD g_lastTickSecond = 61;
 
 void OnUiThreadTick() {
     if (!g_isSystemAwake.load() || !g_isDisplayOn.load()) {
@@ -8261,8 +9800,15 @@ void OnUiThreadTick() {
         return;
     }
 
+    // A tick is always let through when the wall-clock second changes, so the
+    // seconds advance exactly once per second instead of being sampled by the
+    // throttle at an unrelated phase.
+    SYSTEMTIME stNow;
+    GetLocalTime(&stNow);
+    bool secondChanged = (stNow.wSecond != g_lastTickSecond);
+
     int intervalMs = g_settings.showSeconds ? 500 : 1000;
-    if ((now - g_lastUiTick) < static_cast<ULONGLONG>(intervalMs)) {
+    if (!secondChanged && (now - g_lastUiTick) < static_cast<ULONGLONG>(intervalMs)) {
         return;
     }
 
@@ -8281,6 +9827,7 @@ void OnUiThreadTick() {
     }
 
     g_lastUiTick = now;
+    g_lastTickSecond = stNow.wSecond;
 
     if (g_settingsDirty.exchange(false)) {
         try {
@@ -8359,6 +9906,13 @@ HWND FindCoreWindow() {
     return found;
 }
 
+// Milliseconds until just after the next wall-clock second boundary.
+DWORD MsUntilNextSecond() {
+    SYSTEMTIME st;
+    GetLocalTime(&st);
+    return 1000 - st.wMilliseconds + 2;
+}
+
 DWORD WINAPI WorkerThreadProc(LPVOID) {
     // Wait for LockApp's CoreWindow, then install the message hook on its
     // thread. Retry until the window exists or the mod is unloaded.
@@ -8388,9 +9942,10 @@ DWORD WINAPI WorkerThreadProc(LPVOID) {
         Wh_Log(L"SetWindowsHookEx(WH_GETMESSAGE) failed: %u", GetLastError());
     }
 
-    // Wake the UI thread periodically. The hook itself throttles updates to
-    // 500 ms when seconds are shown and to 1000 ms otherwise.
-    while (WaitForSingleObject(g_stopEvent, 500) == WAIT_TIMEOUT) {
+    // Wake the UI thread right after every wall-clock second boundary so the
+    // seconds display ticks evenly. The wait is recomputed on every iteration,
+    // so an early or late wake-up corrects itself.
+    while (WaitForSingleObject(g_stopEvent, MsUntilNextSecond()) == WAIT_TIMEOUT) {
         if (!g_isSystemAwake.load() || !g_isDisplayOn.load()) {
             continue;
         }
