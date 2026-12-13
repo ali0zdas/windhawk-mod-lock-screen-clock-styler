@@ -28,13 +28,13 @@
 
 <p align="center">
   <img src="./screenshots/macos styles.png" width="49%" alt="macOS Liquid Glass Styles (Stencil, Rails, Tall / Stretch)" />
-  <img src="./screenshots/sonoma v3.1.png" width="49%" alt="Minimalist Sonoma with Liquid Glass" />
-  <br />
   <img src="./screenshots/retro pixel v3.1.png" width="49%" alt="Retro Pixel / LED Dot Matrix" />
+  <br />
   <img src="./screenshots/vertical styles v3.1.png" width="49%" alt="Vertical Stack Styles (Pixel, Dual Weight, Heavy Impact)" />
+  <img src="./screenshots/ansi shadow.png" width="49%" alt="ANSI Shadow (Terminal ASCII)" />
   <br />
   <img src="./screenshots/flip clock styles.png" width="49%" alt="Flip Clock Styles (Classic, Modern)" />
-  <img src="./screenshots/ansi shadow.png" width="49%" alt="ANSI Shadow (Terminal ASCII)" />
+  <img src="./screenshots/sonoma v3.1.png" width="49%" alt="Minimalist Sonoma with Liquid Glass" />
   <br />
   <img src="./screenshots/cyberpunk hud.png" width="49%" alt="Cyberpunk Sci-Fi HUD" />
 </p>
