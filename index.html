@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
   <title>Lock Screen Clock Styler — Windows 11 Windhawk Mod</title>
   <meta name="description" content="Elevate your Windows 11 lock screen clock with 14 bespoke aesthetics, GPU-accelerated Liquid Glass, Minimalist Clocks, flexible date formats, live seconds, and native clock resize controls.">
   <meta property="og:title" content="Lock Screen Clock Styler — Windows 11 Windhawk Mod">
@@ -11,374 +12,431 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="screenshots/macos%20styles.png">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Reusable icon sprite (inline official marks) -->
+  <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+    <defs>
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+      </symbol>
+      <symbol id="icon-windhawk" viewBox="5.6 -22.4 746.8 746.8">
+        <path fill="currentColor" d="m208.00003,254.6l3.6,-0.6c-20.9,9.9 -49,30.4 -67.8,44.9c-30.4,23.3 -54.1,57.9 -74,92.9c84.1,-45.7 161.8,-52.4 178.5,-48.2c0.2,0.1 -7.7,45.5 -36.7,83.6c-30.5,39.9 -82.2,72.4 -82.2,72.4c18.9,2.2 37.9,2.6 56.7,0.8c32.2,-3 65.3,-12.4 91.5,-34.7c11.6,-9.9 32.8,-39 30.5,-34.8c-12.5,31.2 -14.3,66.7 -12.3,100.6c1.1,19.9 3.2,39.6 9.1,58.4c5,16.1 12.3,31.2 20.6,45.3l8.2,6.5c0.1,-0.7 -7.9,-111.8 48.5,-166.7c102.6,-99.8 216,-4.9 216,-4.9s-4.5,-75.2 -89.6,-111.7c203.8,-18.8 159.7,102 159.7,102s69.8,-29.8 59.1,-114.9c-9.7,-77 -85,-95.3 -100.7,-98.3c-13.2,-21.7 -113.2,-186.8 -279.8,-121.9c-180.6,70.3 -326.9,53.6 -326.9,53.6c21.5,24.7 46.7,44.6 74.1,58.7c35.6,18.4 75.3,23.8 113.9,17zm314,-15.9c6.3,2.1 12.7,4.2 19.1,6.2c-0.5,6.1 -4.8,10.9 -10,10.9c-5.5,0 -10.1,-5.4 -10.1,-12.1c0.1,-1.8 0.4,-3.5 1,-5zm-40.1,2.4c0,-5.1 0.9,-9.9 2.6,-14.4c3.8,0.9 7.6,1.8 11.2,3c3.8,1.2 7.5,2.5 11.3,3.8c-1.1,3.1 -1.8,6.5 -1.8,10.1c0,15.4 11.6,27.9 25.9,27.9c12.6,0 23,-9.7 25.4,-22.5c2.7,0.6 5.3,1.3 8,1.8c-4.4,18.5 -20.9,32.3 -40.7,32.3c-23.2,0 -41.9,-18.8 -41.9,-42z"/>
+      </symbol>
+      <symbol id="icon-home" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 10.5 12 3l9 7.5M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/>
+      </symbol>
+    </defs>
+  </svg>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Lock Screen Clock Styler home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg class="brand-mark-svg" width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="brand-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#172554"/>
-                <stop offset="48%" stop-color="#0b1224"/>
-                <stop offset="100%" stop-color="#050811"/>
-              </linearGradient>
-              <radialGradient id="brand-glow" cx="50%" cy="22%" r="65%">
-                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4"/>
-                <stop offset="55%" stop-color="#6366f1" stop-opacity="0.16"/>
-                <stop offset="100%" stop-color="#0b1224" stop-opacity="0"/>
-              </radialGradient>
-              <linearGradient id="brand-rim" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.9"/>
-                <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.42"/>
-                <stop offset="100%" stop-color="#818cf8" stop-opacity="0.75"/>
-              </linearGradient>
-              <linearGradient id="brand-dial" x1="10" y1="8" x2="30" y2="32" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#e0f2fe"/>
-                <stop offset="55%" stop-color="#38bdf8"/>
-                <stop offset="100%" stop-color="#818cf8"/>
-              </linearGradient>
-            </defs>
-            <rect x="2" y="2" width="36" height="36" rx="10.5" fill="url(#brand-bg)"/>
-            <rect x="2" y="2" width="36" height="36" rx="10.5" fill="url(#brand-glow)"/>
-            <rect x="2.6" y="2.6" width="34.8" height="34.8" rx="9.9" stroke="url(#brand-rim)" stroke-width="1.2"/>
-            <path d="M9.5 4.5H30.5C33.2 4.5 35.5 6.7 35.5 9.4C31.2 12.2 25.9 13.8 20 13.8C14.1 13.8 8.8 12.2 4.5 9.4C4.5 6.7 6.8 4.5 9.5 4.5Z" fill="#e0f2fe" fill-opacity="0.1"/>
-            <circle cx="20" cy="20" r="11.2" stroke="url(#brand-dial)" stroke-opacity="0.3" stroke-width="1.2"/>
-            <path d="M20 8.8A11.2 11.2 0 0 1 30.8 17.1" stroke="url(#brand-dial)" stroke-width="1.75" stroke-linecap="round"/>
-            <line x1="20" y1="11.2" x2="20" y2="12.9" stroke="#e0f2fe" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.9"/>
-            <line x1="28.8" y1="20" x2="27.1" y2="20" stroke="#bae6fd" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.65"/>
-            <line x1="20" y1="28.8" x2="20" y2="27.1" stroke="#a5b4fc" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.65"/>
-            <line x1="11.2" y1="20" x2="12.9" y2="20" stroke="#bae6fd" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.65"/>
-            <line x1="20" y1="20" x2="15.1" y2="16.4" stroke="#f8fafc" stroke-width="2.1" stroke-linecap="round"/>
-            <line x1="20" y1="20" x2="25.6" y2="15.3" stroke="#e0f2fe" stroke-width="1.65" stroke-linecap="round"/>
-            <circle cx="20" cy="20" r="2.1" fill="#38bdf8"/>
-            <circle cx="20" cy="20" r="0.95" fill="#f8fafc"/>
-          </svg>
-        </span>
-        <span class="brand-text">Lock Screen Clock Styler</span>
-        <span class="version-pill">v3.2.0</span>
-      </a>
+  <!-- Living ASCII ocean grid canvas (fish-free, pointer-reactive) -->
+  <canvas id="ocean-canvas" aria-hidden="true"></canvas>
+  <div class="ocean-vignette" aria-hidden="true"></div>
 
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#whats-new">What's New</a>
-        <a href="#themes">Themes</a>
-        <a href="#features">Architecture</a>
-        <a href="#install">Install</a>
-      </nav>
+  <div class="site-shell">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-      <div class="header-actions">
-        <a class="btn btn-ghost" href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
-          </svg>
-          <span>GitHub</span>
+    <header class="site-header" data-ui>
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Lock Screen Clock Styler home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg class="brand-mark-svg" width="34" height="34" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="brand-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#131c2e"/>
+                  <stop offset="55%" stop-color="#090d16"/>
+                  <stop offset="100%" stop-color="#04060a"/>
+                </linearGradient>
+                <radialGradient id="brand-glow" cx="50%" cy="22%" r="68%">
+                  <stop offset="0%" stop-color="#4c8eff" stop-opacity="0.34"/>
+                  <stop offset="60%" stop-color="#2a74ff" stop-opacity="0.1"/>
+                  <stop offset="100%" stop-color="#070b11" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="brand-rim" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#c9d5e3" stop-opacity="0.72"/>
+                  <stop offset="48%" stop-color="#4c8eff" stop-opacity="0.45"/>
+                  <stop offset="100%" stop-color="#2a74ff" stop-opacity="0.7"/>
+                </linearGradient>
+              </defs>
+              <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#brand-bg)"/>
+              <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#brand-glow)"/>
+              <rect x="2.6" y="2.6" width="34.8" height="34.8" rx="9.4" stroke="url(#brand-rim)" stroke-width="1.2"/>
+              <path d="M9.5 4.5H30.5C33.2 4.5 35.5 6.7 35.5 9.4C31.2 12.2 25.9 13.8 20 13.8C14.1 13.8 8.8 12.2 4.5 9.4C4.5 6.7 6.8 4.5 9.5 4.5Z" fill="#f0f6fc" fill-opacity="0.08"/>
+              <circle cx="20" cy="20" r="11" stroke="#94b3d6" stroke-opacity="0.28" stroke-width="1.2"/>
+              <path d="M20 9A11 11 0 0 1 30.6 17.2" stroke="#4c8eff" stroke-width="1.8" stroke-linecap="round"/>
+              <line x1="20" y1="11.3" x2="20" y2="13" stroke="#f0f6fc" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.9"/>
+              <line x1="28.7" y1="20" x2="27" y2="20" stroke="#c9d5e3" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.6"/>
+              <line x1="20" y1="28.7" x2="20" y2="27" stroke="#93a4b8" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.6"/>
+              <line x1="11.3" y1="20" x2="13" y2="20" stroke="#c9d5e3" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.6"/>
+              <line x1="20" y1="20" x2="15.2" y2="16.4" stroke="#f0f6fc" stroke-width="2.1" stroke-linecap="round"/>
+              <line x1="20" y1="20" x2="25.5" y2="15.3" stroke="#c9d5e3" stroke-width="1.65" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="2.1" fill="#4c8eff"/>
+              <circle cx="20" cy="20" r="0.9" fill="#f0f6fc"/>
+            </svg>
+          </span>
+          <span class="brand-text">Lock Screen Clock Styler</span>
+          <span class="version-pill">v3.2.0</span>
         </a>
-        <a class="btn btn-primary" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Get on Windhawk</a>
-      </div>
-    </div>
-  </header>
 
-  <main id="main">
-    <section id="top" class="hero">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <div class="badge-row">
-            <span class="pill pill-accent">Windows 11 · 24H2 / 25H2 / 26H2</span>
-            <span class="pill">C++20 / WinRT</span>
-            <span class="pill">GPL-3.0</span>
-          </div>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-home" href="https://aliozdas.is-a.dev/" aria-label="Back to aliozdas.is-a.dev home page">
+            <svg width="13" height="13" aria-hidden="true"><use href="#icon-home"/></svg>
+            <span>Home</span>
+          </a>
+          <a href="#themes">Themes</a>
+          <a href="#whats-new">What's New</a>
+          <a href="#features">Architecture</a>
+          <a href="#install">Install</a>
+        </nav>
 
-          <h1>Bespoke aesthetics for your Windows 11 lock screen.</h1>
-          <p class="hero-lead">
-            Replace the stock Windows 11 lock screen clock with 14 crafted styles — from GPU-accelerated macOS Liquid Glass and Minimalist Clocks (Sonoma, Outline Split, Dual-Weight) to mechanical Flip Clocks with live seconds, Retro LED dot matrices, Vertical Stack layouts, and Cyberpunk HUD terminals. Native, thread-safe, and TAP-free.
-          </p>
-
-          <div class="cta-row">
-            <a class="btn btn-primary btn-lg" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
-              Install via Windhawk
-            </a>
-            <a class="btn btn-secondary btn-lg" href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
-              </svg>
-              <span>View Source</span>
-            </a>
-          </div>
-
-          <div class="live-badges" aria-label="Live Windhawk catalog statistics">
-            <a href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
-              <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmods.windhawk.net%2Fcatalog.json&query=%24.mods%5B%27lock-screen-clock-styler%27%5D.details.users&label=Active%20Users%20on%20Windhawk&color=6366f1&labelColor=0f172a&logo=windows11&logoColor=38bdf8&style=for-the-badge" height="36" alt="Active Users on Windhawk">
-            </a>
-            <a href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
-              <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmods.windhawk.net%2Fcatalog.json&query=%24.mods%5B%27lock-screen-clock-styler%27%5D.details.rating&label=%E2%98%85%20Rating&suffix=%2F10&color=eab308&labelColor=0f172a&style=for-the-badge" height="36" alt="Community Rating on Windhawk">
-            </a>
-          </div>
-
-          <ul class="hero-stats" aria-label="Key project highlights">
-            <li>
-              <strong>14 Styles</strong>
-              <span>Plus resizable default mode</span>
-            </li>
-            <li>
-              <strong>14 Locales</strong>
-              <span>Full Windows UI terms</span>
-            </li>
-            <li>
-              <strong>Zero TAP</strong>
-              <span>Coexists with XAML mods</span>
-            </li>
-            <li>
-              <strong>User-Space</strong>
-              <span>LockApp.exe only</span>
-            </li>
-          </ul>
+        <div class="header-actions">
+          <a class="btn btn-ghost" href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
+            <svg width="15" height="15" aria-hidden="true"><use href="#icon-github"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a class="btn btn-primary" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" aria-hidden="true"><use href="#icon-windhawk"/></svg>
+            <span>Get on Windhawk</span>
+          </a>
         </div>
       </div>
-    </section>
+    </header>
 
-    <section id="whats-new" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">Release v3.2.0</span>
-          <h2>What's new in v3.2.0</h2>
-          <p>New Minimalist clock styles, flexible date formatting, native Windows 11 clock resize &amp; reposition, and refined Liquid Glass rendering.</p>
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <div class="badge-row">
+              <span class="pill pill-accent">Windows 11 · 24H2 / 25H2 / 26H2</span>
+              <span class="pill">C++20 / WinRT</span>
+              <span class="pill">GPL-3.0</span>
+            </div>
+
+            <h1>Bespoke aesthetics for your Windows 11 lock screen<span class="accent-dot">.</span></h1>
+            <p class="hero-lead">
+              Replace the stock Windows 11 lock screen clock with 14 crafted styles — from GPU-accelerated macOS Liquid Glass and Minimalist Clocks (Sonoma, Outline Split, Dual-Weight) to mechanical Flip Clocks with live seconds, Retro LED dot matrices, Vertical Stack layouts, and Cyberpunk HUD terminals. Native, thread-safe, and TAP-free.
+            </p>
+
+            <div class="cta-row" data-ui>
+              <a class="btn btn-primary btn-lg" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" aria-hidden="true"><use href="#icon-windhawk"/></svg>
+                <span>Install via Windhawk</span>
+              </a>
+              <a class="btn btn-secondary btn-lg" href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" aria-hidden="true"><use href="#icon-github"/></svg>
+                <span>View Source</span>
+              </a>
+            </div>
+
+            <div class="live-badges" aria-label="Live Windhawk catalog statistics" data-ui>
+              <a class="stat-badge" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
+                <span class="stat-badge-label">
+                  <svg class="windhawk-mark" width="15" height="15" aria-hidden="true"><use href="#icon-windhawk"/></svg>
+                  <span>Active Users on Windhawk</span>
+                </span>
+                <span class="stat-badge-value stat-badge-accent" id="wh-users">31,856</span>
+              </a>
+              <a class="stat-badge" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
+                <span class="stat-badge-label">
+                  <span class="stat-star" aria-hidden="true">★</span>
+                  <span>Rating</span>
+                </span>
+                <span class="stat-badge-value stat-badge-amber" id="wh-rating">9/10</span>
+              </a>
+            </div>
+
+            <ul class="hero-stats" aria-label="Key project highlights">
+              <li class="glass">
+                <strong>14 Styles</strong>
+                <span>Plus resizable default mode</span>
+              </li>
+              <li class="glass">
+                <strong>14 Locales</strong>
+                <span>Full Windows UI terms</span>
+              </li>
+              <li class="glass">
+                <strong>Zero TAP</strong>
+                <span>Coexists with XAML mods</span>
+              </li>
+              <li class="glass">
+                <strong>User-Space</strong>
+                <span>LockApp.exe only</span>
+              </li>
+            </ul>
+          </div>
         </div>
+      </section>
 
-        <div class="feature-grid">
-          <article class="feature-card">
-            <h3>New Minimalist Clock Trio</h3>
-            <p><code>macos</code> now ships three distinct variants: <strong>Minimalist Sonoma</strong> (<code>sonoma</code>), <strong>Outline Split</strong> (<code>outlineSplit</code> — solid hour / hollow minute), and <strong>Dual-Weight Horizontal</strong> (<code>dualWeightBar</code> — bold/light with vertical divider).</p>
-          </article>
+      <section id="themes" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">
+                <span class="section-index">01</span>
+                <span>Captured on Windows 11 (26H2)</span>
+              </h2>
+              <p class="section-desc">Click any screenshot to inspect it full-size. Updated v3.2.0 renders showcasing all 14 styles with per-theme customization and Liquid Glass controls.</p>
+            </div>
+            <span class="section-note">Gallery &amp; Styles</span>
+          </div>
 
-          <article class="feature-card">
-            <h3>Flexible Date Formatting</h3>
-            <p>Choose Western (<code>Saturday, Dec 12</code>), European (<code>Saturday, 12 Dec</code>), Compact, or Windows system formats via <code>dateFormat</code> — or specify any custom <code>GetDateFormatW</code> pattern in Windhawk's Advanced raw settings.</p>
-          </article>
+          <div class="theme-grid" data-ui>
+            <article class="theme-card theme-card-featured glass">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/macos%20styles.png" data-lightbox-title="macOS Liquid Glass Collection (macosStencil, macosRails, macosTall)">
+                <img src="screenshots/macos%20styles.png" alt="macOS Liquid Glass Stencil, Rails, and Tall Stretch lock screen clocks" loading="lazy">
+              </button>
+              <div class="theme-card-featured-body">
+                <span class="badge-new">Liquid Glass Vectors</span>
+                <div class="theme-card-head">
+                  <h3>macOS Liquid Glass (Stencil, Rails, Tall)</h3>
+                </div>
+                <div class="code-group">
+                  <code>macosStencil</code>
+                  <code>macosRails</code>
+                  <code>macosTall</code>
+                </div>
+                <p>Three Apple-inspired vector clock styles built with C++/WinRT <code>PathGeometry</code>, GPU-accelerated Composition backdrop blur, specular rim lighting, optional live seconds, and adjustable vertical stretch and stroke weight on Tall.</p>
+              </div>
+            </article>
 
-          <article class="feature-card">
-            <h3>Native Clock Resize &amp; Reposition</h3>
-            <p>In <code>defaultOnly</code> mode, scale the stock Windows 11 lock screen clock by percentage, snap it to any point on the 3×3 screen grid, and fine-tune X/Y offsets with lossless restoration.</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>Adjustable Liquid Glass Engine</h3>
-            <p>GPU-accelerated Composition backdrop blur, saturation, luminance lift, inner caustic bevel, cutout drop shadows, and specular rim highlights across Minimalist Clocks, macOS Liquid Glass, and Vertical Stack styles.</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>Tri-State Seconds &amp; Custom Hex</h3>
-            <p><code>Auto</code> / <code>Always Show</code> / <code>Always Hide</code> live seconds across Flip Clocks (<code>HH | MM | SS</code>) and macOS Liquid Glass styles, plus custom <code>#RGB</code>, <code>#RRGGBB</code>, and <code>#AARRGGBB</code> hex colors in Advanced settings.</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>Refined Engine &amp; 14 Locales</h3>
-            <p>Cached Direct2D/DirectWrite factories (<code>-ldwrite -ld2d1</code>), wake grace-period handling in the UI tick, and updated Windows-native terminology across all 14 supported locales.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="themes" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">Gallery &amp; Styles</span>
-          <h2>Captured on Windows 11 (26H2)</h2>
-          <p>Click any screenshot to inspect it full-size. Updated v3.2.0 renders showcasing all 14 styles with per-theme customization and Liquid Glass controls.</p>
-        </div>
-
-        <div class="theme-grid">
-          <article class="theme-card theme-card-featured">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/macos%20styles.png" data-lightbox-title="macOS Liquid Glass Collection (macosStencil, macosRails, macosTall)">
-              <img src="screenshots/macos%20styles.png" alt="macOS Liquid Glass Stencil, Rails, and Tall Stretch lock screen clocks" loading="lazy">
-            </button>
-            <div class="theme-card-featured-body">
-              <span class="badge-new">Liquid Glass Vectors</span>
+            <article class="theme-card glass">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/retro%20pixel%20v3.2.png" data-lightbox-title="Retro Pixel / LED Matrix (pixel)">
+                <img src="screenshots/retro%20pixel%20v3.2.png" alt="Retro Pixel LED Matrix v3.2.0 lock screen clock with live seconds" loading="lazy">
+              </button>
               <div class="theme-card-head">
-                <h3>macOS Liquid Glass (Stencil, Rails, Tall)</h3>
+                <h3>Retro Pixel / LED Matrix</h3>
+                <code>pixel</code>
               </div>
-              <div class="code-group">
-                <code>macosStencil</code>
-                <code>macosRails</code>
-                <code>macosTall</code>
+              <p>Authentic 7×11 double-pixel LED dot matrix display with customizable dot shape (Circle, Square, Rounded), live seconds, ambient glow, and frosted acrylic backplate.</p>
+            </article>
+
+            <article class="theme-card glass">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/sonoma%20v3.2.png" data-lightbox-title="Minimalist Clocks (Sonoma, Outline Split, Dual-Weight Horizontal)">
+                <img src="screenshots/sonoma%20v3.2.png" alt="Minimalist Clocks v3.2.0: Sonoma, Outline Split, and Dual-Weight Horizontal lock screen clocks" loading="lazy">
+              </button>
+              <div class="theme-card-head">
+                <h3>Minimalist Clocks</h3>
+                <span class="theme-card-tags">
+                  <span class="badge-new badge-sm">v3.2.0</span>
+                  <code>macos</code>
+                </span>
               </div>
-              <p>Three Apple-inspired vector clock styles built with C++/WinRT <code>PathGeometry</code>, GPU-accelerated Composition backdrop blur, specular rim lighting, optional live seconds, and adjustable vertical stretch and stroke weight on Tall.</p>
-            </div>
-          </article>
+              <p>Three sleek typographic styles: <strong>Sonoma</strong> with Liquid Glass depth, <strong>Outline Split</strong> (solid hour / hollow minute), and <strong>Dual-Weight Horizontal</strong> with bold/light contrast and vertical date divider.</p>
+            </article>
 
-          <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/sonoma%20v3.2.png" data-lightbox-title="Minimalist Clocks (Sonoma, Outline Split, Dual-Weight Horizontal)">
-              <img src="screenshots/sonoma%20v3.2.png" alt="Minimalist Clocks v3.2.0: Sonoma, Outline Split, and Dual-Weight Horizontal lock screen clocks" loading="lazy">
-            </button>
-            <div class="theme-card-head">
-              <h3>Minimalist Clocks</h3>
-              <span class="theme-card-tags">
-                <span class="badge-new badge-sm">v3.2.0</span>
-                <code>macos</code>
-              </span>
-            </div>
-            <p>Three sleek typographic styles: <strong>Sonoma</strong> with Liquid Glass depth, <strong>Outline Split</strong> (solid hour / hollow minute), and <strong>Dual-Weight Horizontal</strong> with bold/light contrast and vertical date divider.</p>
-          </article>
+            <article class="theme-card glass">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/vertical%20styles%20v3.2.png" data-lightbox-title="Vertical Stack Clocks (Bahnschrift, Segoe UI, Impact)">
+                <img src="screenshots/vertical%20styles%20v3.2.png" alt="Vertical Stack Clocks v3.2.0: Pixel Bahnschrift, Modern Segoe UI, and Poster Impact" loading="lazy">
+              </button>
+              <div class="theme-card-head">
+                <h3>Vertical Stack Clocks</h3>
+                <code>vertical</code>
+              </div>
+              <p>Three 2-row stacked aesthetics — <strong>Pixel / Nothing OS</strong> (<code>bahnschrift</code>), <strong>Dual Weight Modern</strong> (<code>segoe</code>), and <strong>Heavy Impact Poster</strong> (<code>impact</code>) — with row spacing and Liquid Glass controls.</p>
+            </article>
 
-          <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/vertical%20styles%20v3.2.png" data-lightbox-title="Vertical Stack Clocks (Bahnschrift, Segoe UI, Impact)">
-              <img src="screenshots/vertical%20styles%20v3.2.png" alt="Vertical Stack Clocks v3.2.0: Pixel Bahnschrift, Modern Segoe UI, and Poster Impact" loading="lazy">
-            </button>
-            <div class="theme-card-head">
-              <h3>Vertical Stack Clocks</h3>
-              <code>vertical</code>
-            </div>
-            <p>Three 2-row stacked aesthetics — <strong>Pixel / Nothing OS</strong> (<code>bahnschrift</code>), <strong>Dual Weight Modern</strong> (<code>segoe</code>), and <strong>Heavy Impact Poster</strong> (<code>impact</code>) — with row spacing and Liquid Glass controls.</p>
-          </article>
+            <article class="theme-card glass">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/flip%20clock%20styles%20v3.2.png" data-lightbox-title="Flip Clock Styles (Classic Solari &amp; Modern Acrylic)">
+                <img src="screenshots/flip%20clock%20styles%20v3.2.png" alt="Flip Clock Styles v3.2.0: Classic Solari and Modern frosted acrylic flip clocks" loading="lazy">
+              </button>
+              <div class="theme-card-head">
+                <h3>Flip Clock Styles</h3>
+                <span class="theme-card-tags">
+                  <code>vintage</code>
+                  <code>flip</code>
+                </span>
+              </div>
+              <p>Solari-inspired matte charcoal flap cards and modern frosted acrylic glass cards with split seams, customizable opacity and corner radius, and optional live seconds (<code>HH | MM | SS</code>).</p>
+            </article>
 
-          <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/flip%20clock%20styles%20v3.2.png" data-lightbox-title="Flip Clock Styles (Classic Solari &amp; Modern Acrylic)">
-              <img src="screenshots/flip%20clock%20styles%20v3.2.png" alt="Flip Clock Styles v3.2.0: Classic Solari and Modern frosted acrylic flip clocks" loading="lazy">
-            </button>
-            <div class="theme-card-head">
-              <h3>Flip Clock Styles</h3>
-              <span class="theme-card-tags">
-                <code>vintage</code>
-                <code>flip</code>
-              </span>
-            </div>
-            <p>Solari-inspired matte charcoal flap cards and modern frosted acrylic glass cards with split seams, customizable opacity and corner radius, and optional live seconds (<code>HH | MM | SS</code>).</p>
-          </article>
+            <article class="theme-card glass">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/ansi%20shadow%20v3.2.png" data-lightbox-title="ANSI Shadow Terminal ASCII (ansiShadow)">
+                <img src="screenshots/ansi%20shadow%20v3.2.png" alt="ANSI Shadow Terminal ASCII v3.2.0 amber CRT lock screen clock" loading="lazy">
+              </button>
+              <div class="theme-card-head">
+                <h3>ANSI Shadow (Terminal ASCII)</h3>
+                <code>ansiShadow</code>
+              </div>
+              <p>Retro terminal ASCII block-art clock rendered with crisp monospace phosphor palettes: Matrix Green, Amber CRT, Cyber Cyan, and Classic Monochrome, with an optional command prompt header.</p>
+            </article>
 
-          <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/retro%20pixel%20v3.2.png" data-lightbox-title="Retro Pixel / LED Matrix (pixel)">
-              <img src="screenshots/retro%20pixel%20v3.2.png" alt="Retro Pixel LED Matrix v3.2.0 lock screen clock with live seconds" loading="lazy">
-            </button>
-            <div class="theme-card-head">
-              <h3>Retro Pixel / LED Matrix</h3>
-              <code>pixel</code>
-            </div>
-            <p>Authentic 7×11 double-pixel LED dot matrix display with customizable dot shape (Circle, Square, Rounded), live seconds, ambient glow, and frosted acrylic backplate.</p>
-          </article>
+            <article class="theme-card glass">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/cyberpunk%20hud%20v3.2.png" data-lightbox-title="Cyberpunk Sci-Fi HUD (cyberpunk)">
+                <img src="screenshots/cyberpunk%20hud%20v3.2.png" alt="Cyberpunk Sci-Fi HUD v3.2.0 lock screen clock" loading="lazy">
+              </button>
+              <div class="theme-card-head">
+                <h3>Cyberpunk Sci-Fi HUD</h3>
+                <code>cyberpunk</code>
+              </div>
+              <p>Tactical Netrunner HUD terminal with obsidian chassis, acid yellow &amp; hot magenta corner brackets, live diagnostic telemetry bar, and laser dividers.</p>
+            </article>
+          </div>
+        </div>
+      </section>
 
-          <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/ansi%20shadow%20v3.2.png" data-lightbox-title="ANSI Shadow Terminal ASCII (ansiShadow)">
-              <img src="screenshots/ansi%20shadow%20v3.2.png" alt="ANSI Shadow Terminal ASCII v3.2.0 amber CRT lock screen clock" loading="lazy">
-            </button>
-            <div class="theme-card-head">
-              <h3>ANSI Shadow (Terminal ASCII)</h3>
-              <code>ansiShadow</code>
+      <section id="whats-new" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">
+                <span class="section-index">02</span>
+                <span>What's new in v3.2.0</span>
+              </h2>
+              <p class="section-desc">New Minimalist clock styles, flexible date formatting, native Windows 11 clock resize &amp; reposition, and refined Liquid Glass rendering.</p>
             </div>
-            <p>Retro terminal ASCII block-art clock rendered with crisp monospace phosphor palettes: Matrix Green, Amber CRT, Cyber Cyan, and Classic Monochrome, with an optional command prompt header.</p>
-          </article>
+            <span class="section-note">Release v3.2.0</span>
+          </div>
 
-          <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/cyberpunk%20hud%20v3.2.png" data-lightbox-title="Cyberpunk Sci-Fi HUD (cyberpunk)">
-              <img src="screenshots/cyberpunk%20hud%20v3.2.png" alt="Cyberpunk Sci-Fi HUD v3.2.0 lock screen clock" loading="lazy">
-            </button>
-            <div class="theme-card-head">
-              <h3>Cyberpunk Sci-Fi HUD</h3>
-              <code>cyberpunk</code>
+          <div class="feature-grid">
+            <article class="feature-card glass">
+              <h3>New Minimalist Clock Trio</h3>
+              <p><code>macos</code> now ships three distinct variants: <strong>Minimalist Sonoma</strong> (<code>sonoma</code>), <strong>Outline Split</strong> (<code>outlineSplit</code> — solid hour / hollow minute), and <strong>Dual-Weight Horizontal</strong> (<code>dualWeightBar</code> — bold/light with vertical divider).</p>
+            </article>
+
+            <article class="feature-card glass">
+              <h3>Flexible Date Formatting</h3>
+              <p>Choose Western (<code>Saturday, Dec 12</code>), European (<code>Saturday, 12 Dec</code>), Compact, or Windows system formats via <code>dateFormat</code> — or specify any custom <code>GetDateFormatW</code> pattern in Windhawk's Advanced raw settings.</p>
+            </article>
+
+            <article class="feature-card glass">
+              <h3>Native Clock Resize &amp; Reposition</h3>
+              <p>In <code>defaultOnly</code> mode, scale the stock Windows 11 lock screen clock by percentage, snap it to any point on the 3×3 screen grid, and fine-tune X/Y offsets with lossless restoration.</p>
+            </article>
+
+            <article class="feature-card glass">
+              <h3>Adjustable Liquid Glass Engine</h3>
+              <p>GPU-accelerated Composition backdrop blur, saturation, luminance lift, inner caustic bevel, cutout drop shadows, and specular rim highlights across Minimalist Clocks, macOS Liquid Glass, and Vertical Stack styles.</p>
+            </article>
+
+            <article class="feature-card glass">
+              <h3>Tri-State Seconds &amp; Custom Hex</h3>
+              <p><code>Auto</code> / <code>Always Show</code> / <code>Always Hide</code> live seconds across Flip Clocks (<code>HH | MM | SS</code>) and macOS Liquid Glass styles, plus custom <code>#RGB</code>, <code>#RRGGBB</code>, and <code>#AARRGGBB</code> hex colors in Advanced settings.</p>
+            </article>
+
+            <article class="feature-card glass">
+              <h3>Refined Engine &amp; 14 Locales</h3>
+              <p>Cached Direct2D/DirectWrite factories (<code>-ldwrite -ld2d1</code>), wake grace-period handling in the UI tick, and updated Windows-native terminology across all 14 supported locales.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">
+                <span class="section-index">03</span>
+                <span>Native C++/WinRT architecture</span>
+              </h2>
+              <p class="section-desc">Designed to respect the Windows lock screen lifecycle, UI thread boundaries, and your system security.</p>
             </div>
-            <p>Tactical Netrunner HUD terminal with obsidian chassis, acid yellow &amp; hot magenta corner brackets, live diagnostic telemetry bar, and laser dividers.</p>
-          </article>
+            <span class="section-note">Engineering &amp; Safety</span>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card glass">
+              <h3>LockApp.exe Only — No Secure Desktop</h3>
+              <p>Exclusively targets user-space <code>LockApp.exe</code>. Never hooks into or touches <code>LogonUI.exe</code> or <code>winlogon.exe</code>, keeping credential entry 100% isolated and safe.</p>
+            </article>
+
+            <article class="feature-card glass">
+              <h3>No XAML Diagnostics TAP</h3>
+              <p>Walks <code>Window::Current().Content()</code> via <code>VisualTreeHelper</code> instead of registering a XAML Diagnostics TAP, so it coexists cleanly with other XAML mods like Start Menu Styler.</p>
+            </article>
+
+            <article class="feature-card glass">
+              <h3>Thread-Safe UI Dispatch</h3>
+              <p>Uses a <code>WH_GETMESSAGE</code> hook on the lock screen UI thread for updates and synchronous <code>WH_CALLWNDPROC</code> dispatch for settings reloads and clean DLL unload.</p>
+            </article>
+
+            <article class="feature-card glass">
+              <h3>Live Smart Battery Telemetry</h3>
+              <p>Displays real-time laptop battery percentage and charging status (<code>⚡</code> / <code>🔋</code>), while automatically hiding on desktop PCs without cluttering the screen.</p>
+            </article>
+
+            <article class="feature-card glass">
+              <h3>Single-Instance Reconnect Engine</h3>
+              <p>Detects when Windows rebuilds the lock screen visual tree, removes any prior instance before attaching, and prevents duplicate clock glitches.</p>
+            </article>
+
+            <article class="feature-card glass">
+              <h3>Stock Widget &amp; Clutter Cleaner</h3>
+              <p>Hide MSN weather, sports scores, finance stocks, and news cards with a single toggle — even while resizing and repositioning the native clock in <code>defaultOnly</code> mode.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="install" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">
+                <span class="section-index">04</span>
+                <span>Install in under a minute</span>
+              </h2>
+              <p class="section-desc">Available directly from the official Windhawk repository or via manual compilation from source.</p>
+            </div>
+            <span class="section-note">Getting Started</span>
+          </div>
+
+          <div class="install-grid" data-ui>
+            <article class="install-card install-card-featured glass">
+              <span class="install-badge">Recommended</span>
+              <h3>Official Windhawk Repository</h3>
+              <ol>
+                <li>Download and install <a href="https://windhawk.net/" target="_blank" rel="noopener noreferrer">Windhawk</a>.</li>
+                <li>Open the <a href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Lock Screen Clock Styler</a> mod page (or search in the <strong>Explore</strong> tab).</li>
+                <li>Click <strong>Details → Install</strong>.</li>
+                <li>Press <kbd>Win</kbd> + <kbd>L</kbd> to lock your screen and see your new clock.</li>
+              </ol>
+              <a class="btn btn-primary" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" aria-hidden="true"><use href="#icon-windhawk"/></svg>
+                <span>Open on Windhawk</span>
+              </a>
+            </article>
+
+            <article class="install-card glass">
+              <span class="install-badge">Developers</span>
+              <h3>Manual Compilation</h3>
+              <ol>
+                <li>Open Windhawk, go to the <strong>Advanced</strong> tab, and click <strong>Create Mod</strong>.</li>
+                <li>Copy the source code from <a href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/blob/main/lock-screen-clock-styler.wh.cpp" target="_blank" rel="noopener noreferrer"><code>lock-screen-clock-styler.wh.cpp</code></a>.</li>
+                <li>Paste into the Windhawk editor and click <strong>Compile</strong> (<kbd>Ctrl</kbd> + <kbd>B</kbd>).</li>
+                <li>Save and enable the mod, then tweak styles in the <strong>Settings</strong> tab.</li>
+              </ol>
+              <a class="btn btn-secondary" href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/blob/main/lock-screen-clock-styler.wh.cpp" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" aria-hidden="true"><use href="#icon-github"/></svg>
+                <span>View C++ Source</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" data-ui>
+      <div class="container footer-inner">
+        <p>
+          <strong>Lock Screen Clock Styler</strong> · GPL-3.0 · © 2026 <a href="https://aliozdas.is-a.dev/">ali0zdas</a>
+        </p>
+        <div class="footer-links">
+          <a href="https://aliozdas.is-a.dev/">aliozdas.is-a.dev</a>
+          <a href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Windhawk</a>
+          <a href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Repository</a>
+          <a href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/issues" target="_blank" rel="noopener noreferrer">Report Issue</a>
         </div>
       </div>
-    </section>
+    </footer>
+  </div>
 
-    <section id="features" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">Engineering &amp; Safety</span>
-          <h2>Native C++/WinRT architecture built for stability</h2>
-          <p>Designed to respect the Windows lock screen lifecycle, UI thread boundaries, and your system security.</p>
-        </div>
-
-        <div class="feature-grid">
-          <article class="feature-card">
-            <h3>LockApp.exe Only — No Secure Desktop</h3>
-            <p>Exclusively targets user-space <code>LockApp.exe</code>. Never hooks into or touches <code>LogonUI.exe</code> or <code>winlogon.exe</code>, keeping credential entry 100% isolated and safe.</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>No XAML Diagnostics TAP</h3>
-            <p>Walks <code>Window::Current().Content()</code> via <code>VisualTreeHelper</code> instead of registering a XAML Diagnostics TAP, so it coexists cleanly with other XAML mods like Start Menu Styler.</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>Thread-Safe UI Dispatch</h3>
-            <p>Uses a <code>WH_GETMESSAGE</code> hook on the lock screen UI thread for updates and synchronous <code>WH_CALLWNDPROC</code> dispatch for settings reloads and clean DLL unload.</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>Live Smart Battery Telemetry</h3>
-            <p>Displays real-time laptop battery percentage and charging status (<code>⚡</code> / <code>🔋</code>), while automatically hiding on desktop PCs without cluttering the screen.</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>Single-Instance Reconnect Engine</h3>
-            <p>Detects when Windows rebuilds the lock screen visual tree, removes any prior instance before attaching, and prevents duplicate clock glitches.</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>Stock Widget &amp; Clutter Cleaner</h3>
-            <p>Hide MSN weather, sports scores, finance stocks, and news cards with a single toggle — even while resizing and repositioning the native clock in <code>defaultOnly</code> mode.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="install" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">Getting Started</span>
-          <h2>Install in under a minute</h2>
-          <p>Available directly from the official Windhawk repository or via manual compilation from source.</p>
-        </div>
-
-        <div class="install-grid">
-          <article class="install-card install-card-featured">
-            <span class="install-badge">Recommended</span>
-            <h3>Official Windhawk Repository</h3>
-            <ol>
-              <li>Download and install <a href="https://windhawk.net/" target="_blank" rel="noopener noreferrer">Windhawk</a>.</li>
-              <li>Open the <a href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Lock Screen Clock Styler</a> mod page (or search in the <strong>Explore</strong> tab).</li>
-              <li>Click <strong>Details → Install</strong>.</li>
-              <li>Press <kbd>Win</kbd> + <kbd>L</kbd> to lock your screen and see your new clock.</li>
-            </ol>
-            <a class="btn btn-primary" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Open on Windhawk</a>
-          </article>
-
-          <article class="install-card">
-            <span class="install-badge">Developers</span>
-            <h3>Manual Compilation</h3>
-            <ol>
-              <li>Open Windhawk, go to the <strong>Advanced</strong> tab, and click <strong>Create Mod</strong>.</li>
-              <li>Copy the source code from <a href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/blob/main/lock-screen-clock-styler.wh.cpp" target="_blank" rel="noopener noreferrer"><code>lock-screen-clock-styler.wh.cpp</code></a>.</li>
-              <li>Paste into the Windhawk editor and click <strong>Compile</strong> (<kbd>Ctrl</kbd> + <kbd>B</kbd>).</li>
-              <li>Save and enable the mod, then tweak styles in the <strong>Settings</strong> tab.</li>
-            </ol>
-            <a class="btn btn-secondary" href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/blob/main/lock-screen-clock-styler.wh.cpp" target="_blank" rel="noopener noreferrer">View C++ Source</a>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>
-        <strong>Lock Screen Clock Styler</strong> · Licensed under <a href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">GNU GPL v3.0</a> · © 2026 <a href="https://github.com/ali0zdas" target="_blank" rel="noopener noreferrer">ali0zdas</a>
-      </p>
-      <div class="footer-links">
-        <a href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Windhawk</a>
-        <a href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">Repository</a>
-        <a href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/issues" target="_blank" rel="noopener noreferrer">Report Issue</a>
-      </div>
-    </div>
-  </footer>
-
-  <dialog id="lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-title">
+  <dialog id="lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-title" data-ui>
     <div class="lightbox-surface">
       <div class="lightbox-header">
         <h2 id="lightbox-title">Screenshot Preview</h2>
