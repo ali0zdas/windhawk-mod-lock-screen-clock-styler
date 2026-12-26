@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Lock Screen Clock Styler v3.1.0 — 12 bespoke Windows 11 lock screen clock styles with Retro Pixel LED, GPU Liquid Glass, live battery telemetry, and TAP-free C++/WinRT injection." />
+  <img src="./assets/readme/hero.svg" width="100%" alt="Lock Screen Clock Styler v3.2.0 — 14 bespoke Windows 11 lock screen clock styles with Retro Pixel LED, GPU Liquid Glass, live battery telemetry, and TAP-free C++/WinRT injection." />
 </p>
 
 <div align="center">
@@ -7,7 +7,7 @@
 [![Windhawk Mod](https://img.shields.io/badge/Get_it_on-Windhawk-00A4EF?style=for-the-badge&logo=windows11&logoColor=white)](https://windhawk.net/mods/lock-screen-clock-styler)
 [![Windows 11](https://img.shields.io/badge/Windows_11-24H2_%7C_25H2_%7C_26H2-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
 [![C++20 / C++/WinRT](https://img.shields.io/badge/C%2B%2B-20_%2F_WinRT-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://docs.microsoft.com/en-us/windows/uwp/cpp-and-winrt-apis/)
-[![Version](https://img.shields.io/badge/Version-3.1.0-success?style=for-the-badge)](https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/releases)
+[![Version](https://img.shields.io/badge/Version-3.2.0-success?style=for-the-badge)](https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler/releases)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](LICENSE)
 
 <a href="https://windhawk.net/mods/lock-screen-clock-styler"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmods.windhawk.net%2Fcatalog.json&query=%24.mods%5B%27lock-screen-clock-styler%27%5D.details.users&label=Active%20Users%20on%20Windhawk&color=6366f1&labelColor=0f172a&logo=windows11&logoColor=38bdf8&style=for-the-badge" height="34" alt="Active Users on Windhawk" /></a>
@@ -15,7 +15,7 @@
 
 </div>
 
-**Lock Screen Clock Styler** is a native [Windhawk](https://windhawk.net/) customization mod for the Windows 11 lock screen (`LockApp.exe`). It replaces the default clock with **12 distinct aesthetics**—ranging from GPU-accelerated **macOS Liquid Glass** and **Minimalist Sonoma** typography to mechanical **Flip Clocks**, **Retro Pixel LED** matrices, **Vertical Stack** layouts, **ANSI Shadow** terminal art, and a **Cyberpunk Sci-Fi HUD**.
+**Lock Screen Clock Styler** is a native [Windhawk](https://windhawk.net/) customization mod for the Windows 11 lock screen (`LockApp.exe`). It replaces the default clock with **14 distinct aesthetics**—ranging from GPU-accelerated **macOS Liquid Glass** and **Minimalist Clocks** (Sonoma, Outline Split, Dual-Weight Horizontal) to mechanical **Flip Clocks**, **Retro Pixel LED** matrices, **Vertical Stack** layouts, **ANSI Shadow** terminal art, and a **Cyberpunk Sci-Fi HUD**.
 
 > [!NOTE]
 > **Safety First:** This mod exclusively targets the user-space lock app (`LockApp.exe`). It never injects into or hooks `LogonUI.exe` or `winlogon.exe` (Secure Desktop), keeping authentication and system stability 100% untouched.
@@ -23,20 +23,20 @@
 ---
 
 <p align="center">
-  <img src="./assets/readme/section-gallery.svg" width="100%" alt="Style Gallery — 12 clock aesthetics captured on Windows 11 (26H2)" />
+  <img src="./assets/readme/section-gallery.svg" width="100%" alt="Style Gallery — 14 clock aesthetics captured on Windows 11 (26H2)" />
 </p>
 
 <p align="center">
   <img src="./screenshots/macos styles.png" width="49%" alt="macOS Liquid Glass Styles (Stencil, Rails, Tall / Stretch)" />
-  <img src="./screenshots/retro pixel v3.1.png" width="49%" alt="Retro Pixel / LED Dot Matrix" />
+  <img src="./screenshots/retro pixel v3.2.png" width="49%" alt="Retro Pixel / LED Dot Matrix" />
   <br />
-  <img src="./screenshots/vertical styles v3.1.png" width="49%" alt="Vertical Stack Styles (Pixel, Dual Weight, Heavy Impact)" />
-  <img src="./screenshots/ansi shadow.png" width="49%" alt="ANSI Shadow (Terminal ASCII)" />
+  <img src="./screenshots/vertical styles v3.2.png" width="49%" alt="Vertical Stack Styles (Pixel, Dual Weight, Heavy Impact)" />
+  <img src="./screenshots/ansi shadow v3.2.png" width="49%" alt="ANSI Shadow (Terminal ASCII)" />
   <br />
-  <img src="./screenshots/flip clock styles.png" width="49%" alt="Flip Clock Styles (Classic, Modern)" />
-  <img src="./screenshots/sonoma v3.1.png" width="49%" alt="Minimalist Sonoma with Liquid Glass" />
+  <img src="./screenshots/flip clock styles v3.2.png" width="49%" alt="Flip Clock Styles (Classic, Modern)" />
+  <img src="./screenshots/sonoma v3.2.png" width="49%" alt="Minimalist Clocks (Sonoma, Outline Split, Dual-Weight Horizontal)" />
   <br />
-  <img src="./screenshots/cyberpunk hud.png" width="49%" alt="Cyberpunk Sci-Fi HUD" />
+  <img src="./screenshots/cyberpunk hud v3.2.png" width="49%" alt="Cyberpunk Sci-Fi HUD" />
 </p>
 
 > Captured on Windows 11 (26H2).
@@ -44,11 +44,13 @@
 ---
 
 <p align="center">
-  <img src="./assets/readme/section-whats-new.svg" width="100%" alt="What's New in v3.1.0 — macOS Liquid Glass styles, GPU blur engine, and Flip Clock seconds" />
+  <img src="./assets/readme/section-whats-new.svg" width="100%" alt="What's New in v3.2.0 — New Minimalist styles, flexible date formats, and native clock resize" />
 </p>
 
+- **Flexible Date Formatting (`🗓️ Date Format`):** Choose Western (`Saturday, Dec 12` / `Saturday, December 12`), European (`Saturday, 12 Dec` / `Saturday, 12 December`), Compact, or Windows system formats — or enter any custom `GetDateFormatW` pattern in Windhawk's **Advanced** raw settings.
+- **Default Windows 11 Clock Resize & Reposition:** In **Default Windows 11 Clock** mode, adjust `Clock Size` (percentage scale), `Clock Position & Alignment` (3×3 screen grid), and `Vertical` / `Horizontal Offset` to freely resize and reposition the native Windows 11 clock with clean lossless restoration.
 - **3 New macOS Liquid Glass Styles:** Added **macOS Stencil**, **macOS Rails**, and **macOS Tall / Stretch** with specular rim highlights, adjustable vertical stretch, and stroke weight controls.
-- **Adjustable Liquid Glass Engine:** GPU-accelerated Composition backdrop blur, color saturation, and rim highlights for **Minimalist Sonoma** and all three **macOS Liquid Glass** styles.
+- **Adjustable Liquid Glass Engine:** GPU-accelerated Composition backdrop blur, color saturation, luminance lift, inner caustic bevel, cutout drop shadows, and specular rim highlights for **Minimalist Sonoma**, all three **macOS Liquid Glass** styles, and **Vertical Stack Clocks**, plus frosted date/battery capsules.
 - **Tri-State Show Seconds (`Auto` / `Always Show` / `Always Hide`):** Live seconds support now extends to **Modern & Classic Flip Clocks** and **macOS Liquid Glass** styles, with a single source of truth across theme switches.
 - **Custom Hex Color Support:** Alongside the 14 curated color presets, enter any `#RGB`, `#RRGGBB`, or `#AARRGGBB` hex value via Windhawk's **Advanced** raw settings.
 - **Refined Engine & Localizations:** Cached Direct2D/DirectWrite factories (`-ldwrite -ld2d1`), wake grace-period handling in the UI tick, and updated translations across all **14 supported locales**.
@@ -59,16 +61,17 @@
   <img src="./assets/readme/section-features.svg" width="100%" alt="Core Capabilities — Live battery capsule, per-theme settings, and clutter cleaner" />
 </p>
 
-- **12 Distinct Clock Styles (+ Default Mode):**
+- **14 Distinct Clock Styles (+ Default Mode):**
+  - **Minimalist Clocks:** `Minimalist Sonoma`, `Outline Split` (Solid Hour / Hollow Minute), `Dual-Weight Horizontal` (Bold / Light + Divider)
   - **macOS Liquid Glass:** `macOS Stencil`, `macOS Rails`, `macOS Tall / Stretch`
-  - **Minimalist & Vertical:** `Minimalist Sonoma`, `Vertical Clocks` (Pixel, Dual Weight, Heavy Impact)
+  - **Vertical Stack:** `Vertical Clocks` (Pixel, Dual Weight, Heavy Impact)
   - **Retro & Mechanical:** `Retro Pixel / LED Dot Matrix`, `Modern Flip Clock`, `Classic Flip Clock`
   - **Terminal & Sci-Fi:** `ANSI Shadow (Terminal ASCII)`, `Cyberpunk Sci-Fi HUD Terminal`
 - **Live Smart Battery Telemetry Capsule:** Displays real-time laptop battery percentage with charging indicators (`⚡` charging, `🔋` battery level) and hides automatically on desktop PCs.
 - **12-Hour & 24-Hour Time Engine:** Full support for 24-hour or 12-hour AM/PM time with theme-tailored status badges (vintage flip stamp, tactical HUD pill, minimal text).
-- **Per-Theme Customization Groups:** Dedicated settings sections for Retro Pixel, Minimalist & Liquid Glass, Vertical Stack, ANSI Shadow, Flip Clocks, and Cyberpunk HUD—controlling fonts, weights, drop shadows, LED dot shapes, backplate/card opacity, split seams, and terminal/HUD header bars.
+- **Per-Theme Customization Groups:** Dedicated settings sections for Retro Pixel, Minimalist Clocks, macOS Liquid Glass, Vertical Stack, ANSI Shadow, Flip Clocks, and Cyberpunk HUD—controlling fonts, weights, drop shadows, LED dot shapes, backplate/card opacity, split seams, and terminal/HUD header bars.
 - **Stock Widget & Clutter Cleaner:** Instantly hide MSN weather, sports scores, finance stocks, and news cards with a single toggle.
-- **Smart Theme-Aware Alignment:** `auto` alignment places Minimalist Sonoma in the bottom-left corner while centering other styles, with full manual overrides (`center`, `bottomLeft`, `left`, `right`).
+- **Smart Theme-Aware 3×3 Grid Alignment:** `auto` alignment places Minimalist Sonoma in the bottom-left corner, Dual-Weight Horizontal at middle-left, and Outline Split & macOS Liquid Glass styles at top-center while centering other styles, with full 9-point screen grid overrides (`topLeft`, `topCenter`, `topRight`, `left`, `center`, `right`, `bottomLeft`, `bottomCenter`, `bottomRight`).
 
 ---
 
