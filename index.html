@@ -5,11 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
   <title>Lock Screen Clock Styler — Windows 11 Windhawk Mod</title>
-  <meta name="description" content="Elevate your Windows 11 lock screen clock with 12 bespoke aesthetics, GPU-accelerated Liquid Glass, frosted acrylic cards, live seconds, and clean layout controls.">
+  <meta name="description" content="Elevate your Windows 11 lock screen clock with 14 bespoke aesthetics, GPU-accelerated Liquid Glass, Minimalist Clocks, flexible date formats, live seconds, and native clock resize controls.">
   <meta property="og:title" content="Lock Screen Clock Styler — Windows 11 Windhawk Mod">
-  <meta property="og:description" content="12 distinct clock aesthetics for Windows 11 LockApp.exe including macOS Liquid Glass vector styles, built with C++20 and C++/WinRT. No XAML Diagnostics TAP required.">
+  <meta property="og:description" content="14 distinct clock aesthetics for Windows 11 LockApp.exe including macOS Liquid Glass, Minimalist Clocks, Flip Clocks, and native clock resize &amp; reposition. Built with C++20 and C++/WinRT — zero XAML Diagnostics TAP.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="screenshots/macos%20styles.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -19,9 +20,48 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Lock Screen Clock Styler home">
-        <span class="brand-mark" aria-hidden="true">◷</span>
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="brand-mark-svg" width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="brand-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#172554"/>
+                <stop offset="48%" stop-color="#0b1224"/>
+                <stop offset="100%" stop-color="#050811"/>
+              </linearGradient>
+              <radialGradient id="brand-glow" cx="50%" cy="22%" r="65%">
+                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4"/>
+                <stop offset="55%" stop-color="#6366f1" stop-opacity="0.16"/>
+                <stop offset="100%" stop-color="#0b1224" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="brand-rim" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.9"/>
+                <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.42"/>
+                <stop offset="100%" stop-color="#818cf8" stop-opacity="0.75"/>
+              </linearGradient>
+              <linearGradient id="brand-dial" x1="10" y1="8" x2="30" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#e0f2fe"/>
+                <stop offset="55%" stop-color="#38bdf8"/>
+                <stop offset="100%" stop-color="#818cf8"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="36" height="36" rx="10.5" fill="url(#brand-bg)"/>
+            <rect x="2" y="2" width="36" height="36" rx="10.5" fill="url(#brand-glow)"/>
+            <rect x="2.6" y="2.6" width="34.8" height="34.8" rx="9.9" stroke="url(#brand-rim)" stroke-width="1.2"/>
+            <path d="M9.5 4.5H30.5C33.2 4.5 35.5 6.7 35.5 9.4C31.2 12.2 25.9 13.8 20 13.8C14.1 13.8 8.8 12.2 4.5 9.4C4.5 6.7 6.8 4.5 9.5 4.5Z" fill="#e0f2fe" fill-opacity="0.1"/>
+            <circle cx="20" cy="20" r="11.2" stroke="url(#brand-dial)" stroke-opacity="0.3" stroke-width="1.2"/>
+            <path d="M20 8.8A11.2 11.2 0 0 1 30.8 17.1" stroke="url(#brand-dial)" stroke-width="1.75" stroke-linecap="round"/>
+            <line x1="20" y1="11.2" x2="20" y2="12.9" stroke="#e0f2fe" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.9"/>
+            <line x1="28.8" y1="20" x2="27.1" y2="20" stroke="#bae6fd" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.65"/>
+            <line x1="20" y1="28.8" x2="20" y2="27.1" stroke="#a5b4fc" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.65"/>
+            <line x1="11.2" y1="20" x2="12.9" y2="20" stroke="#bae6fd" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.65"/>
+            <line x1="20" y1="20" x2="15.1" y2="16.4" stroke="#f8fafc" stroke-width="2.1" stroke-linecap="round"/>
+            <line x1="20" y1="20" x2="25.6" y2="15.3" stroke="#e0f2fe" stroke-width="1.65" stroke-linecap="round"/>
+            <circle cx="20" cy="20" r="2.1" fill="#38bdf8"/>
+            <circle cx="20" cy="20" r="0.95" fill="#f8fafc"/>
+          </svg>
+        </span>
         <span class="brand-text">Lock Screen Clock Styler</span>
-        <span class="version-pill">v3.1.0</span>
+        <span class="version-pill">v3.2.0</span>
       </a>
 
       <nav class="site-nav" aria-label="Primary navigation">
@@ -56,7 +96,7 @@
 
           <h1>Bespoke aesthetics for your Windows 11 lock screen.</h1>
           <p class="hero-lead">
-            Replace the stock Windows 11 lock screen clock with 12 crafted styles — from macOS Liquid Glass vector typography and Solari split-flap cards with live seconds to Retro LED dot matrices, Vertical Stack layouts, and Cyberpunk HUD terminals. Native, thread-safe, and TAP-free.
+            Replace the stock Windows 11 lock screen clock with 14 crafted styles — from GPU-accelerated macOS Liquid Glass and Minimalist Clocks (Sonoma, Outline Split, Dual-Weight) to mechanical Flip Clocks with live seconds, Retro LED dot matrices, Vertical Stack layouts, and Cyberpunk HUD terminals. Native, thread-safe, and TAP-free.
           </p>
 
           <div class="cta-row">
@@ -82,8 +122,8 @@
 
           <ul class="hero-stats" aria-label="Key project highlights">
             <li>
-              <strong>12 Styles</strong>
-              <span>Plus stock-clean mode</span>
+              <strong>14 Styles</strong>
+              <span>Plus resizable default mode</span>
             </li>
             <li>
               <strong>14 Locales</strong>
@@ -105,25 +145,40 @@
     <section id="whats-new" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Release v3.1.0</span>
-          <h2>What's new in v3.1.0</h2>
-          <p>Pure C++/WinRT vector typography, GPU-accelerated Liquid Glass composition effects, and live seconds on mechanical flip clocks.</p>
+          <span class="eyebrow">Release v3.2.0</span>
+          <h2>What's new in v3.2.0</h2>
+          <p>New Minimalist clock styles, flexible date formatting, native Windows 11 clock resize &amp; reposition, and refined Liquid Glass rendering.</p>
         </div>
 
         <div class="feature-grid">
           <article class="feature-card">
-            <h3>3 macOS Liquid Glass Styles</h3>
-            <p>Added <code>macosStencil</code>, <code>macosRails</code>, and <code>macosTall</code> built purely with C++/WinRT <code>PathGeometry</code> vectors — zero external font dependencies.</p>
+            <h3>New Minimalist Clock Trio</h3>
+            <p><code>macos</code> now ships three distinct variants: <strong>Minimalist Sonoma</strong> (<code>sonoma</code>), <strong>Outline Split</strong> (<code>outlineSplit</code> — solid hour / hollow minute), and <strong>Dual-Weight Horizontal</strong> (<code>dualWeightBar</code> — bold/light with vertical divider).</p>
           </article>
 
           <article class="feature-card">
-            <h3>GPU Liquid Glass Engine</h3>
-            <p>Shared <code>Windows.UI.Composition</code> backdrop blur, saturation, specular rim highlights, and drop shadows for all 3 macOS styles and Minimalist Sonoma.</p>
+            <h3>Flexible Date Formatting</h3>
+            <p>Choose Western (<code>Saturday, Dec 12</code>), European (<code>Saturday, 12 Dec</code>), Compact, or Windows system formats via <code>dateFormat</code> — or specify any custom <code>GetDateFormatW</code> pattern in Windhawk's Advanced raw settings.</p>
           </article>
 
           <article class="feature-card">
-            <h3>Live Seconds on Flip Clocks</h3>
-            <p>Modern &amp; Classic Flip Clocks now render an equal-sized 3rd flap card (<code>HH | MM | SS</code>) when <code>showSeconds</code> is enabled, plus vertical stretch &amp; stroke weight controls for <code>macosTall</code>.</p>
+            <h3>Native Clock Resize &amp; Reposition</h3>
+            <p>In <code>defaultOnly</code> mode, scale the stock Windows 11 lock screen clock by percentage, snap it to any point on the 3×3 screen grid, and fine-tune X/Y offsets with lossless restoration.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Adjustable Liquid Glass Engine</h3>
+            <p>GPU-accelerated Composition backdrop blur, saturation, luminance lift, inner caustic bevel, cutout drop shadows, and specular rim highlights across Minimalist Clocks, macOS Liquid Glass, and Vertical Stack styles.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Tri-State Seconds &amp; Custom Hex</h3>
+            <p><code>Auto</code> / <code>Always Show</code> / <code>Always Hide</code> live seconds across Flip Clocks (<code>HH | MM | SS</code>) and macOS Liquid Glass styles, plus custom <code>#RGB</code>, <code>#RRGGBB</code>, and <code>#AARRGGBB</code> hex colors in Advanced settings.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Refined Engine &amp; 14 Locales</h3>
+            <p>Cached Direct2D/DirectWrite factories (<code>-ldwrite -ld2d1</code>), wake grace-period handling in the UI tick, and updated Windows-native terminology across all 14 supported locales.</p>
           </article>
         </div>
       </div>
@@ -134,7 +189,7 @@
         <div class="section-header">
           <span class="eyebrow">Gallery &amp; Styles</span>
           <h2>Captured on Windows 11 (26H2)</h2>
-          <p>Click any screenshot to inspect it full-size. Every style supports per-theme color, font, shadow, or opacity tuning — plus Liquid Glass in v3.1.0.</p>
+          <p>Click any screenshot to inspect it full-size. Updated v3.2.0 renders showcasing all 14 styles with per-theme customization and Liquid Glass controls.</p>
         </div>
 
         <div class="theme-grid">
@@ -143,7 +198,7 @@
               <img src="screenshots/macos%20styles.png" alt="macOS Liquid Glass Stencil, Rails, and Tall Stretch lock screen clocks" loading="lazy">
             </button>
             <div class="theme-card-featured-body">
-              <span class="badge-new">New in v3.1.0</span>
+              <span class="badge-new">Liquid Glass Vectors</span>
               <div class="theme-card-head">
                 <h3>macOS Liquid Glass (Stencil, Rails, Tall)</h3>
               </div>
@@ -152,107 +207,80 @@
                 <code>macosRails</code>
                 <code>macosTall</code>
               </div>
-              <p>Three Apple-inspired vector clock styles built with C++/WinRT <code>PathGeometry</code>, GPU-accelerated Composition backdrop blur, specular rim lighting, and adjustable vertical stretch (<code>100%–240%</code>) and stroke weight on Tall.</p>
+              <p>Three Apple-inspired vector clock styles built with C++/WinRT <code>PathGeometry</code>, GPU-accelerated Composition backdrop blur, specular rim lighting, optional live seconds, and adjustable vertical stretch and stroke weight on Tall.</p>
             </div>
           </article>
 
           <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/retro%20pixel%20v3.1.png" data-lightbox-title="Retro Pixel / LED Matrix (pixel)">
-              <img src="screenshots/retro%20pixel%20v3.1.png" alt="Retro Pixel LED Matrix lock screen clock" loading="lazy">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/sonoma%20v3.2.png" data-lightbox-title="Minimalist Clocks (Sonoma, Outline Split, Dual-Weight Horizontal)">
+              <img src="screenshots/sonoma%20v3.2.png" alt="Minimalist Clocks v3.2.0: Sonoma, Outline Split, and Dual-Weight Horizontal lock screen clocks" loading="lazy">
+            </button>
+            <div class="theme-card-head">
+              <h3>Minimalist Clocks</h3>
+              <span class="theme-card-tags">
+                <span class="badge-new badge-sm">v3.2.0</span>
+                <code>macos</code>
+              </span>
+            </div>
+            <p>Three sleek typographic styles: <strong>Sonoma</strong> with Liquid Glass depth, <strong>Outline Split</strong> (solid hour / hollow minute), and <strong>Dual-Weight Horizontal</strong> with bold/light contrast and vertical date divider.</p>
+          </article>
+
+          <article class="theme-card">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/vertical%20styles%20v3.2.png" data-lightbox-title="Vertical Stack Clocks (Bahnschrift, Segoe UI, Impact)">
+              <img src="screenshots/vertical%20styles%20v3.2.png" alt="Vertical Stack Clocks v3.2.0: Pixel Bahnschrift, Modern Segoe UI, and Poster Impact" loading="lazy">
+            </button>
+            <div class="theme-card-head">
+              <h3>Vertical Stack Clocks</h3>
+              <code>vertical</code>
+            </div>
+            <p>Three 2-row stacked aesthetics — <strong>Pixel / Nothing OS</strong> (<code>bahnschrift</code>), <strong>Dual Weight Modern</strong> (<code>segoe</code>), and <strong>Heavy Impact Poster</strong> (<code>impact</code>) — with row spacing and Liquid Glass controls.</p>
+          </article>
+
+          <article class="theme-card">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/flip%20clock%20styles%20v3.2.png" data-lightbox-title="Flip Clock Styles (Classic Solari &amp; Modern Acrylic)">
+              <img src="screenshots/flip%20clock%20styles%20v3.2.png" alt="Flip Clock Styles v3.2.0: Classic Solari and Modern frosted acrylic flip clocks" loading="lazy">
+            </button>
+            <div class="theme-card-head">
+              <h3>Flip Clock Styles</h3>
+              <span class="theme-card-tags">
+                <code>vintage</code>
+                <code>flip</code>
+              </span>
+            </div>
+            <p>Solari-inspired matte charcoal flap cards and modern frosted acrylic glass cards with split seams, customizable opacity and corner radius, and optional live seconds (<code>HH | MM | SS</code>).</p>
+          </article>
+
+          <article class="theme-card">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/retro%20pixel%20v3.2.png" data-lightbox-title="Retro Pixel / LED Matrix (pixel)">
+              <img src="screenshots/retro%20pixel%20v3.2.png" alt="Retro Pixel LED Matrix v3.2.0 lock screen clock with live seconds" loading="lazy">
             </button>
             <div class="theme-card-head">
               <h3>Retro Pixel / LED Matrix</h3>
               <code>pixel</code>
             </div>
-            <p>Authentic 7×11 double-pixel LED dot matrix display with customizable dot shape (Circle, Square, Rounded), ambient glow, and frosted acrylic backplate.</p>
+            <p>Authentic 7×11 double-pixel LED dot matrix display with customizable dot shape (Circle, Square, Rounded), live seconds, ambient glow, and frosted acrylic backplate.</p>
           </article>
 
           <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/vertical%20pixel.png" data-lightbox-title="Vertical Pixel / Nothing OS (verticalBahnschrift)">
-              <img src="screenshots/vertical%20pixel.png" alt="Vertical Pixel Nothing OS Bahnschrift lock screen clock" loading="lazy">
-            </button>
-            <div class="theme-card-head">
-              <h3>Vertical Pixel / Nothing OS</h3>
-              <code>verticalBahnschrift</code>
-            </div>
-            <p>Nothing OS and DIN-standard geometric typography in a 2-row vertical stack with SemiBold Bahnschrift numerals and subtle minute contrast.</p>
-          </article>
-
-          <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/vertical%20modern.png" data-lightbox-title="Vertical Modern / Dual Weight (verticalSegoe)">
-              <img src="screenshots/vertical%20modern.png" alt="Vertical Modern Dual Weight Segoe UI lock screen clock" loading="lazy">
-            </button>
-            <div class="theme-card-head">
-              <h3>Vertical Modern / Dual Weight</h3>
-              <code>verticalSegoe</code>
-            </div>
-            <p>Dual-weight vertical presentation pairing bold hour digits with extra-light Segoe UI Variable Display minutes for crisp typographic hierarchy.</p>
-          </article>
-
-          <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/vertical%20poster.png" data-lightbox-title="Vertical Poster / Heavy Impact (verticalImpact)">
-              <img src="screenshots/vertical%20poster.png" alt="Vertical Poster Heavy Impact lock screen clock" loading="lazy">
-            </button>
-            <div class="theme-card-head">
-              <h3>Vertical Poster / Heavy Impact</h3>
-              <code>verticalImpact</code>
-            </div>
-            <p>Bold condensed Swiss poster aesthetic utilizing ultra-heavy Impact typography, tight vertical spacing, and brutalist editorial presence.</p>
-          </article>
-
-          <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/ansi%20shadow.png" data-lightbox-title="ANSI Shadow Terminal ASCII (ansiShadow)">
-              <img src="screenshots/ansi%20shadow.png" alt="ANSI Shadow Terminal ASCII lock screen clock" loading="lazy">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/ansi%20shadow%20v3.2.png" data-lightbox-title="ANSI Shadow Terminal ASCII (ansiShadow)">
+              <img src="screenshots/ansi%20shadow%20v3.2.png" alt="ANSI Shadow Terminal ASCII v3.2.0 amber CRT lock screen clock" loading="lazy">
             </button>
             <div class="theme-card-head">
               <h3>ANSI Shadow (Terminal ASCII)</h3>
               <code>ansiShadow</code>
             </div>
-            <p>Retro terminal ASCII block-art clock rendered with crisp monospace phosphor palettes: Matrix Green, Amber CRT, Cyber Cyan, and Classic Monochrome.</p>
+            <p>Retro terminal ASCII block-art clock rendered with crisp monospace phosphor palettes: Matrix Green, Amber CRT, Cyber Cyan, and Classic Monochrome, with an optional command prompt header.</p>
           </article>
 
           <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/modern%20flipclock%20new.png" data-lightbox-title="Modern Flip Clock (flip)">
-              <img src="screenshots/modern%20flipclock%20new.png" alt="Modern Flip Clock lock screen clock" loading="lazy">
-            </button>
-            <div class="theme-card-head">
-              <h3>Modern Flip Clock</h3>
-              <code>flip</code>
-            </div>
-            <p>Split acrylic frosted glass cards with bold proportions, Fliqlo-inspired horizontal split seam, optional live seconds (<code>HH | MM | SS</code>) card, and customizable corner radius and opacity.</p>
-          </article>
-
-          <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/classical%20flipclock%20new.png" data-lightbox-title="Classic Flip Clock (vintage)">
-              <img src="screenshots/classical%20flipclock%20new.png" alt="Classic Flip Clock lock screen clock" loading="lazy">
-            </button>
-            <div class="theme-card-head">
-              <h3>Classic Flip Clock</h3>
-              <code>vintage</code>
-            </div>
-            <p>Solari-inspired mechanical train terminal clock with matte charcoal flap cards, aged ivory typography, split seam, axle hinge clips, and optional live seconds card.</p>
-          </article>
-
-          <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/sonoma%20v3.1.png" data-lightbox-title="Minimalist Sonoma (macos)">
-              <img src="screenshots/sonoma%20v3.1.png" alt="Minimalist Sonoma lock screen clock" loading="lazy">
-            </button>
-            <div class="theme-card-head">
-              <h3>Minimalist Sonoma</h3>
-              <code>macos</code>
-            </div>
-            <p>Apple lock screen aesthetic with date positioned above the time, ultra-slender display numerals, GPU-accelerated Liquid Glass backdrop blur, and clean alignment.</p>
-          </article>
-
-          <article class="theme-card">
-            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/cyberpunk%20hud.png" data-lightbox-title="Cyberpunk Sci-Fi HUD (cyberpunk)">
-              <img src="screenshots/cyberpunk%20hud.png" alt="Cyberpunk Sci-Fi HUD lock screen clock" loading="lazy">
+            <button type="button" class="thumb-btn" data-lightbox-src="screenshots/cyberpunk%20hud%20v3.2.png" data-lightbox-title="Cyberpunk Sci-Fi HUD (cyberpunk)">
+              <img src="screenshots/cyberpunk%20hud%20v3.2.png" alt="Cyberpunk Sci-Fi HUD v3.2.0 lock screen clock" loading="lazy">
             </button>
             <div class="theme-card-head">
               <h3>Cyberpunk Sci-Fi HUD</h3>
               <code>cyberpunk</code>
             </div>
-            <p>Tactical Netrunner HUD terminal with obsidian chassis, acid yellow &amp; hot magenta corner brackets, top telemetry diagnostic bar, and laser dividers.</p>
+            <p>Tactical Netrunner HUD terminal with obsidian chassis, acid yellow &amp; hot magenta corner brackets, live diagnostic telemetry bar, and laser dividers.</p>
           </article>
         </div>
       </div>
@@ -294,7 +322,7 @@
 
           <article class="feature-card">
             <h3>Stock Widget &amp; Clutter Cleaner</h3>
-            <p>Hide MSN weather, sports scores, finance stocks, and news cards with a single toggle — even when using <code>defaultOnly</code> mode.</p>
+            <p>Hide MSN weather, sports scores, finance stocks, and news cards with a single toggle — even while resizing and repositioning the native clock in <code>defaultOnly</code> mode.</p>
           </article>
         </div>
       </div>
