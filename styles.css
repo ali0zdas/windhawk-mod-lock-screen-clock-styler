@@ -20,8 +20,11 @@
   --radius-sm: 10px;
   --max-inline: 1120px;
 
+  --scrollbar-thumb: #55657c;
+  --scrollbar-track: #04070c;
+
   accent-color: var(--accent);
-  scrollbar-color: #2b384a #04070c;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
 }
 
 @supports not (scrollbar-color: auto) {
@@ -30,10 +33,10 @@
     height: 10px;
   }
   ::-webkit-scrollbar-track {
-    background: #04070c;
+    background: var(--scrollbar-track);
   }
   ::-webkit-scrollbar-thumb {
-    background: #2b384a;
+    background: var(--scrollbar-thumb);
     border-radius: 999px;
   }
 }
@@ -47,6 +50,7 @@
 html {
   background-color: var(--bg);
   scroll-behavior: auto;
+  container-type: scroll-state;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -136,6 +140,10 @@ a:hover {
   inset-block-start: 1rem;
 }
 
+#main:focus {
+  outline: none;
+}
+
 /* Full-viewport fish-free ASCII ocean cell grid */
 #ocean-canvas {
   position: fixed;
@@ -184,15 +192,51 @@ a:hover {
   border-block-end: 1px solid var(--border);
   background: rgba(2, 5, 9, 0.74);
   backdrop-filter: blur(14px);
+  transition: transform 200ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.site-header.is-measuring * {
+  transition: none !important;
+}
+
+/* Hide the compact header while scrolling down; reveal it when scrolling up or when it holds focus. */
+@container scroll-state((scrolled: bottom) and (scrollable: top)) {
+  .site-header {
+    transform: translateY(-100%);
+  }
+}
+
+.site-header:focus-within {
+  transform: none;
+}
+
+.site-header.is-hidden:not(:focus-within) {
+  transform: translateY(-100%);
 }
 
 .header-inner {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.9rem;
   padding-block: 0.8rem;
+}
+
+.header-inner > * {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* Keep the sticky bar under 12% of short landscape viewports. */
+@media (max-height: 500px) {
+  .header-inner {
+    padding-block: 0.3rem;
+  }
+
+  .site-header .btn {
+    padding-block: 0.3rem;
+  }
 }
 
 .brand {
@@ -246,15 +290,27 @@ a:hover {
 
 .site-nav {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
+  justify-content: flex-end;
   gap: 0.25rem;
 }
 
-.site-nav a {
+.menu-button {
+  anchor-name: --menu-button;
+}
+
+.site-menu {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--text);
+}
+
+.site-menu a:not(.btn) {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
+  min-block-size: 1.5rem;
   text-decoration: none;
   font-family: var(--mono);
   font-size: 0.78rem;
@@ -266,30 +322,134 @@ a:hover {
   transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
 }
 
-.site-nav a:hover {
+.site-menu a:not(.btn):hover {
   color: var(--accent);
   background: var(--accent-dim);
   border-color: rgba(42, 116, 255, 0.34);
   text-decoration: none;
 }
 
-.site-nav .nav-home {
+.site-menu .nav-home {
   color: var(--accent);
   border-color: var(--border);
   background: rgba(42, 116, 255, 0.08);
-  margin-inline-end: 0.15rem;
 }
 
-.site-nav .nav-home:hover {
+.site-menu .nav-home:hover {
   border-color: var(--border-strong);
   background: var(--accent-dim);
 }
 
-.header-actions {
+@media (max-width: 640px) {
+  .version-pill {
+    display: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .brand-text {
+    display: none;
+  }
+}
+
+/* Collapsed navigation: a native popover anchored below the menu button */
+@supports selector(:popover-open) {
+  .site-nav .site-menu[popover] {
+    position: fixed;
+    inset: auto;
+    inset-block-start: 4.5rem;
+    inset-block-start: anchor(--menu-button bottom);
+    inset-inline-end: 1rem;
+    inline-size: min(80dvw, 20rem);
+    max-inline-size: calc(100dvw - 2rem);
+    block-size: fit-content;
+    max-block-size: calc(100dvh - 6rem);
+    margin: 0.5rem 0 0;
+    padding: 0.6rem;
+    overflow: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: rgba(4, 8, 13, 0.96);
+    color: var(--text);
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(14px);
+  }
+
+  .site-nav .site-menu[popover] > li + li {
+    margin-block-start: 0.25rem;
+  }
+
+  .site-nav .site-menu[popover] a {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-block-size: 2.5rem;
+    padding: 0.5rem 0.72rem;
+    border-radius: 8px;
+  }
+
+  .site-nav .site-menu[popover] .btn {
+    inline-size: 100%;
+  }
+}
+
+/* Wide navigation: the same list becomes an inline row */
+.site-header.is-wide .menu-button {
+  display: none;
+}
+
+.site-header.is-wide .site-menu {
+  position: static;
+  inset: auto;
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.25rem;
+  inline-size: auto;
+  max-inline-size: none;
+  block-size: auto;
+  max-block-size: none;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.site-header.is-wide .site-menu::backdrop {
+  display: none;
+}
+
+.site-header.is-wide .site-menu > li + li {
+  margin-block-start: 0;
+}
+
+.site-header.is-wide .site-menu .menu-cta-first {
+  margin-inline-start: 0.5rem;
+}
+
+.site-header.is-wide .site-menu .btn {
+  inline-size: auto;
+}
+
+/* Graceful fallback when the Popover API is unavailable */
+@supports not selector(:popover-open) {
+  .site-nav {
+    flex-wrap: wrap;
+  }
+
+  .site-nav .menu-button {
+    display: none;
+  }
+
+  .site-nav .site-menu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem;
+  }
 }
 
 /* Buttons matching aliozdas.is-a.dev */
@@ -679,6 +839,10 @@ a:hover {
   cursor: zoom-in;
 }
 
+.thumb-btn picture {
+  display: block;
+}
+
 .thumb-btn img {
   inline-size: 100%;
   block-size: auto;
@@ -824,6 +988,10 @@ a:hover {
   margin: 0;
 }
 
+.footer-inner p a {
+  font-weight: 600;
+}
+
 .footer-links {
   display: flex;
   flex-wrap: wrap;
@@ -831,6 +999,9 @@ a:hover {
 }
 
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 24px;
   color: var(--text-soft);
 }
 
@@ -851,7 +1022,13 @@ a:hover {
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.75);
 }
 
+.lightbox:modal {
+  overscroll-behavior: contain;
+}
+
 .lightbox::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
   background-color: rgba(0, 0, 0, 0.82);
   backdrop-filter: blur(8px);
 }
@@ -871,7 +1048,7 @@ a:hover {
   background: rgba(4, 8, 13, 0.75);
 }
 
-.lightbox-header h2 {
+.lightbox-header h1 {
   margin: 0;
   font-family: var(--mono);
   font-size: 0.9rem;
@@ -898,6 +1075,15 @@ a:hover {
 
 #lightbox-img {
   inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 16 / 9;
   max-block-size: calc(92dvh - 4rem);
   object-fit: contain;
+}
+
+@media (forced-colors: active) {
+  #ocean-canvas,
+  .ocean-vignette {
+    display: none;
+  }
 }

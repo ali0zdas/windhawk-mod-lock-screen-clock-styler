@@ -31,6 +31,9 @@
       <symbol id="icon-home" viewBox="0 0 24 24">
         <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 10.5 12 3l9 7.5M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/>
       </symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>
+      </symbol>
     </defs>
   </svg>
 
@@ -83,31 +86,47 @@
           <span class="version-pill">v3.2.0</span>
         </a>
 
-        <nav class="site-nav" aria-label="Primary navigation">
-          <a class="nav-home" href="https://aliozdas.is-a.dev/" aria-label="Back to aliozdas.is-a.dev home page">
-            <svg width="13" height="13" aria-hidden="true"><use href="#icon-home"/></svg>
-            <span>Home</span>
-          </a>
-          <a href="#themes">Themes</a>
-          <a href="#whats-new">What's New</a>
-          <a href="#features">Architecture</a>
-          <a href="#install">Install</a>
-        </nav>
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="btn btn-ghost menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <svg width="16" height="16" aria-hidden="true"><use href="#icon-menu"/></svg>
+            <span>Menu</span>
+          </button>
 
-        <div class="header-actions">
-          <a class="btn btn-ghost" href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
-            <svg width="15" height="15" aria-hidden="true"><use href="#icon-github"/></svg>
-            <span>GitHub</span>
-          </a>
-          <a class="btn btn-primary" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
-            <svg width="16" height="16" aria-hidden="true"><use href="#icon-windhawk"/></svg>
-            <span>Get on Windhawk</span>
-          </a>
-        </div>
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li>
+              <a class="nav-home" href="https://aliozdas.is-a.dev/" aria-label="Back to aliozdas.is-a.dev home page">
+                <svg width="13" height="13" aria-hidden="true"><use href="#icon-home"/></svg>
+                <span>Home</span>
+              </a>
+            </li>
+            <li><a href="#themes">Themes</a></li>
+            <li><a href="#whats-new">What's New</a></li>
+            <li><a href="#features">Architecture</a></li>
+            <li><a href="#install">Install</a></li>
+            <li class="menu-cta menu-cta-first">
+              <a class="btn btn-ghost" href="https://github.com/ali0zdas/windhawk-mod-lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
+                <svg width="15" height="15" aria-hidden="true"><use href="#icon-github"/></svg>
+                <span>GitHub</span>
+              </a>
+            </li>
+            <li class="menu-cta">
+              <a class="btn btn-primary" href="https://windhawk.net/mods/lock-screen-clock-styler" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" aria-hidden="true"><use href="#icon-windhawk"/></svg>
+                <span>Get on Windhawk</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
       </div>
     </header>
 
-    <main id="main">
+    <main id="main" tabindex="-1">
       <section id="top" class="hero">
         <div class="container hero-inner">
           <div class="hero-copy">
@@ -187,8 +206,11 @@
 
           <div class="theme-grid" data-ui>
             <article class="theme-card theme-card-featured glass">
-              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/macos%20styles.png" data-lightbox-title="macOS Liquid Glass Collection (macosStencil, macosRails, macosTall)">
-                <img src="screenshots/macos%20styles.png" alt="macOS Liquid Glass Stencil, Rails, and Tall Stretch lock screen clocks" loading="lazy">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/optimized/macos-styles-1600.webp" data-lightbox-title="macOS Liquid Glass Collection (macosStencil, macosRails, macosTall)">
+                <picture>
+                  <source type="image/webp" srcset="screenshots/optimized/macos-styles-480.webp 480w, screenshots/optimized/macos-styles-640.webp 640w, screenshots/optimized/macos-styles-960.webp 960w, screenshots/optimized/macos-styles-1600.webp 1600w" sizes="(min-width: 1168px) 608px, (min-width: 640px) calc(57.45vw - 59px), calc(100vw - 78px)">
+                  <img src="screenshots/macos%20styles.png" alt="macOS Liquid Glass Stencil, Rails, and Tall Stretch lock screen clocks" width="1600" height="900" loading="lazy" decoding="async">
+                </picture>
               </button>
               <div class="theme-card-featured-body">
                 <span class="badge-new">Liquid Glass Vectors</span>
@@ -205,8 +227,11 @@
             </article>
 
             <article class="theme-card glass">
-              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/retro%20pixel%20v3.2.png" data-lightbox-title="Retro Pixel / LED Matrix (pixel)">
-                <img src="screenshots/retro%20pixel%20v3.2.png" alt="Retro Pixel LED Matrix v3.2.0 lock screen clock with live seconds" loading="lazy">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/optimized/retro-pixel-v3-2-1920.webp" data-lightbox-title="Retro Pixel / LED Matrix (pixel)">
+                <picture>
+                  <source type="image/webp" srcset="screenshots/optimized/retro-pixel-v3-2-480.webp 480w, screenshots/optimized/retro-pixel-v3-2-640.webp 640w, screenshots/optimized/retro-pixel-v3-2-960.webp 960w, screenshots/optimized/retro-pixel-v3-2-1920.webp 1920w" sizes="(min-width: 1168px) 330px, (min-width: 977px) calc(33.33vw - 58px), (min-width: 658px) calc(50vw - 61px), calc(100vw - 72px)">
+                  <img src="screenshots/retro%20pixel%20v3.2.png" alt="Retro Pixel LED Matrix v3.2.0 lock screen clock with live seconds" width="1920" height="1080" loading="lazy" decoding="async">
+                </picture>
               </button>
               <div class="theme-card-head">
                 <h3>Retro Pixel / LED Matrix</h3>
@@ -216,8 +241,11 @@
             </article>
 
             <article class="theme-card glass">
-              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/sonoma%20v3.2.png" data-lightbox-title="Minimalist Clocks (Sonoma, Outline Split, Dual-Weight Horizontal)">
-                <img src="screenshots/sonoma%20v3.2.png" alt="Minimalist Clocks v3.2.0: Sonoma, Outline Split, and Dual-Weight Horizontal lock screen clocks" loading="lazy">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/optimized/sonoma-v3-2-1920.webp" data-lightbox-title="Minimalist Clocks (Sonoma, Outline Split, Dual-Weight Horizontal)">
+                <picture>
+                  <source type="image/webp" srcset="screenshots/optimized/sonoma-v3-2-480.webp 480w, screenshots/optimized/sonoma-v3-2-640.webp 640w, screenshots/optimized/sonoma-v3-2-960.webp 960w, screenshots/optimized/sonoma-v3-2-1920.webp 1920w" sizes="(min-width: 1168px) 330px, (min-width: 977px) calc(33.33vw - 58px), (min-width: 658px) calc(50vw - 61px), calc(100vw - 72px)">
+                  <img src="screenshots/sonoma%20v3.2.png" alt="Minimalist Clocks v3.2.0: Sonoma, Outline Split, and Dual-Weight Horizontal lock screen clocks" width="1920" height="1080" loading="lazy" decoding="async">
+                </picture>
               </button>
               <div class="theme-card-head">
                 <h3>Minimalist Clocks</h3>
@@ -230,8 +258,11 @@
             </article>
 
             <article class="theme-card glass">
-              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/vertical%20styles%20v3.2.png" data-lightbox-title="Vertical Stack Clocks (Bahnschrift, Segoe UI, Impact)">
-                <img src="screenshots/vertical%20styles%20v3.2.png" alt="Vertical Stack Clocks v3.2.0: Pixel Bahnschrift, Modern Segoe UI, and Poster Impact" loading="lazy">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/optimized/vertical-styles-v3-2-1920.webp" data-lightbox-title="Vertical Stack Clocks (Bahnschrift, Segoe UI, Impact)">
+                <picture>
+                  <source type="image/webp" srcset="screenshots/optimized/vertical-styles-v3-2-480.webp 480w, screenshots/optimized/vertical-styles-v3-2-640.webp 640w, screenshots/optimized/vertical-styles-v3-2-960.webp 960w, screenshots/optimized/vertical-styles-v3-2-1920.webp 1920w" sizes="(min-width: 1168px) 330px, (min-width: 977px) calc(33.33vw - 58px), (min-width: 658px) calc(50vw - 61px), calc(100vw - 72px)">
+                  <img src="screenshots/vertical%20styles%20v3.2.png" alt="Vertical Stack Clocks v3.2.0: Pixel Bahnschrift, Modern Segoe UI, and Poster Impact" width="1920" height="1080" loading="lazy" decoding="async">
+                </picture>
               </button>
               <div class="theme-card-head">
                 <h3>Vertical Stack Clocks</h3>
@@ -241,8 +272,11 @@
             </article>
 
             <article class="theme-card glass">
-              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/flip%20clock%20styles%20v3.2.png" data-lightbox-title="Flip Clock Styles (Classic Solari &amp; Modern Acrylic)">
-                <img src="screenshots/flip%20clock%20styles%20v3.2.png" alt="Flip Clock Styles v3.2.0: Classic Solari and Modern frosted acrylic flip clocks" loading="lazy">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/optimized/flip-clock-styles-v3-2-1920.webp" data-lightbox-title="Flip Clock Styles (Classic Solari &amp; Modern Acrylic)">
+                <picture>
+                  <source type="image/webp" srcset="screenshots/optimized/flip-clock-styles-v3-2-480.webp 480w, screenshots/optimized/flip-clock-styles-v3-2-640.webp 640w, screenshots/optimized/flip-clock-styles-v3-2-960.webp 960w, screenshots/optimized/flip-clock-styles-v3-2-1920.webp 1920w" sizes="(min-width: 1168px) 330px, (min-width: 977px) calc(33.33vw - 58px), (min-width: 658px) calc(50vw - 61px), calc(100vw - 72px)">
+                  <img src="screenshots/flip%20clock%20styles%20v3.2.png" alt="Flip Clock Styles v3.2.0: Classic Solari and Modern frosted acrylic flip clocks" width="1920" height="1080" loading="lazy" decoding="async">
+                </picture>
               </button>
               <div class="theme-card-head">
                 <h3>Flip Clock Styles</h3>
@@ -255,8 +289,11 @@
             </article>
 
             <article class="theme-card glass">
-              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/ansi%20shadow%20v3.2.png" data-lightbox-title="ANSI Shadow Terminal ASCII (ansiShadow)">
-                <img src="screenshots/ansi%20shadow%20v3.2.png" alt="ANSI Shadow Terminal ASCII v3.2.0 amber CRT lock screen clock" loading="lazy">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/optimized/ansi-shadow-v3-2-1920.webp" data-lightbox-title="ANSI Shadow Terminal ASCII (ansiShadow)">
+                <picture>
+                  <source type="image/webp" srcset="screenshots/optimized/ansi-shadow-v3-2-480.webp 480w, screenshots/optimized/ansi-shadow-v3-2-640.webp 640w, screenshots/optimized/ansi-shadow-v3-2-960.webp 960w, screenshots/optimized/ansi-shadow-v3-2-1920.webp 1920w" sizes="(min-width: 1168px) 330px, (min-width: 977px) calc(33.33vw - 58px), (min-width: 658px) calc(50vw - 61px), calc(100vw - 72px)">
+                  <img src="screenshots/ansi%20shadow%20v3.2.png" alt="ANSI Shadow Terminal ASCII v3.2.0 amber CRT lock screen clock" width="1920" height="1080" loading="lazy" decoding="async">
+                </picture>
               </button>
               <div class="theme-card-head">
                 <h3>ANSI Shadow (Terminal ASCII)</h3>
@@ -266,8 +303,11 @@
             </article>
 
             <article class="theme-card glass">
-              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/cyberpunk%20hud%20v3.2.png" data-lightbox-title="Cyberpunk Sci-Fi HUD (cyberpunk)">
-                <img src="screenshots/cyberpunk%20hud%20v3.2.png" alt="Cyberpunk Sci-Fi HUD v3.2.0 lock screen clock" loading="lazy">
+              <button type="button" class="thumb-btn" data-lightbox-src="screenshots/optimized/cyberpunk-hud-v3-2-1920.webp" data-lightbox-title="Cyberpunk Sci-Fi HUD (cyberpunk)">
+                <picture>
+                  <source type="image/webp" srcset="screenshots/optimized/cyberpunk-hud-v3-2-480.webp 480w, screenshots/optimized/cyberpunk-hud-v3-2-640.webp 640w, screenshots/optimized/cyberpunk-hud-v3-2-960.webp 960w, screenshots/optimized/cyberpunk-hud-v3-2-1920.webp 1920w" sizes="(min-width: 1168px) 330px, (min-width: 977px) calc(33.33vw - 58px), (min-width: 658px) calc(50vw - 61px), calc(100vw - 72px)">
+                  <img src="screenshots/cyberpunk%20hud%20v3.2.png" alt="Cyberpunk Sci-Fi HUD v3.2.0 lock screen clock" width="1920" height="1080" loading="lazy" decoding="async">
+                </picture>
               </button>
               <div class="theme-card-head">
                 <h3>Cyberpunk Sci-Fi HUD</h3>
@@ -439,12 +479,12 @@
   <dialog id="lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-title" data-ui>
     <div class="lightbox-surface">
       <div class="lightbox-header">
-        <h2 id="lightbox-title">Screenshot Preview</h2>
+        <h1 id="lightbox-title">Screenshot Preview</h1>
         <form method="dialog">
-          <button type="submit" class="lightbox-close" aria-label="Close preview">✕</button>
+          <button type="submit" class="lightbox-close" aria-label="Close preview" autofocus>✕</button>
         </form>
       </div>
-      <img id="lightbox-img" src="" alt="">
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="1920" height="1080" decoding="async">
     </div>
   </dialog>
 </body>

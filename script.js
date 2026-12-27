@@ -6,6 +6,7 @@
 
   document.querySelectorAll("[data-lightbox-src]").forEach((trigger) => {
     trigger.addEventListener("click", () => {
+      if (!dialog || !dialogImg || !dialogTitle) return;
       dialogImg.src = trigger.dataset.lightboxSrc;
       dialogImg.alt = trigger.dataset.lightboxTitle || "Screenshot preview";
       dialogTitle.textContent = trigger.dataset.lightboxTitle || "Screenshot Preview";
@@ -14,15 +15,25 @@
   });
 
   if (dialog && !("closedBy" in HTMLDialogElement.prototype)) {
-    dialog.addEventListener("click", (event) => {
-      if (event.target !== dialog) return;
-      const rect = dialog.getBoundingClientRect();
-      const inside =
-        rect.top <= event.clientY &&
-        event.clientY <= rect.top + rect.height &&
-        rect.left <= event.clientX &&
-        event.clientX <= rect.left + rect.width;
-      if (!inside) dialog.close();
+    // Test the pointer position, not event.target: the dialog is also the target for its
+    // own padding and the gaps between its children.
+    const outside = (event, dlg) => {
+      const rect = dlg.getBoundingClientRect();
+      return (
+        event.clientX < rect.left ||
+        event.clientX > rect.right ||
+        event.clientY < rect.top ||
+        event.clientY > rect.bottom
+      );
+    };
+    let pressedOutside = false;
+
+    dialog.addEventListener("pointerdown", (event) => {
+      pressedOutside = outside(event, dialog);
+    });
+    dialog.addEventListener("pointerup", (event) => {
+      if (pressedOutside && outside(event, dialog)) dialog.close();
+      pressedOutside = false;
     });
   }
 
@@ -47,7 +58,86 @@
       });
   }
 
-  // ── 3. Interactive ASCII Ocean grid background (no fish/creatures) ─────
+  // ── 3. Responsive navigation: inline row when it fits, popover otherwise ─
+  const header = document.querySelector(".site-header");
+  const navInner = header?.querySelector(".header-inner");
+  const navMenu = header?.querySelector(".site-menu");
+  const menuButton = header?.querySelector(".menu-button");
+
+  if (
+    header &&
+    navInner &&
+    navMenu &&
+    menuButton &&
+    "popover" in HTMLElement.prototype
+  ) {
+    let lastHeaderWidth = 0;
+
+    const updateNavigation = () => {
+      const wasOpen = navMenu.matches(":popover-open");
+
+      // Measure the inline row, then toggle between inline and popover layouts.
+      navMenu.removeAttribute("popover");
+      header.classList.add("is-measuring", "is-wide");
+      const isWide = navInner.scrollWidth <= navInner.clientWidth;
+
+      header.classList.toggle("is-wide", isWide);
+      if (!isWide) {
+        navMenu.setAttribute("popover", "auto");
+      }
+
+      requestAnimationFrame(() => {
+        header.classList.remove("is-measuring");
+        if (!isWide && wasOpen && !navMenu.matches(":popover-open")) {
+          navMenu.showPopover();
+        }
+      });
+    };
+
+    if (typeof ResizeObserver === "function") {
+      const resizeObserver = new ResizeObserver(() => {
+        const headerWidth = navInner.clientWidth;
+        if (header.classList.contains("is-wide") || headerWidth > lastHeaderWidth) {
+          updateNavigation();
+        }
+        lastHeaderWidth = headerWidth;
+      });
+      resizeObserver.observe(header);
+      resizeObserver.observe(navMenu);
+    } else {
+      window.addEventListener("resize", updateNavigation);
+    }
+
+    navMenu.addEventListener("click", (event) => {
+      if (!(event.target instanceof Element)) return;
+      const link = event.target.closest("a");
+      if (!link || header.classList.contains("is-wide")) return;
+      if (navMenu.matches(":popover-open")) navMenu.hidePopover();
+    });
+
+    updateNavigation();
+    document.fonts?.ready.then(updateNavigation);
+  }
+
+  // ── 4. Hide the sticky header while scrolling down (fallback) ──────────
+  if (header && !CSS.supports("container-type", "scroll-state")) {
+    let lastY = window.scrollY;
+    window.addEventListener(
+      "scroll",
+      () => {
+        const y = Math.max(
+          0,
+          Math.min(window.scrollY, document.documentElement.scrollHeight - window.innerHeight)
+        );
+        if (y === lastY) return;
+        header.classList.toggle("is-hidden", y > lastY && y > header.offsetHeight);
+        lastY = y;
+      },
+      { passive: true }
+    );
+  }
+
+  // ── 5. Interactive ASCII Ocean grid background (no fish/creatures) ─────
   // Adapted directly from aliozdas.is-a.dev (grid lines + wake diffusion only).
   const canvas = document.getElementById("ocean-canvas");
   if (!canvas) return;
@@ -76,10 +166,11 @@
   let rows = 0;
   let energy = new Float32Array(0);
   let energyTmp = new Float32Array(0);
-  let bucketCounts = new Int32Array(ALPHA_LEVELS);
+  const bucketCounts = new Int32Array(ALPHA_LEVELS);
+  const bucketStarts = new Int32Array(ALPHA_LEVELS);
+  const bucketCursor = new Int32Array(ALPHA_LEVELS);
   let bucketOf = new Uint8Array(0);
   let bucketOrder = new Int32Array(0);
-  const pointer = { x: 0, y: 0, active: false };
 
   let raf = 0;
   let last = 0;
@@ -172,7 +263,7 @@
   }
 
   function renderFrame() {
-    if (cols === 0) return;
+    if (cols === 0) return false;
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.drawImage(bgCanvas, 0, 0);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -193,16 +284,16 @@
       anyActive = true;
     }
 
-    if (!anyActive) return;
+    if (!anyActive) return false;
 
-    const starts = new Int32Array(ALPHA_LEVELS);
+    bucketStarts[0] = 0;
     for (let b = 1; b < ALPHA_LEVELS; b++) {
-      starts[b] = starts[b - 1] + bucketCounts[b - 1];
+      bucketStarts[b] = bucketStarts[b - 1] + bucketCounts[b - 1];
     }
-    const cursor = starts.slice();
+    bucketCursor.set(bucketStarts);
     for (let i = 0; i < n; i++) {
       const b = bucketOf[i];
-      if (b < ALPHA_LEVELS) bucketOrder[cursor[b]++] = i;
+      if (b < ALPHA_LEVELS) bucketOrder[bucketCursor[b]++] = i;
     }
 
     const size = Math.max(2, Math.round(cw * 0.19)) + 1;
@@ -210,7 +301,7 @@
       const count = bucketCounts[b];
       if (!count) continue;
       ctx.fillStyle = wakeStyles[b];
-      const start = starts[b];
+      const start = bucketStarts[b];
       for (let k = start; k < start + count; k++) {
         const i = bucketOrder[k];
         const col = i % cols;
@@ -223,27 +314,34 @@
         );
       }
     }
+    return true;
   }
 
   function step(now) {
     const dt = Math.min(0.1, (now - last) / 1000);
     last = now;
-    if (pointer.active) {
-      stamp(pointer.x, pointer.y, 1, 0.08);
-    }
     diffuse(dt);
-    renderFrame();
+    if (renderFrame()) {
+      raf = requestAnimationFrame(step);
+    } else {
+      raf = 0;
+    }
+  }
+
+  function ensureAnimation() {
+    if (raf || !pageVisible || reducedMotion.matches) return;
+    last = performance.now();
     raf = requestAnimationFrame(step);
   }
 
   function schedule() {
     cancelAnimationFrame(raf);
+    raf = 0;
     if (!pageVisible || reducedMotion.matches) {
       renderFrame();
       return;
     }
-    last = performance.now();
-    raf = requestAnimationFrame(step);
+    ensureAnimation();
   }
 
   function toLocal(e) {
@@ -258,15 +356,13 @@
     "pointermove",
     (e) => {
       const { x, y, inside } = toLocal(e);
-      pointer.x = x;
-      pointer.y = y;
-      pointer.active = inside && e.pointerType !== "touch";
       if (!inside || reducedMotion.matches) return;
       if (e.target && e.target.closest && e.target.closest("[data-ui]")) return;
       const now = performance.now();
       if (now - lastWakePaint < 90) return;
       lastWakePaint = now;
       stamp(x, y, 6, 1.4);
+      ensureAnimation();
     },
     { passive: true }
   );
@@ -276,17 +372,14 @@
     (e) => {
       if (e.target && e.target.closest && e.target.closest("[data-ui]")) return;
       const { x, y, inside } = toLocal(e);
-      if (inside && !reducedMotion.matches) stamp(x, y, 6, 1.4);
+      if (inside && !reducedMotion.matches) {
+        stamp(x, y, 6, 1.4);
+        ensureAnimation();
+      }
     },
     { passive: true }
   );
 
-  document.documentElement.addEventListener("pointerleave", () => {
-    pointer.active = false;
-  });
-  window.addEventListener("blur", () => {
-    pointer.active = false;
-  });
   document.addEventListener("visibilitychange", () => {
     pageVisible = !document.hidden;
     schedule();
